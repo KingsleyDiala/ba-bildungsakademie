@@ -1,0 +1,12 @@
+
+export { default as About } from './About-Us'
+export { default as Benefits } from './Benefits'
+export { default as CallToAction } from './Call-to-action'
+export { default as Contact } from './Contact'
+export { default as CourseGrid } from './Course-Grid'
+export { default as Footer } from './Footer'
+export { default as Header } from './Header'
+export { default as Hero } from './Hero'
+export { default as Newsletter } from './Newsletter'
+export { default as OurMethod } from './Our-Method'
+export { default as Testimonial } from './Testimonial'
