@@ -4,6 +4,7 @@ import Button from '@mui/material/Button';
 import { device } from '../public/breakpoints';
 import Image from 'next/image';
 import logo from '../public/assests/logo.png'
+import Link from 'next/link';
 
 // =================== STYLED COMPONENT ===================
 
@@ -64,7 +65,6 @@ const LogoContainer = styled.div`
 `
 const ItemContainer = styled.div`
   width: fit-content;
-  overflow: hidden;
   height: fit-content;
   display: flex;
   justify-content: center;
@@ -155,6 +155,7 @@ const ImageContainer = styled.div`
   background-color: lightgray;
   border-radius: 10px;
   transition: transform .5s ease;
+  cursor: pointer;
   &:hover {
     transform: scale(1.03);
   }
@@ -186,12 +187,17 @@ const FrontPage = () => {
             <ItemContainer>
 
             {/* =============  BA BILDUNGSAKADEMIE ============= */}
-              <Item>
-                <ImageContainer>
+          <Item>
+            <Link href={'/home'}>
+              <ImageContainer>
                 </ImageContainer>
-                <ButtonContainer>
-                  <Button sx={{
-                    width: '100%', height: '100%', color: 'white', borderColor: 'white', border: '2px solid' }} variant='outlined'> Bildungsakademie </Button>
+            </Link>
+            <ButtonContainer>
+              <Link href={'/home'}>
+                <Button sx={{
+                  width: '100%', height: '100%', color: 'white', borderColor: 'white', border: '2px solid'
+                }} variant='outlined'> Bildungsakademie </Button>
+              </Link>
                 </ButtonContainer>
               </Item>
 

@@ -1,0 +1,96 @@
+import Image from 'next/image'
+import Link from 'next/link'
+import React from 'react'
+import styled from 'styled-components'
+import logo from '../../../public/assests/logo.png';
+import { UilListUl } from '@iconscout/react-unicons'
+import { device } from '../../../public/breakpoints';
+
+
+// ================= FUNCTIONAL COMPONENT ==============
+
+const BottomHeader = () => {
+  return (
+    <Header>
+      <Container>
+        <LogoContainer>
+          <Link href={'/home'}>
+            <Image width={60} height={60} src={logo} alt='Logo' />
+          </Link>
+        </LogoContainer>
+        <NavContainer>
+          <Link href={'/home'} > Startseite </Link>
+          <Link href={'/about'}> Über uns </Link>
+          <Link href={'/courses'}> Kurse </Link>
+          <Link href={'consultation'}> Beratung </Link>
+          <Link href={'/kontakt'}> Kontakt </Link>
+          <Link href={'/'}> Mehr </Link>
+        </NavContainer>
+      </Container>
+    </Header>
+  )
+}
+
+export default BottomHeader;
+
+
+
+// ==================== STYLED COMPONENTS =====================
+const Header = styled.section`
+  width: 100%;
+  height: 90px;
+  display: grid;
+  place-items: center;
+  position: fixed;
+  z-index: 1;
+  background-color: ${({ theme }) => theme.color.primary };
+  margin-top: 40px;
+
+  @media ${ device.tablet } {
+    display: none;
+  }
+`
+const Container = styled.section`
+  width: 80%;
+  max-width: 1232px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+`
+const LogoContainer = styled.section`
+  transition: all .4s ease;
+  &:hover {
+    transform: scale(1.04);
+    cursor: pointer;
+  }
+  &:active {
+    transform: scale(.8);
+  }
+`
+
+const NavContainer = styled.section`
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  column-gap: 2rem;
+  & * {
+    font-size: 1rem;
+    text-transform: uppercase;
+    transition: all .2s ease;
+    &:hover {
+      transform: scale(1.03);
+      color: ${({ theme }) => theme.color.secondary };
+      border-bottom: 2px solid ${({ theme }) => theme.color.secondary2 };
+      padding-bottom: 2px;
+    }
+    &:active {
+      transform: scale(.8);
+    }
+  }
+
+  @media ${ device.laptop } {
+      column-gap: 1.5rem;
+    }
+
+`

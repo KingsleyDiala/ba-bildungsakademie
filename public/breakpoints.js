@@ -2,7 +2,7 @@ const size = {
   mobileS: '320px',
   mobileM: '375px',
   mobileL: '500px',
-  tablet: '847px',
+  tablet: '768px',
   laptop: '1024px',
   laptopM: '1313px',
   laptopL: '1440px',
