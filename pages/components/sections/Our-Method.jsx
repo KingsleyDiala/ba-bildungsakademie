@@ -69,6 +69,9 @@ const LeftContainer = styled.div`
   height: fit-content;
   padding: 30px 0;
   width: 47%;
+  & h3 {
+    font-size: 2.6rem;
+  }
   & p {
     line-height: 1.5rem;
     font-size: 1.08rem;
