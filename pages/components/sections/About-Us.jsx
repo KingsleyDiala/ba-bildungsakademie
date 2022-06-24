@@ -1,9 +1,77 @@
+import Image from 'next/image';
 import React from 'react'
+import styled from 'styled-components';
+import about from '../../../public/assests/about.jpg'
 
 const AboutUs = () => {
   return (
-    <div>AboutUs</div>
+    <About>
+      <Container>
+        <LeftContainer>
+          <h3> Über uns </h3>
+          <p className='top'> BA English Communication Training GmbH has trainers all over Germany. Our network of competent language trainers makes us a strong and nationwide partner for you. Our priority is to make it as easy as possible for you to train in your company and to support you in how best to improve your language skills. </p>
+
+          <p className='bottom'> We have experience with people from all professions, and therefore have the right skills to navigate you professionally and individually through a particular course.</p>
+
+        </LeftContainer>
+        <RightContainer>
+          <Image src={about} alt={'smiling business woman'} objectFit='cover' layout='fill' />
+        </RightContainer>
+      </Container>
+    </About>
   )
 }
 
 export default AboutUs;
+
+
+
+// =================== STYLED COMPONENTS ====================
+const About = styled.section`
+  position: relative;
+  top: 120px;
+  height: fit-content;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: ${({ theme }) => theme.color.secondary };
+`
+const Container = styled.div`
+  padding: 100px 0px;
+  width: 80%;
+  max-width: 1232px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  column-gap: 4rem;
+
+`
+const LeftContainer = styled.div`
+  color: ${({ theme }) => theme.color.primary };
+  width: 55%;
+  & h3 {
+    font-size: 2.6rem;
+  }
+  & p {
+    font-size: 1.1rem;
+    line-height: 1.5rem;
+  }
+  & .top {
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    opacity: 0.9;
+  }
+  & .bottom {
+    opacity: .7;
+  }
+`
+const RightContainer = styled.div`
+  overflow: hidden;
+  border-radius: .3rem;
+  max-width: 489px;
+  width: 39%;
+  height: 312px;
+  overflow: hidden;
+  position: relative;
+`
