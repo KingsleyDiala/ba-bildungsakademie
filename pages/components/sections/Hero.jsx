@@ -6,65 +6,40 @@ import hero1 from '../../../public/assests/hero1.jpg';
 import hero2 from '../../../public/assests/hero2.jpg';
 import hero3 from '../../../public/assests/hero3.jpg';
 import Image from "next/image";
-import BtnOutlined from "./Btn_Outlined";
+import BtnOutlined from './Btn_Outlined';
 import { device } from "../../../public/breakpoints";
 
+// import swiper React components
+import { Swiper, SwiperSlide } from "swiper/react";
+
+// Import Swiper styles
+import "swiper/css";
+import "swiper/css/navigation";
+import "swiper/css/pagination";
+
+// import required modules
+import { Autoplay, Pagination, Navigation } from "swiper";
 
 const Hero = () => {
 
   return (
     <HeroContainer>
-        <Carousel
-  additionalTransfrom={0}
-  arrows
-  autoPlaySpeed={3000}
-  centerMode={false}
-  className=""
-  containerClass="container"
-  dotListClass=""
-  draggable
-  focusOnSelect={false}
-  infinite
-  itemClass=""
-  keyBoardControl
-  minimumTouchDrag={80}
-  pauseOnHover
-  renderArrowsWhenDisabled={false}
-  renderButtonGroupOutside={false}
-  renderDotsOutside={false}
-  responsive={{
-    desktop: {
-      breakpoint: {
-        max: 3000,
-        min: 1024
-      },
-      items: 1
-    },
-    mobile: {
-      breakpoint: {
-        max: 464,
-        min: 0
-      },
-      items: 1
-    },
-    tablet: {
-      breakpoint: {
-        max: 1024,
-        min: 464
-      },
-      items: 1
-    }
-  }}
-  rewind={false}
-  rewindWithAnimation={false}
-  rtl={false}
-  shouldResetAutoplay
-  showDots
-  sliderClass=""
-  slidesToSlide={1}
-  swipeable
+    <Swiper
+        spaceBetween={30}
+        centeredSlides={true}
+        autoplay={{
+          delay: 10000,
+          disableOnInteraction: false,
+        }}
+        pagination={{
+          clickable: true,
+        }}
+        navigation={true}
+        modules={[Autoplay, Pagination, Navigation]}
+        className="mySwiper"
       >
-        <Slide>
+        <SwiperSlide>
+          <Slide>
           <Image objectFit="cover" className="img" layout="fill" placeholder="blur" height={800} width={'100vw'}
     src={hero1} alt={'Smiling woman'}
           />
@@ -73,35 +48,46 @@ const Hero = () => {
             <h1>WEITERBILDUNG <br /> BEGINNT HIER</h1>
             <p>Die BA Bildungsakademie GmbH ist eine Einrichtung, die sich um die fachlichen und kommunikativen Belange von Privat- und Geschäftsleuten kümmert.</p>
             <BtnOutlined color={'primary'} text={' Mehr Erfahren'} />
-          </TextBox>
+            </TextBox>
+            <BtnOutlined text={' Mehr Erfahren'} />
         </Slide>
+        </SwiperSlide>
 
-        <Slide> 
-          <Image layout="responsive"
+
+        <SwiperSlide>
+          <Slide> 
+          <Image objectFit="cover" className="img" layout="fill" placeholder="blur" height={800} width={'100vw'}
     src={hero2}
           />
           <Gradient></Gradient>
           <TextBox>
             <h1>Wir Sind Ihre <br /> Arbeitsvermittler </h1>
             <p>Die BA Bildungsakademie GmbH ist eine Einrichtung, die sich um die fachlichen und kommunikativen Belange von Privat- und Geschäftsleuten kümmert.</p>
-          </TextBox>
+            </TextBox>
+            <BtnOutlined text={'Mehr Erfahren'} />
         </Slide>
+        </SwiperSlide>
 
-        <Slide>
-          <Image layout="responsive"
+
+
+        <SwiperSlide>
+          <Slide>
+          <Image objectFit="cover" className="img" layout="fill" placeholder="blur" height={800} width={'100vw'}
     src={hero3}
           />
           <Gradient></Gradient>
           <TextBox>
             <h1>Wir sind ihr <br /> Fahrleher</h1>
-            <p>Die BA Bildungsakademie GmbH ist eine Einrichtung, die sich um die fachlichen und kommunikativen Belange von Privat- und Geschäftsleuten kümmert.</p>
-          </TextBox>
+              <p>Die BA Bildungsakademie GmbH ist eine Einrichtung, die sich um die fachlichen und kommunikativen Belange von Privat- und Geschäftsleuten kümmert.</p>
+            </TextBox>
+            <BtnOutlined text={'Mehr Erfahren'} />
         </Slide>
-      </Carousel>
+        </SwiperSlide>
+      </Swiper>
+      
     </HeroContainer>
   )
 }
-
 export default Hero;
 
 
@@ -116,10 +102,14 @@ const HeroContainer = styled.div`
   width: 100%;
   position: relative;
   top: 130px;
+  z-index: 1;
+  & .mySwiper {
+    height: 800px;
+    width: 100%;
+  }
   @media ${ device.tablet } {
     top: 0px;
   }
-  display: grid;
 `
 const Slide = styled.div`
 `
@@ -146,4 +136,8 @@ const TextBox = styled.div`
     line-height: 25px;
     margin-bottom: 30px;
   }
+  & h1 {
+    text-transform: uppercase;
+  }
+  
 `

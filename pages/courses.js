@@ -2,30 +2,12 @@ import React from 'react'
 import styled from 'styled-components';
 import { Button } from '@mui/material';
 import course from '../public/assests/'
+import { BtnOutlined } from './components/sections';
 
 const Courses = () => {
   return (
     <CoursesContainer>
-      <Container>
-        <TopContainer>
-          <h3> Browse our Top Courses </h3>
-          <p> Our course Grid </p>
-        </TopContainer>
-        <MiddleContainer>
-          {[1, 2, 3, 4, 5, 6, 7, 8].map((item, index) => return (
-            <Item key={index}>
-            <ImageContainer></ImageContainer>
-            <TextContainer>
-              <p>Category</p>
-              <h6> Motivational Coaching </h6>
-            </TextContainer>
-          </Item>
-          ) )}
-        </MiddleContainer>
-        <BottomContainer>
-          <Button variant='contained' />
-        </BottomContainer>
-      </Container>
+      
     </CoursesContainer>
   )
 }
@@ -35,3 +17,16 @@ export default Courses;
 
 
 // ==================== STYLED COMPONENTS =================
+const CoursesContainer = styled.section`
+  top: 120px;
+  position: relative;
+  height: 913px;
+  width: 100%;
+`
+const Container = styled.div``
+const TopContainer = styled.div``
+const MiddleContainer = styled.div``
+const Item = styled.div``
+const ImageContainer = styled.div``
+const TextContainer = styled.div``
+const BottomContainer = styled.div``

@@ -45,6 +45,7 @@ const Header = styled.section`
   z-index: 1;
   background-color: ${({ theme }) => theme.color.primary };
   margin-top: 40px;
+  z-index: 10;
 
   @media ${ device.tablet } {
     display: none;

@@ -48,7 +48,7 @@ const Header = styled.section`
   place-items: center;
   background-color: #00062D;
   position: fixed;
-  z-index: 1;
+  z-index: 10;
   @media ${ device.tablet } {
       display: none;
     }
@@ -74,6 +74,7 @@ const LeftContainer = styled.div`
     column-gap: 10px;
   }
   * {
+    font-size: .9rem;
     &:hover {
       color: ${({ theme }) => theme.color.accent1 };
     }
@@ -89,6 +90,7 @@ const RightContainer = styled.div`
   column-gap: 1rem;
   transition: all .3s ease;
   * {
+    font-size: .9rem;
     &:hover {
       color: ${({ theme }) => theme.color.accent1 };
       cursor: pointer;

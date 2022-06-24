@@ -30,7 +30,8 @@
     "sass": "^1.52.3",
     "slick-carousel": "^1.8.1",
     "slick-slider": "^1.8.2",
-    "styled-components": "^5.3.5"
+    "styled-components": "^5.3.5",
+    "swiper": "^8.2.4"
   },
   "devDependencies": {
     "eslint": "8.18.0",
