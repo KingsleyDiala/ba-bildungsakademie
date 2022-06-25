@@ -1,9 +1,112 @@
 import React from 'react'
+import styled from 'styled-components'
+import { UilLocationPoint, UilPhoneVolume, UilEnvelopeAlt } from '@iconscout/react-unicons'
 
 const Contact = () => {
   return (
-    <div>Contact</div>
+    <ContactContainer>
+      <Container>
+        <TopContainer>
+          <h3> Kontakt aufnehmen </h3>
+          <p> Für weitere Fragen, kontaktieren Sie uns </p>
+        </TopContainer>
+        <BottomContainer>
+
+          <LocationContainer>
+            <UilLocationPoint className='icon'  />
+            <h4> Unser Standort </h4>
+            <p> Stotternheimer str. 6/7, 99086 Erfurt </p>
+          </LocationContainer>
+
+          <PhoneContainer>
+            <UilPhoneVolume className='icon' />
+            <h4> Kontakt </h4>
+            <a href='tel:+(+49-160%20944%20820%2049'> +49-160 944 820 49 </a>
+          </PhoneContainer>
+
+          <EmailContainer>
+            <UilEnvelopeAlt className='icon' />
+            <h4> Schreiben Sie uns </h4>
+            <a href='mailto:service@ba-bildungsakademie.de'> service@ba-bildungsakademie</a>
+          </EmailContainer>
+
+        </BottomContainer>
+      </Container>
+    </ContactContainer>
   )
 }
 
-export default Contact
+export default Contact;
+
+
+// ==================== STYLED COMPONENTS ====================
+const ContactContainer = styled.div`
+  position: relative;
+  width: 100%;
+  height: fit-content;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: ${({ theme }) => theme.color.secondary };
+  top: 120px;
+`;
+const Container = styled.section`
+  color: ${({ theme }) => theme.color.primary };
+  width: 70%;
+  max-width: 1232px;
+  height: fit-content;
+  padding: 100px 0;
+  display: flex;
+  flex-direction: column;
+  row-gap: 3rem;
+  justify-content: center;
+  align-items: center;
+`;
+const TopContainer = styled.div`
+  width: 100%;
+  height: fit-content;
+  text-align: center;
+  & h3 {
+    opacity: .9;
+    margin-top: 0;
+  }
+  & p {
+    opacity: .7;
+  }
+`;
+const BottomContainer = styled.div`
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  & h4 {
+    margin-top: 2rem;
+    font-weight: 500;
+    font-size: 1.3rem;
+  }
+  & * {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  & .icon {
+    width: 50px;
+    height: 50px;
+  }
+  & p, a {
+    opacity: .7;
+    transition: all .4s ease;
+    cursor: pointer;
+    &:hover {
+      color: ${({ theme }) => theme.color.accent1 };
+    }
+    &:active {
+      transform: scale(.8);
+    }
+  }
+`;
+const LocationContainer = styled.div`
+`;
+const PhoneContainer = styled.div``;
+const EmailContainer = styled.div``;

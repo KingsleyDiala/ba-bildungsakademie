@@ -33,6 +33,7 @@ const Hero = () => {
         }}
         pagination={{
           clickable: true,
+          dynamicBullets: true,
         }}
         navigation={true}
         modules={[Autoplay, Pagination, Navigation]}
@@ -56,7 +57,7 @@ const Hero = () => {
 
         <SwiperSlide>
           <Slide> 
-          <Image objectFit="cover" className="img" layout="fill" placeholder="blur" height={800} width={'100vw'}
+          <Image objectFit="cover" className="img" layout="fill" placeholder="blur"
     src={hero2}
           />
           <Gradient></Gradient>
@@ -135,6 +136,7 @@ const TextBox = styled.div`
     width: 100%;
     line-height: 25px;
     margin-bottom: 30px;
+    opacity: .8;
   }
   & h1 {
     text-transform: uppercase;
