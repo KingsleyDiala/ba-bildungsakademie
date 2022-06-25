@@ -1,9 +1,122 @@
 import React from 'react'
+import styled, { ThemeConsumer } from 'styled-components';
+import BtnDarkOutline from './Btn_Dark_Out';
+
 
 const Newsletter = () => {
   return (
-    <div>Newsletter</div>
+    <Section>
+      <Container>
+        <ContainerLeft>
+          <h5> Abonnieren Sie den Newsletter </h5>
+          <p> Möchten Sie unsere neuesten Nachrichten, Angebote und Sonderaktionen erhalten? </p>
+        </ContainerLeft>
+        <ContainerRight>
+          <form>
+            <input required placeholder='jemandem@beispiel.com' type={'email'} />
+            <Button> Abonnieren </Button>
+          </form>
+        </ContainerRight>
+      </Container>
+    </Section>
   )
 }
 
 export default Newsletter;
+
+
+// ================ STYLED COMPONENTS ================
+const Section = styled.section`
+  position: relative;
+  top: 120px;
+  width: 100%;
+  height: fit-content;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: ${({ theme }) => theme.color.lightGray };
+`;
+const Container = styled.div`
+  height: fit-content;
+  width: 80%;
+  max-width: 1232px;
+  display: flex;
+  column-gap: 2rem;
+  justify-content: space-between;
+  align-items: center;
+  padding: 100px 0;
+`;
+const ContainerLeft = styled.div`
+  height: fit-content;
+  width: 40%;
+  & h5 {
+    margin-top: 0;
+    margin-bottom: 1.4rem;
+    opacity: .9;
+    font-size: 1.5rem;
+  }
+  & p {
+    opacity: .6;
+  }
+`;
+const ContainerRight = styled.div`
+  display: flex;
+  flex-direction: row;
+  column-gap: 1rem;
+  width: 50%;
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  & form {
+    display: flex;
+    column-gap: 1rem;
+    position: relative;
+    width: 100%;
+    height: fit-content;
+  }
+  & input {
+    width: 80% ;
+    height: 50px;
+    padding: 10px 30px;
+    font-size: 1rem;
+    border-radius: 30px;
+    background-color: lightgray;
+    border: none;
+    transition: all .4s ease;
+    &:hover {
+      box-shadow: 4px 5px 10px 3px rgba(0, 0, 0, .3);
+      outline-color: ${({ theme }) => theme.color.secondary };
+    }
+    &:active {
+      box-shadow: 4px 5px 10px 3px rgba(0, 0, 0, .3);
+      outline-color: ${({ theme }) => theme.color.secondary };
+    }
+    &:focus {
+      outline-color: ${({ theme }) => theme.color.secondary };
+    }
+  }
+`;
+  const Button = styled.button`
+  outline: none;
+  background-color: ${({ theme }) => theme.color.secondary };
+  border: 2px solid ${({ theme }) => theme.color.secondary };
+  padding: 14px 50px;
+  color: ${({ theme }) => theme.color.primary };
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: all .4s ease;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  column-gap: 10px;
+  &:hover {
+    color: ${({ theme }) => theme.color.secondary };
+    background-color: transparent;
+    border: 2px solid ${({ theme }) => theme.color.secondary };
+  }
+  &:active {
+    transform: scale(.8);
+  }
+`

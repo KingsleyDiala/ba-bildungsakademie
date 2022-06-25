@@ -27,7 +27,7 @@ const Contact = () => {
           <EmailContainer>
             <UilEnvelopeAlt className='icon' />
             <h4> Schreiben Sie uns </h4>
-            <a href='mailto:service@ba-bildungsakademie.de'> service@ba-bildungsakademie</a>
+            <a href='mailto:service@ba-bildungsakademie.de'> service@ba-bildungsakademie.de</a>
           </EmailContainer>
 
         </BottomContainer>
