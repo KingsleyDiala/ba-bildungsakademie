@@ -1,9 +1,47 @@
+import Link from 'next/link'
 import React from 'react'
+import styled from 'styled-components'
 
 const MiddleFooter = () => {
   return (
-    <div>MiddleFooter</div>
+    <Section>
+      <Container>
+        <Link href={'/privacy-policy'}> Datenschutz </Link>
+        <Link href={'/impressum'}> Impressum </Link>
+        <Link href={'/privacy-settings'}> Datenschutzeinstellung </Link>
+      </Container>
+    </Section>
   )
 }
 
 export default MiddleFooter
+
+
+// ================== STYLED COMPONENTS ================
+const Section = styled.section`
+  position: relative;
+  top: 120px;
+  background-color: ${({ theme }) => theme.color.secondary };
+  margin-top: 1px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+`;
+const Container = styled.div`
+  color: ${({ theme }) => theme.color.primary };
+  width: 80%;
+  max-width: 1232px;
+  display: flex;
+  column-gap: 1rem;
+  padding: 30px 0;
+  & a {
+    opacity: .7;
+    transition: all .4s ease;
+    &:hover {
+      color: ${({ theme }) => theme.color.accent1 };
+    }
+    &:active {
+      transform: scale(.8);
+    }
+  }
+`;

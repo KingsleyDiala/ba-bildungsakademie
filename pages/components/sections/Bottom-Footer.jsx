@@ -1,9 +1,30 @@
 import React from 'react'
+import styled from 'styled-components';
+
 
 const Footer = () => {
   return (
-    <div>Footer</div>
+    <Section>
+        <p> Copyright BA Bildungsakademie GmbH © 2022. Alle Rechte vorbehalten </p>
+    </Section>
   )
 }
 
 export default Footer;
+
+
+
+// ======================= STYLED COMPONENTS =======================  
+const Section = styled.section`
+  position: relative;
+  top: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: ${({ theme }) => theme.color.bottomFooter };
+  color: ${({ theme }) => theme.color.primary };
+  padding: 20px 20px;
+  & p {
+    opacity: .7;
+  }
+`;

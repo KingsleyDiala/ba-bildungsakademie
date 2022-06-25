@@ -1,9 +1,97 @@
-import React from 'react'
+import React from 'react';
+import styled from 'styled-components';
+import Link from 'next/link';
+
 
 const TopFooter = () => {
   return (
-    <div>TopFooter</div>
+    <Section>
+      <Container>
+
+        <ContactContainer>
+          <h5> KONTAKT </h5>
+          <p> Stotternheimer str. 6/7, 99086 <br /> Erfurt Thüringen Germany </p>
+          <a href='tel:+(+49-160%20944%20820%2049'> +49-160 944 820 49 </a>
+          <a href='mailto:service@ba-bildungsakademie.de'> service@ba-bildungsakademie.de</a>
+        </ContactContainer>
+
+        <QuickLinksContainer>
+          <h5> Schnelle Links </h5>
+          <Link href={'/about'}> Über uns </Link>
+          <Link href={'/contact'}> Kontakt </Link>
+          <Link href={'/faq'}> FAQs </Link>
+          <Link href={'/registration'}> Registration </Link>
+        </QuickLinksContainer>
+
+        <CourseContainer>
+          <h5> Neue Kurse </h5>
+          <a href='#'> Deutschkurs </a>
+          <a href='#'> Englischkurs </a>
+          <a href='#'> JobCoaching </a>
+          <a href='#'> Bewerbungstraining </a>
+        </CourseContainer>
+
+        <UsefulLinks>
+          <h5> Nützliche Links </h5>
+          <Link href={'/privacy-policy'}> Datenschutz </Link>
+          <Link href={'/impressum'}> Impressum </Link>
+          <Link href={'/privacy-settings'}> Datenschutzeinstellung </Link>
+        </UsefulLinks>
+      </Container>
+    </Section>
   )
 }
 
-export default TopFooter
+export default TopFooter;
+
+
+
+//================ STYLED COMPONENTS ==================
+const Section = styled.section`
+  position: relative;
+  width: 100%;
+  height: fit-content;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: ${({ theme }) => theme.color.secondary };
+  top: 120px;
+`;
+const Container = styled.div`
+  color: ${({ theme }) => theme.color.primary };
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 100px 0;
+  width: 80%;
+  max-width: 1232px;
+  column-gap: 2rem;
+  & div {
+    display: flex;
+    flex-direction: column;
+    row-gap: 1rem;
+    flex: 1;
+  }
+  & h5 {
+    margin: 0 0 2rem 0;
+    opacity: .9;
+  }
+  & a {
+    opacity: .7;
+    transition: all .4s ease;
+    &:hover {
+      color: ${({ theme }) => theme.color.accent1 };
+      transform: scale(1.03);
+    }
+    &:active {
+      transform: scale(.8);
+    }
+  }
+  & p {
+    opacity: .7;
+  }
+`;
+const ContactContainer = styled.div``;
+const QuickLinksContainer = styled.div``;
+const CourseContainer = styled.div``;
+const UsefulLinks = styled.div``;
