@@ -19,10 +19,10 @@ const BottomHeader = () => {
           </Link>
         </LogoContainer>
         <NavContainer>
-          <Link href={'/home'} > Startseite </Link>
-          <Link href={'/about'}> Über uns </Link>
-          <Link href={'/courses'}> Kurse </Link>
-          <Link href={'consultation'}> Beratung </Link>
+          <Link href={'/startseite'} > Startseite </Link>
+          <Link href={'/uber-uns'}> Über uns </Link>
+          <Link href={'/kurse'}> Kurse </Link>
+          <Link href={'beratung'}> Beratung </Link>
           <Link href={'/kontakt'}> Kontakt </Link>
           <Link href={'/'}> Mehr </Link>
         </NavContainer>

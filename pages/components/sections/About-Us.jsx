@@ -3,7 +3,7 @@ import React from 'react'
 import styled from 'styled-components';
 import about from '../../../public/assests/about.jpg'
 
-const AboutUs = () => {
+const AboutSection = () => {
   return (
     <About>
       <Container>
@@ -22,7 +22,7 @@ const AboutUs = () => {
   )
 }
 
-export default AboutUs;
+export default AboutSection;
 
 
 

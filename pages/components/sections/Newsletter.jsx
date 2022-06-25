@@ -34,7 +34,7 @@ const Section = styled.section`
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: ${({ theme }) => theme.color.lightGray };
+  background-color: #f2f4f7;
 `;
 const Container = styled.div`
   height: fit-content;
@@ -57,6 +57,7 @@ const ContainerLeft = styled.div`
   }
   & p {
     opacity: .6;
+    font-size: 1rem;
   }
 `;
 const ContainerRight = styled.div`

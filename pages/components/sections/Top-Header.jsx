@@ -25,7 +25,7 @@ const TopHeader = () => {
         </LeftContainer>
 
         <RightContainer>
-          <Link href={'/contact'}> Kontakt </Link>
+          <Link href={'/kontakt'}> Kontakt </Link>
           <Link href={'/impressum'}>Impressum</Link>
           <UilFacebookF size={20} />
           <UilLinkedin size={20} />

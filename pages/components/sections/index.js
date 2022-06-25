@@ -1,5 +1,5 @@
 
-export { default as About } from './About-Us'
+export { default as AboutSection } from './About-Us'
 export { default as Benefits } from './Benefits'
 export { default as CallToAction } from './Call-to-action'
 export { default as Contact } from './Contact'

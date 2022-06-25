@@ -17,10 +17,10 @@ const TopFooter = () => {
 
         <QuickLinksContainer>
           <h5> Schnelle Links </h5>
-          <Link href={'/about'}> Über uns </Link>
-          <Link href={'/contact'}> Kontakt </Link>
+          <Link href={'/uber-uns'}> Über uns </Link>
+          <Link href={'/kontakt'}> Kontakt </Link>
           <Link href={'/faq'}> FAQs </Link>
-          <Link href={'/registration'}> Registration </Link>
+          <Link href={'/anmeldung'}> Registration </Link>
         </QuickLinksContainer>
 
         <CourseContainer>
@@ -33,9 +33,9 @@ const TopFooter = () => {
 
         <UsefulLinks>
           <h5> Nützliche Links </h5>
-          <Link href={'/privacy-policy'}> Datenschutz </Link>
+          <Link href={'/datenschutz'}> Datenschutz </Link>
           <Link href={'/impressum'}> Impressum </Link>
-          <Link href={'/privacy-settings'}> Datenschutzeinstellung </Link>
+          <Link href={'/datenschutzeinstellungen'}> Datenschutzeinstellung </Link>
         </UsefulLinks>
       </Container>
     </Section>
