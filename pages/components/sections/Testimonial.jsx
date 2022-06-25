@@ -1,9 +1,193 @@
-import React from 'react'
+
+import styled from 'styled-components'
+import React, { useRef, useState } from "react";
+import FormatQuoteIcon from '@mui/icons-material/FormatQuote';
+// Import Swiper React components
+import { Swiper, SwiperSlide } from "swiper/react";
+import Rating from '@mui/material/Rating';
+import Image from 'next/image';
+
+// Import Swiper styles
+import "swiper/css";
+import "swiper/css/pagination";
+
+
+
+// import required modules
+import { Pagination, Navigation } from "swiper";
+
+
 
 const Testimonial = () => {
   return (
-    <div>Testimonial</div>
+    <TestimonialContainer>
+      <Container>
+        <TopContainer>
+          <h4> Lesen Sie, was unsere Kunden sagen </h4>
+          <p> Zeugnisse von einigen unserer registrierten Kunden </p>
+        </TopContainer>
+        <BottomContainer>
+          <Swiper
+        slidesPerView={4}
+        centeredSlides={true}
+        spaceBetween={30}
+        grabCursor={true}
+        pagination={{
+          clickable: true,
+        }}
+            navigation={true}
+        modules={[Pagination, Navigation ]}
+        className="mySwiper"
+      >
+            {
+              [1, 2, 3, 4, 5, 6].map((item, index) => (
+                <SwiperSlide key={index}>
+              <Item>
+                <ContainerTop>
+                  <FormatQuoteIcon className='quote'  />
+
+                  <p> Ich habe zwei Sommer lang an Kursen teilgenommen, um Englisch zu lernen. Ich habe Privatunterricht bei Benjamin Anthony besucht. Die Zeit war unbezahlbar, positiv, lustig und sehr lehrreich. Marie Claire ist kreativ, daher plane ich, spätestens im nächsten Sommer zu meinem Studium an der BA Bildungsakademie zurückzukehren.  </p>
+                  <div>
+                    <Rating className='rating' name="read-only" value={5} readOnly  />
+                  </div>
+
+                </ContainerTop>
+                <ContainerBottom>
+                  <ImageContainer></ImageContainer>
+                  <h6> Elizabeth Sofia </h6>
+                  <p> General English Course</p>
+                </ContainerBottom>
+              </Item>
+        </SwiperSlide>
+              ))
+            }
+          </Swiper>
+          
+        </BottomContainer>
+      </Container>
+    </TestimonialContainer>
   )
 }
 
-export default Testimonial
+export default Testimonial;
+
+
+
+// ================== STYLED COMPONENTS ===================
+const TestimonialContainer = styled.section`
+  position: relative;
+  top: 120px;
+  width: 100%;
+  height: fit-content;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+`;
+const Container = styled.div`
+  width: 80%;
+  max-width: 1232px;
+  padding: 100px 0;
+  display: flex;
+  flex-direction: column;
+  height: fit-content;
+  row-gap: 4rem;
+  align-items: center;
+`;
+const TopContainer = styled.div`
+  text-align: center;
+  & p {
+    opacity: .6;
+  }
+  & h4 {
+    opacity: 0.9;
+  }
+`;
+const BottomContainer = styled.div`
+  width: 75%;
+  max-width: 1132px;
+  height: fit-content;
+  position: relative;
+  & .mySwiper {
+    height: fit-content;
+    width: 100%;
+  }
+  & .swiper-slide {
+    width: 350px !important;
+    height: fit-content;
+    text-align: center;
+    font-size: 18px;
+    padding-bottom: 80px;
+    padding-top: 40px;
+
+  /* Center slide text vertically */
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  -webkit-align-items: center;
+  align-items: center;
+  }
+`;
+const Item = styled.div`
+  height: fit-content;
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+`;
+const ContainerTop = styled.div`
+  position: relative;
+  display: flex !important;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  row-gap: 1rem;
+  width: 100%;
+  height: fit-content;
+  padding: 40px 40px 60px 40px;
+  border-radius: 10px;
+  box-shadow: 3px 3px 8px 4px rgba(0,0,0, .1);
+  & .quote {
+    width: 70px;
+    height: 70px;
+    opacity: .9;
+    color: ${({ theme }) => theme.color.secondary2 };
+  }
+  & p {
+    line-height: 1.4rem;
+    opacity: .8;
+  }
+`;
+const ContainerBottom = styled.div`
+  display: flex !important;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  height: fit-content;
+  width: 100%;
+  & h6 {
+    margin-bottom: 0;
+    margin-top: -1rem;
+    opacity: 0.9;
+  }
+  & p {
+    opacity: 0.6;
+  }
+`;
+const ImageContainer = styled.div`
+  background-color: gray;
+  width: 80px !important;
+  height: 80px !important;
+  border-radius: 50%;
+  position: relative;
+  top: -2.3rem;
+`;

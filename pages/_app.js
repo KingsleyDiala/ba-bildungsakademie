@@ -2,6 +2,8 @@ import '../styles/globals.css'
 import { ThemeProvider } from 'styled-components'
 import "slick-carousel/slick/slick.css"; 
 import "slick-carousel/slick/slick-theme.css";
+// eslint-disable-next-line
+import "swiper/css/bundle";
 
 
 // ================== GLOBAL THEME ==============
