@@ -2,6 +2,7 @@
 import styled from 'styled-components'
 import React, { useRef, useState } from "react";
 import FormatQuoteIcon from '@mui/icons-material/FormatQuote';
+import { device } from '../../../public/breakpoints';
 // Import Swiper React components
 import { Swiper, SwiperSlide } from "swiper/react";
 import Rating from '@mui/material/Rating';
@@ -93,6 +94,9 @@ const Container = styled.div`
   height: fit-content;
   row-gap: 4rem;
   align-items: center;
+  @media ${device.mobileL} {
+    width: 100%;
+  }
 `;
 const TopContainer = styled.div`
   text-align: center;
@@ -101,6 +105,9 @@ const TopContainer = styled.div`
   }
   & h4 {
     opacity: 0.9;
+  }
+  @media ${device.mobileL} {
+    padding: 0 5%;
   }
 `;
 const BottomContainer = styled.div`
@@ -133,6 +140,9 @@ const BottomContainer = styled.div`
   -ms-flex-align: center;
   -webkit-align-items: center;
   align-items: center;
+  }
+  @media ${device.mobileL} {
+    width: 100%;
   }
 `;
 const Item = styled.div`

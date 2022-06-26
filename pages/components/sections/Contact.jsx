@@ -1,6 +1,7 @@
 import React from 'react'
 import styled from 'styled-components'
 import { UilLocationPoint, UilPhoneVolume, UilEnvelopeAlt } from '@iconscout/react-unicons'
+import { device } from '../../../public/breakpoints'
 
 const Contact = () => {
   return (
@@ -49,6 +50,7 @@ const ContactContainer = styled.div`
   align-items: center;
   background-color: ${({ theme }) => theme.color.secondary };
   top: 120px;
+  overflow: hidden;
 `;
 const Container = styled.section`
   color: ${({ theme }) => theme.color.primary };
@@ -61,6 +63,12 @@ const Container = styled.section`
   row-gap: 3rem;
   justify-content: center;
   align-items: center;
+  @media ${device.laptop} {
+    width: 90%;
+  }
+  @media ${device.mobileL} {
+    width: 95%;
+  }
 `;
 const TopContainer = styled.div`
   width: 100%;
@@ -103,6 +111,21 @@ const BottomContainer = styled.div`
     }
     &:active {
       transform: scale(.8);
+    }
+  }
+  @media ${device.tablet} {
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: flex-start;
+    row-gap: 3rem;
+    column-gap: 4rem;
+    & .icon {
+      width: 40px;
+      height: 40px;
+    }
+    & h4 {
+      font-size: 1.2rem;
+      margin-top: 1rem;
     }
   }
 `;

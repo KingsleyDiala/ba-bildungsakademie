@@ -4,6 +4,7 @@ import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 // eslint-disable-next-line
 import "swiper/css/bundle";
+import CssBaseline from '@mui/material/CssBaseline';
 
 
 // ================== GLOBAL THEME ==============
@@ -23,7 +24,9 @@ const theme = {
 function MyApp({ Component, pageProps }) {
   return (
     <ThemeProvider theme={theme}>
-      <Component {...pageProps} />
+      <CssBaseline>
+        <Component {...pageProps} />
+      </CssBaseline>
     </ThemeProvider>
       )
 }

@@ -2,6 +2,7 @@ import React from 'react'
 import styled from 'styled-components'
 import Image from 'next/image'
 import benefit from '../../../public/assests/benefit.jpg'
+import {device} from '../../../public/breakpoints'
 
 const Benefits = () => {
   return (
@@ -37,6 +38,7 @@ const Benefit = styled.section`
   align-items: center;
   position: relative;
   top: 120px;
+  overflow: hidden;
 `;
 const Container = styled.div`
   padding: 100px 0;
@@ -47,6 +49,9 @@ const Container = styled.div`
   justify-content: center;
   flex-direction: column;
   background-color: ${({ theme }) => theme.color.lightGray };
+  @media ${device.mobileL} {
+    width: 100%;
+  }
 `;
 const TopContainer = styled.div`
   display: flex;
@@ -57,12 +62,32 @@ const TopContainer = styled.div`
     margin-bottom: 0rem;
     opacity: .5;
     color: ${({ theme }) => theme.color.secondary };
+    margin-top: 0;
   }
   & h1 {
     margin-bottom: 0;
     margin-top: 0;
     opacity: 0.9;
     color: ${({ theme }) => theme.color.secondary };
+  }
+  @media ${device.tablet} {
+    row-gap: 0rem;
+    & h1 {
+      font-size: 3.5rem;
+    }
+    & h5 {
+      font-size: 1.3rem;
+    }
+  }
+  @media ${device.mobileL} {
+    width: 100%;
+    padding: 30px 5%;
+    & h1 {
+      font-size: 2.5rem;
+    }
+    & h5 {
+      font-size: 1.2rem;
+    }
   }
 `;
 const BottomContainer = styled.div`
@@ -75,12 +100,27 @@ const BottomContainer = styled.div`
   column-gap: 1rem;
   justify-content: space-between;
   & p {
+    max-width: 500px;
     width: 48%;
     line-height: 1.6rem;
     font-size: 1.07rem;
     opacity: .7;
   }
+  @media ${device.tablet} {
+    padding: 0px 80px;
+    flex-direction: column;
+    row-gap: 2rem;
+  }
+  & p {
+    width: 100%;
+  }
+  @media ${device.mobileL} {
+    width: 100%;
+    padding: 0 5%;
+  }
 `;
+
+
 const ImageContainer = styled.div`
   position: relative;
   width: 46%;
@@ -88,4 +128,8 @@ const ImageContainer = styled.div`
   overflow: hidden;
   box-shadow: 10px 10px 30px 15px rgba(0, 0, 0, .1);
   transition: all .4s ease;
+
+  @media ${device.tablet} {
+    width: 100%;
+  }
 `;

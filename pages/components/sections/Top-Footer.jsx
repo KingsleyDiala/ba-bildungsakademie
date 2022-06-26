@@ -1,6 +1,7 @@
 import React from 'react';
 import styled from 'styled-components';
 import Link from 'next/link';
+import { device } from '../../../public/breakpoints';
 
 
 const TopFooter = () => {
@@ -48,6 +49,7 @@ export default TopFooter;
 
 //================ STYLED COMPONENTS ==================
 const Section = styled.section`
+  overflow: hidden;
   position: relative;
   width: 100%;
   height: fit-content;
@@ -89,6 +91,17 @@ const Container = styled.div`
   }
   & p {
     opacity: .7;
+  }
+  @media ${device.laptop} {
+    width: 90%;
+  }
+  @media ${device.tablet} {
+    flex-wrap: wrap;
+    column-gap: 4rem;
+    row-gap: 4rem;
+    & h5 {
+      margin: 0;
+    }
   }
 `;
 const ContactContainer = styled.div``;

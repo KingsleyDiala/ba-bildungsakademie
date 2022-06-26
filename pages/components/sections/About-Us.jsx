@@ -2,6 +2,7 @@ import Image from 'next/image';
 import React from 'react'
 import styled from 'styled-components';
 import about from '../../../public/assests/about.jpg'
+import { device } from '../../../public/breakpoints';
 
 const AboutSection = () => {
   return (
@@ -46,12 +47,21 @@ const Container = styled.div`
   align-items: center;
   column-gap: 4rem;
 
+  @media ${device.tablet} {
+    flex-direction: column;
+    row-gap: 3rem;
+    width: 90%;
+  }
+  @media ${device.tablet} {
+    row-gap: 1rem;
+  }
 `
 const LeftContainer = styled.div`
   color: ${({ theme }) => theme.color.primary };
   width: 55%;
   & h3 {
     font-size: 2.6rem;
+    margin: 0;
   }
   & p {
     font-size: 1.1rem;
@@ -65,6 +75,16 @@ const LeftContainer = styled.div`
   & .bottom {
     opacity: .7;
   }
+
+  @media ${device.tablet} {
+    width: 100%;
+  }
+
+  @media ${device.mobileL} {
+    & .top {
+      margin-top: 1rem;
+    }
+  }
 `
 const RightContainer = styled.div`
   overflow: hidden;
@@ -74,4 +94,8 @@ const RightContainer = styled.div`
   height: 312px;
   overflow: hidden;
   position: relative;
+
+  @media ${device.tablet} {
+    width: 100%;
+  }
 `

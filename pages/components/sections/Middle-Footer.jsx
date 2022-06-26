@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import React from 'react'
 import styled from 'styled-components'
+import { device } from '../../../public/breakpoints'
 
 const MiddleFooter = () => {
   return (
@@ -26,6 +27,7 @@ const Section = styled.section`
   display: flex;
   justify-content: center;
   align-items: center;
+  overflow: hidden;
 `;
 const Container = styled.div`
   color: ${({ theme }) => theme.color.primary };
@@ -43,5 +45,10 @@ const Container = styled.div`
     &:active {
       transform: scale(.8);
     }
+  }
+  @media ${device.tablet} {
+    width: 90%;
+    flex-wrap: wrap;
+    row-gap: 1rem;
   }
 `;

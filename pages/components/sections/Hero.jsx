@@ -1,7 +1,5 @@
-import React, { Component } from "react";
+import React from "react";
 import styled from 'styled-components';
-import Carousel from 'react-multi-carousel';
-import 'react-multi-carousel/lib/styles.css';
 import hero1 from '../../../public/assests/hero1.jpg';
 import hero2 from '../../../public/assests/hero2.jpg';
 import hero3 from '../../../public/assests/hero3.jpg';
@@ -46,26 +44,25 @@ const Hero = () => {
           />
           <Gradient></Gradient>
           <TextBox>
-            <h1>WEITERBILDUNG <br /> BEGINNT HIER</h1>
+            <h1>WEITERBILDUNG <br /> <span>BEGINNT HIER</span></h1>
             <p>Die BA Bildungsakademie GmbH ist eine Einrichtung, die sich um die fachlichen und kommunikativen Belange von Privat- und Geschäftsleuten kümmert.</p>
-            <BtnOutlined color={'primary'} text={' Mehr Erfahren'} />
+            <BtnOutlined color={'primary'} text={'Mehr Erfahren'} />
             </TextBox>
-            <BtnOutlined text={' Mehr Erfahren'} />
         </Slide>
         </SwiperSlide>
 
 
         <SwiperSlide>
           <Slide> 
-          <Image objectFit="cover" className="img" layout="fill" placeholder="blur"
+            <Image height={800} width={'100vw'} objectFit="cover" className="img" layout="fill" placeholder="blur"
     src={hero2}
           />
           <Gradient></Gradient>
           <TextBox>
-            <h1>Wir Sind Ihre <br /> Arbeitsvermittler </h1>
-            <p>Die BA Bildungsakademie GmbH ist eine Einrichtung, die sich um die fachlichen und kommunikativen Belange von Privat- und Geschäftsleuten kümmert.</p>
+            <h1><span>Wir sind Ihre</span> <br /> Arbeitsvermittler </h1>
+              <p>Die BA Bildungsakademie GmbH ist eine Einrichtung, die sich um die fachlichen</p>
+              <BtnOutlined text={'Mehr Erfharen'} />
             </TextBox>
-            <BtnOutlined text={'Mehr Erfahren'} />
         </Slide>
         </SwiperSlide>
 
@@ -78,10 +75,10 @@ const Hero = () => {
           />
           <Gradient></Gradient>
           <TextBox>
-            <h1>Wir sind ihr <br /> Fahrleher</h1>
+            <h1> <span>Wir sind</span> ihr <br /> Fahrleher</h1>
               <p>Die BA Bildungsakademie GmbH ist eine Einrichtung, die sich um die fachlichen und kommunikativen Belange von Privat- und Geschäftsleuten kümmert.</p>
+              <BtnOutlined text={'Mehr Erfahren'} />
             </TextBox>
-            <BtnOutlined text={'Mehr Erfahren'} />
         </Slide>
         </SwiperSlide>
       </Swiper>
@@ -122,8 +119,13 @@ const Gradient = styled.div`
   left: 0;
   background: linear-gradient(270deg, rgba(6,27,87,0) 21%, rgba(6,27,87,1) 87%);
   z-index: 1;
+  @media ${device.tablet} {
+    background-image: radial-gradient(circle, #0b3574, #004581, #00558c, #006596, #18759e);
+    opacity: .7;
+  }
 `
 const TextBox = styled.div`
+  position: relative;
   width: 40%;
   height: fit-content;
   padding: 20px 0;
@@ -141,5 +143,28 @@ const TextBox = styled.div`
   & h1 {
     text-transform: uppercase;
   }
-  
+  @media ${device.laptop} {
+    top: 35%;
+    & h1 {
+      font-size: 3rem;
+    }
+  }
+  @media ${device.tablet} {
+    top: 20%;
+  }
+  @media ${device.mobileL} {
+    width: 100%;
+    & p {
+      width: 90%;
+      opacity: .9;
+      font-weight: 500;
+    }
+    & h1 {
+      width: 80%;
+      font-size: 2rem;
+    }
+    & span {
+      font-size: 3rem;
+    }
+  }
 `

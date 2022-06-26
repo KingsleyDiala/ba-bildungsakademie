@@ -42,6 +42,7 @@ export default TopHeader
 
 // ================== STYLED COMPONENTS ===================
 const Header = styled.section`
+overflow: hidden;
   width: 100%;
   height: 40px;
   display: grid;

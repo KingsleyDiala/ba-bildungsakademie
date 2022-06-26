@@ -16,6 +16,7 @@ export default Footer;
 
 // ======================= STYLED COMPONENTS =======================  
 const Section = styled.section`
+  overflow: hidden;
   position: relative;
   top: 120px;
   display: flex;

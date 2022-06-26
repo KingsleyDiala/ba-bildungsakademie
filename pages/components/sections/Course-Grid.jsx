@@ -83,6 +83,7 @@ const CoursesContainer = styled.section`
   display: flex;
   justify-content: center;
   align-items: center;
+  overflow: hidden;
 `
 const Container = styled.div`
   padding: 100px 0;

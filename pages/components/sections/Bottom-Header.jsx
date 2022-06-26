@@ -37,6 +37,7 @@ export default BottomHeader;
 
 // ==================== STYLED COMPONENTS =====================
 const Header = styled.section`
+  overflow: hidden;
   width: 100%;
   height: 90px;
   display: grid;

@@ -1,6 +1,6 @@
 import React from 'react'
 import styled, { ThemeConsumer } from 'styled-components';
-import BtnDarkOutline from './Btn_Dark_Out';
+import { device } from '../../../public/breakpoints';
 
 
 const Newsletter = () => {
@@ -27,6 +27,7 @@ export default Newsletter;
 
 // ================ STYLED COMPONENTS ================
 const Section = styled.section`
+  overflow: hidden;
   position: relative;
   top: 120px;
   width: 100%;
@@ -45,6 +46,13 @@ const Container = styled.div`
   justify-content: space-between;
   align-items: center;
   padding: 100px 0;
+  @media ${device.laptop} {
+    width: 90%;
+  }
+  @media ${device.tablet} {
+    flex-direction: column;
+    row-gap: 2rem;
+  }
 `;
 const ContainerLeft = styled.div`
   height: fit-content;
@@ -58,6 +66,9 @@ const ContainerLeft = styled.div`
   & p {
     opacity: .6;
     font-size: 1rem;
+  }
+  @media ${device.tablet} {
+    width: 100%;
   }
 `;
 const ContainerRight = styled.div`
@@ -94,6 +105,21 @@ const ContainerRight = styled.div`
     }
     &:focus {
       outline-color: ${({ theme }) => theme.color.secondary };
+    }
+  }
+  @media ${device.laptop} {
+    width: 58%;
+  }
+  @media ${device.tablet} {
+    width: 100%;
+  }
+  @media ${device.mobileL} {
+    & form {
+      flex-direction: column;
+      row-gap: 1rem;
+    }
+    & input {
+      width: 100%;
     }
   }
 `;

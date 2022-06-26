@@ -2,6 +2,7 @@ import React from 'react'
 import styled from 'styled-components';
 import BtnDarkOutline from './Btn_Dark_Out';
 import { UilComments, UilBookReader, UilUserArrows, UilUserMd } from '@iconscout/react-unicons'
+import { device } from '../../../public/breakpoints';
 
 const OurMethod = () => {
   return (
@@ -54,6 +55,8 @@ const Method = styled.div`
   display: flex;
   justify-content: center;
   align-items: center;
+  overflow: hidden;
+
 `;
 const Container = styled.div`
   max-width: 1232px;
@@ -64,6 +67,13 @@ const Container = styled.div`
   column-gap: 3rem;
   justify-content: space-between;
   align-items: center;
+  @media ${device.laptopM} {
+    width: 90%;
+  }
+  @media ${device.tablet} {
+    flex-direction: column;
+    row-gap: 2rem;
+  }
 `;
 const LeftContainer = styled.div`
   height: fit-content;
@@ -85,6 +95,25 @@ const LeftContainer = styled.div`
     opacity: .7;
     margin-bottom: 3rem;
   }
+  @media ${device.laptopM} {
+    width: 45%;
+  }
+  @media ${device.tablet} {
+    width: 100%;
+    & .bottom {
+      margin-bottom: 2rem;
+    }
+    & .top {
+      margin-bottom: 2rem;
+    }
+  }
+  @media ${device.mobileL} {
+    padding: 0;
+    & h3 {
+      margin: 0;
+    }
+  }
+ 
 `;
 const RightContainer = styled.div`
   width: 48%;
@@ -101,6 +130,15 @@ const RightContainer = styled.div`
   & .margin-bottom {
     margin-bottom: 4rem;
   }
+  @media ${device.laptopM} {
+    width: 55%;
+  }
+  @media ${device.tablet} {
+    width: 100%;
+  }
+  @media ${device.mobileL} {
+    row-gap: 1rem;
+  }
 `;
 const Item = styled.div`
   height: 250px;
@@ -108,7 +146,7 @@ const Item = styled.div`
   max-width: 230px;
   background-color: ${({ theme }) => theme.color.secondary};
   border-radius: 5px;
-  color: ${({ theme }) => theme.color.primary};
+  color: ${({ theme }) => theme.color.primary };
   padding: 40px;
   position: relative;
   display: flex;
@@ -129,5 +167,21 @@ const Item = styled.div`
       background-color: ${({ theme }) => theme.color.accent2 };
     color: ${({ theme }) => theme.color.secondary };
     }
+  }
+  @media ${device.laptopM} {
+    & P {
+      font-size: 1rem;
+    }
+  }
+  @media ${device.tablet} {
+    width: 45%;
+  }
+  @media ${device.mobileL} {
+    width: 100%;
+    max-width: 100%;
+    align-items: center;
+  }
+  & p {
+    text-align: center;
   }
 `;
