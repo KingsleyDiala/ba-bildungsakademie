@@ -113,7 +113,12 @@ const LeftContainer = styled.div`
       margin: 0;
     }
   }
- 
+  @media ${device.mobileS} {
+    & h3 {
+      font-size: 2.5rem;
+    }
+  }
+
 `;
 const RightContainer = styled.div`
   width: 48%;
@@ -157,6 +162,7 @@ const Item = styled.div`
   & p {
     font-size: 1.2rem;
     font-weight: 500;
+    text-align: left !important;
   }
   &:hover {
     background-color: ${({ theme }) => theme.color.accent1 };
@@ -182,6 +188,6 @@ const Item = styled.div`
     align-items: center;
   }
   & p {
-    text-align: center;
+    text-align: center !important;
   }
 `;

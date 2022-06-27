@@ -59,7 +59,7 @@ const Container = styled.section`
     flex-direction: column;
   }
   @media ${device.mobileL} {
-    width: 95%;
+    width: 90%;
   }
 `;
 const LeftContainer = styled.section`
