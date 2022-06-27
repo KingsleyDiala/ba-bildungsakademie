@@ -19,7 +19,7 @@ const BtnOutlined = ({ text }) => {
   &:hover {
     color: ${({ theme }) => theme.color.secondary };
     background-color: ${({ theme }) => theme.color.primary };
-    border: 2px solid ${({ theme }) => theme.color.secondary2 };
+    border: 2px solid ${({ theme }) => theme.color.secondary };
   }
   &:active {
     transform: scale(.8);
