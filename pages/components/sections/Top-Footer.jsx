@@ -58,6 +58,10 @@ const Section = styled.section`
   justify-content: center;
   background-color: ${({ theme }) => theme.color.secondary };
   top: 130px;
+  @media ${device.tablet} {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+  }
 `;
 const Container = styled.div`
   color: ${({ theme }) => theme.color.primary };

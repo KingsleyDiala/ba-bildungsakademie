@@ -49,3 +49,13 @@ p {
   font-size: 16px;
   margin-bottom: 6px; 
 }
+
+
+@media (max-width: 200px) {
+  html {
+    background-color: #00062D;
+  }
+  body {
+    display: none;
+  }
+}

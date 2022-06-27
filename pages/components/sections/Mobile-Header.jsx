@@ -26,6 +26,8 @@ const Header = styled.section`
   background-color: ${({ theme }) => theme.color.secondary };
   z-index: 10;
   position: fixed;
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
   @media ${device.tablet} {
     display: block;
   }

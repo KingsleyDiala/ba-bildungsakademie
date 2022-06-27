@@ -107,7 +107,7 @@ const HeroContainer = styled.div`
   }
   @media ${ device.tablet } {
     top: 0px;
-    padding-top: 95px;
+    padding-top: 70px;
   }
 `
 const Slide = styled.div`
