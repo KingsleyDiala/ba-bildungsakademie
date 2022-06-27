@@ -1,6 +1,6 @@
 import React from 'react';
 import styled from 'styled-components';
-import { UilFacebookF, UilLinkedin, UilWhatsapp, UilPhone, UilEnvelope } from '@iconscout/react-unicons'
+import { UilFacebookF, UilLinkedin, UilWhatsapp, UilPhone, UilEnvelope } from '@iconscout/react-unicons';
 import Link from 'next/link';
 import { device } from '../../../public/breakpoints';
 

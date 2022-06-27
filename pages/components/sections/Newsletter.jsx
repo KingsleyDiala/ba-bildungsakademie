@@ -29,7 +29,7 @@ export default Newsletter;
 const Section = styled.section`
   overflow: hidden;
   position: relative;
-  top: 120px;
+  top: 130px;
   width: 100%;
   height: fit-content;
   display: flex;

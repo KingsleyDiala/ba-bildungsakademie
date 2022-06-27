@@ -49,7 +49,7 @@ const ContactContainer = styled.div`
   justify-content: center;
   align-items: center;
   background-color: ${({ theme }) => theme.color.secondary };
-  top: 120px;
+  top: 130px;
   overflow: hidden;
 `;
 const Container = styled.section`

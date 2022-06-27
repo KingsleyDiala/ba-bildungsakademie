@@ -77,7 +77,7 @@ export default Testimonial;
 // ================== STYLED COMPONENTS ===================
 const TestimonialContainer = styled.section`
   position: relative;
-  top: 120px;
+  top: 130px;
   width: 100%;
   height: fit-content;
   display: flex;

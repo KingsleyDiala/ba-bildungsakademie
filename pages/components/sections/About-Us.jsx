@@ -30,13 +30,16 @@ export default AboutSection;
 // =================== STYLED COMPONENTS ====================
 const About = styled.section`
   position: relative;
-  top: 120px;
+  top: 130px;
   height: fit-content;
   width: 100%;
   display: flex;
   align-items: center;
   justify-content: center;
   background-color: ${({ theme }) => theme.color.secondary };
+  @media ${device.mobileL} {
+    top: 90px;
+  }
 `
 const Container = styled.div`
   padding: 100px 0px;

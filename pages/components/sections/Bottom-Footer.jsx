@@ -18,7 +18,7 @@ export default Footer;
 const Section = styled.section`
   overflow: hidden;
   position: relative;
-  top: 120px;
+  top: 130px;
   display: flex;
   align-items: center;
   justify-content: center;

@@ -14,7 +14,7 @@ const BottomHeader = () => {
     <Header>
       <Container>
         <LogoContainer>
-          <Link href={'/home'}>
+          <Link href={'/startseite'}>
             <Image width={60} height={60} src={logo} alt='Logo' />
           </Link>
         </LogoContainer>
@@ -83,7 +83,7 @@ const NavContainer = styled.section`
     &:hover {
       transform: scale(1.03);
       color: ${({ theme }) => theme.color.secondary };
-      border-bottom: 2px solid ${({ theme }) => theme.color.secondary2 };
+      border-bottom: 2px solid ${({ theme }) => theme.color.secondary };
       padding-bottom: 2px;
     }
     &:active {

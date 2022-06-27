@@ -49,7 +49,7 @@ export default OurMethod;
 // =================== STYLED COMPONENTS ===================
 const Method = styled.div`
   position: relative;
-  top: 120px;
+  top: 130px;
   width: 100%;
   height: fit-content;
   display: flex;

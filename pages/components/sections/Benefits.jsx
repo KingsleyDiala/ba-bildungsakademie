@@ -37,7 +37,7 @@ const Benefit = styled.section`
   justify-content: center;
   align-items: center;
   position: relative;
-  top: 120px;
+  top: 130px;
   overflow: hidden;
 `;
 const Container = styled.div`

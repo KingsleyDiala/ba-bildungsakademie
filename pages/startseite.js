@@ -1,11 +1,12 @@
 import React from 'react'
-import { TopHeader, BottomHeader, Hero, CourseGrid, AboutSection, OurMethod, Benefits, Testimonial, Contact, CallToAction, Newsletter, TopFooter, MiddleFooter, BottomFooter } from './components/sections/index';
+import { TopHeader, BottomHeader, Hero, CourseGrid, AboutSection, OurMethod, Benefits, Testimonial, Contact, CallToAction, Newsletter, TopFooter, MiddleFooter, BottomFooter, MobileHeader } from './components/sections/index';
 import Tooltip from './components/component/Tooltip';
 
 const Home = () => {
   return (
     <>
       <Tooltip />
+      <MobileHeader />
       <TopHeader />
       <BottomHeader />
       <Hero />

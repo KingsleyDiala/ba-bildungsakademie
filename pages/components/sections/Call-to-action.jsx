@@ -28,7 +28,7 @@ export default CallToAction;
 // =================== STYLED COMPONENTS ================
 const Section = styled.section`
   position: relative;
-  top: 120px;
+  top: 130px;
   display: flex;
   align-items: center;
   justify-content: center;

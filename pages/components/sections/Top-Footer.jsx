@@ -57,7 +57,7 @@ const Section = styled.section`
   align-items: center;
   justify-content: center;
   background-color: ${({ theme }) => theme.color.secondary };
-  top: 120px;
+  top: 130px;
 `;
 const Container = styled.div`
   color: ${({ theme }) => theme.color.primary };

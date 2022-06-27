@@ -21,7 +21,7 @@ export default MiddleFooter
 // ================== STYLED COMPONENTS ================
 const Section = styled.section`
   position: relative;
-  top: 120px;
+  top: 130px;
   background-color: ${({ theme }) => theme.color.secondary };
   margin-top: 1px;
   display: flex;
