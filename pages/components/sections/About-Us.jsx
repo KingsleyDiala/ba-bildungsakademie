@@ -37,7 +37,7 @@ const About = styled.section`
   align-items: center;
   justify-content: center;
   background-color: ${({ theme }) => theme.color.secondary };
-  @media ${device.mobileL} {
+  @media ${device.tablet} {
     top: 90px;
   }
 `
