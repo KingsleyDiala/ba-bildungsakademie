@@ -13,7 +13,9 @@ import "swiper/css/pagination";
 
 
 // import required modules
-import { Grid, Pagination } from "swiper";
+import { Grid, Pagination, Navigation, Mousewheel, Keyboard, FreeMode, Autoplay } from "swiper";
+import { Mouse } from "@mui/icons-material";
+import { device } from "../../../public/breakpoints";
 
 const CourseGrid = () => {
   return (
@@ -30,28 +32,30 @@ const CourseGrid = () => {
         <MiddleContainer>
 
           <Swiper
-            autoplay={{ delay: 3000 }}
-            slidesPerColumnFill="row"
-            slidesPerView={3}
-            grid={{
-              rows: 2,
-            }}
-            spaceBetween={30}
-            pagination={{
-              clickable: true,
-            }}
-            modules={[Grid, Pagination]}
-            className="mySwiper"
+            autoplay={{
+          delay: 3000,
+          disableOnInteraction: false,
+        }}
+            FreeMode={true}
+            keyboard={true}
+            navigation={true}
+            onNavigationShow={true}
+        slidesPerView={4}
+        grid={{
+          rows: 2,
+        }}
+        spaceBetween={30}
+        pagination={{
+          clickable: true,
+        }}
+        modules={[Grid, Pagination, Navigation, Mousewheel, Keyboard, FreeMode, Autoplay]}
+        className="mySwiper"
       >
-        <SwiperSlide>Slide 1</SwiperSlide>
-        <SwiperSlide>Slide 2</SwiperSlide>
-        <SwiperSlide>Slide 3</SwiperSlide>
-        <SwiperSlide>Slide 4</SwiperSlide>
-        <SwiperSlide>Slide 5</SwiperSlide>
-        <SwiperSlide>Slide 6</SwiperSlide>
-        <SwiperSlide>Slide 7</SwiperSlide>
-        <SwiperSlide>Slide 8</SwiperSlide>
-        <SwiperSlide>Slide 9</SwiperSlide>
+            {
+              [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14].map((item, index) => (
+                <SwiperSlide> <CourseCard title={'Motivationscoaching'} image={courseImage} category={'Coaching'} alt={'man signing documents'} /> </SwiperSlide>
+              ))
+            }
       </Swiper>
 
           {/* {[1, 2, 3, 4, 5, 6, 7, 8].map((item, index) => (
@@ -88,39 +92,53 @@ const CoursesContainer = styled.section`
 const Container = styled.div`
   padding: 100px 0;
   max-width: 1132px;
-  width: 85%;
-  height: 85%;
+  width: 80%;
+  height: 80%;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   row-gap: 5rem;
+  overflow: hidden;
+  @media ${device.laptop} {
+    width: 90%;
+}
+@media ${device.tablet} {
+  width: 95%;
+}
 `
 const TopContainer = styled.div`
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  & h3 {
+    margin: 0;
+    text-align: center;
+    margin-bottom: 1rem;
+  }
   & p {
     opacity: .8rem;
     color: ${({ theme }) => theme.color.secondary2 };
   }
 `
 const MiddleContainer = styled.div`
+  padding: 20px 10px;
   width: 100%;
-  height: fit-content;
-  background-color: aliceblue;
+  height: 700px;
   & .swiper {
   width: 100%;
   height: 100%;
   margin-left: auto;
   margin-right: auto;
-}
+  overflow: visible !important;
+  }
 & .swiper-slide {
   text-align: center;
   font-size: 18px;
   background: #fff;
   height: calc((100% - 30px) / 2) !important;
+  width: 300px !important;
 
   /* Center slide text vertically */
   display: -webkit-box;
@@ -136,7 +154,6 @@ const MiddleContainer = styled.div`
   -webkit-align-items: center;
   align-items: center;
 }
-
 `
 
 const BottomContainer = styled.div``

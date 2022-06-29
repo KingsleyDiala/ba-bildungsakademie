@@ -6,7 +6,8 @@ const CourseCard = ({ index, category, title, image, alt }) => {
   return (
     <Item key={index}>
       <ImageContainer className='item' >
-        <Image  alt={alt} src={image} layout={'fill'} objectFit={'cover'} />
+        <div className='overlay'></div>
+        <Image className='img' placeholder='blur'  alt={alt} src={image} layout={'fill'} objectFit={'cover'} />
       </ImageContainer>
       <TextContainer>
         <p>{ category }</p>
@@ -24,7 +25,7 @@ export default CourseCard;
 
 // ==================== STYLED COMPONENTS ====================
 const Item = styled.div`
-  height: 340px;
+  height: 100%;
   width: 100%;
   border-radius: 0.3rem;
   display: flex;
@@ -36,19 +37,13 @@ const Item = styled.div`
   transition: all .5s ease;
   &:hover {
     box-shadow: 5px 9px 10px 2px rgba(0, 0, 0, .2);
-    & .item {
-      transform: scale(1.05);
+    transition: all .4s ease;
+    & .img {
+      transform: scale(1.1);
       transition: all .5s ease;
-      &::after {
-        content: '';
-        width: 100%;
-        height: 100%;
-        background: rgba(6,27,87,.5);
-        position: absolute;
-        transition: all .4s ease;
-      }
     }
   }
+
 `
 const ImageContainer = styled.div`
   width: 100%;
@@ -56,16 +51,43 @@ const ImageContainer = styled.div`
   background-color: antiquewhite;
   overflow: hidden;
   position: relative;
-  transition: all .5s ease;
+  transition: all .4s ease ;
   cursor: pointer;
   &:active {
-    transform: scale(.8);
+    & .item {
+      transform: scale(.9);
+    }
+  }
+  &:hover {
+    & .overlay {
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,.6);
+    position: absolute;
+    transition: all .4s ease;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    transition: all .4s ease;
+    &::after {
+      content: 'Kursvorschau';
+      width: 100%;
+      height: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: ${({ theme }) => theme.color.accent1 };
+      z-index: 1;
+      font-size: 1rem;
+    }
+  }
   }
 `
 const TextContainer = styled.div`
   width: 100%;
   height: 40%;
   padding: 20px;
+  text-align: left ;
   & h6 {
     margin-top: .3rem;
     font-weight: 500;
@@ -84,7 +106,7 @@ const TextContainer = styled.div`
     font-size: .9rem;
     font-weight: 400;
     opacity: .7;
-    color: ${({ theme }) => theme.color.lightBlue};
+    color: ${({ theme }) => theme.color.secondary2 };
     cursor: pointer;
     transition: all .2s ease;
     &:active {

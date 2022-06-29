@@ -15,7 +15,7 @@ import "swiper/css/pagination";
 
 
 // import required modules
-import { Pagination, Navigation } from "swiper";
+import { Pagination, Navigation, Autoplay } from "swiper";
 
 
 
@@ -29,6 +29,10 @@ const Testimonial = () => {
         </TopContainer>
         <BottomContainer>
           <Swiper
+            autoplay={{
+          delay: 3000,
+          disableOnInteraction: true,
+        }}
         slidesPerView={4}
         centeredSlides={true}
         spaceBetween={30}
@@ -37,7 +41,7 @@ const Testimonial = () => {
           clickable: true,
         }}
             navigation={true}
-        modules={[Pagination, Navigation ]}
+        modules={[Pagination, Navigation, Autoplay ]}
         className="mySwiper"
       >
             {
