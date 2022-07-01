@@ -13,7 +13,7 @@ import "swiper/css/pagination";
 
 
 // import required modules
-import { Grid, Pagination, Navigation, Mousewheel, Keyboard, FreeMode, Autoplay } from "swiper";
+import { Grid, Pagination, Navigation, Mousewheel, Keyboard,  Autoplay } from "swiper";
 import { Mouse } from "@mui/icons-material";
 import { device } from "../../../public/breakpoints";
 
@@ -36,10 +36,8 @@ const CourseGrid = () => {
           delay: 3000,
           disableOnInteraction: false,
         }}
-            FreeMode={true}
             keyboard={true}
             navigation={true}
-            onNavigationShow={true}
         slidesPerView={4}
         grid={{
           rows: 2,
@@ -48,12 +46,12 @@ const CourseGrid = () => {
         pagination={{
           clickable: true,
         }}
-        modules={[Grid, Pagination, Navigation, Mousewheel, Keyboard, FreeMode, Autoplay]}
+        modules={[Grid, Pagination, Navigation, Mousewheel, Keyboard, Autoplay]}
         className="mySwiper"
       >
             {
               [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14].map((item, index) => (
-                <SwiperSlide> <CourseCard title={'Motivationscoaching'} image={courseImage} category={'Coaching'} alt={'man signing documents'} /> </SwiperSlide>
+                <SwiperSlide key={index}> <CourseCard title={'Motivationscoaching'} image={courseImage} category={'Coaching'} alt={'man signing documents'} /> </SwiperSlide>
               ))
             }
       </Swiper>

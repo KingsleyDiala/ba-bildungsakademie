@@ -1,5 +1,5 @@
 import React from 'react'
-import { TopHeader, BottomHeader, Hero, CourseGrid, AboutSection, OurMethod, Benefits, Testimonial, Contact, CallToAction, CallToAction2, Newsletter, TopFooter, MiddleFooter, BottomFooter, MobileHeader } from './components/sections/index';
+import { TopHeader, BottomHeader, Hero, CourseGrid, AboutSection, OurMethod, Benefits, Testimonial, ContactSection, CallToAction, CallToAction2, Newsletter, TopFooter, MiddleFooter, BottomFooter, MobileHeader } from './components/sections/index';
 import Tooltip from './components/component/Tooltip';
 
 const Home = () => {
@@ -16,7 +16,7 @@ const Home = () => {
       <Benefits />
       <CallToAction2 />
       <Testimonial />
-      <Contact />
+      <ContactSection />
       <CallToAction />
       <Newsletter />
       <TopFooter />

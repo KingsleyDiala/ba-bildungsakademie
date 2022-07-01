@@ -3,7 +3,6 @@ import Link from 'next/link'
 import React from 'react'
 import styled from 'styled-components'
 import logo from '../../../public/assests/logo.png';
-import { UilListUl } from '@iconscout/react-unicons'
 import { device } from '../../../public/breakpoints';
 
 
@@ -22,7 +21,7 @@ const BottomHeader = () => {
           <Link href={'/startseite'} > Startseite </Link>
           <Link href={'/uber-uns'}> Über uns </Link>
           <Link href={'/kurse'}> Kurse </Link>
-          <Link href={'beratung'}> Beratung </Link>
+          <Link href={'/beratung'}> Beratung </Link>
           <Link href={'/kontakt'}> Kontakt </Link>
           <Link href={'/'}> Mehr </Link>
         </NavContainer>

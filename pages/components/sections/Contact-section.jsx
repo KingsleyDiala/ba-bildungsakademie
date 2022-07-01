@@ -1,9 +1,9 @@
-import React from 'react'
-import styled from 'styled-components'
-import { UilLocationPoint, UilPhoneVolume, UilEnvelopeAlt } from '@iconscout/react-unicons'
-import { device } from '../../../public/breakpoints'
+import React from 'react';
+import styled from 'styled-components';
+import { UilLocationPoint, UilPhoneVolume, UilEnvelopeAlt } from '@iconscout/react-unicons';
+import { device } from '../../../public/breakpoints';
 
-const Contact = () => {
+const ContactSection = () => {
   return (
     <ContactContainer>
       <Container>
@@ -37,7 +37,7 @@ const Contact = () => {
   )
 }
 
-export default Contact;
+export default ContactSection;
 
 
 // ==================== STYLED COMPONENTS ====================

@@ -9,7 +9,7 @@ const About = () => {
       <TopHeader />
       <BottomHeader />
       <MobileHeader />
-      <TopBanner text={'Über uns'} />
+      <TopBanner image={'/about.jpg'} alt={'secretary in office'} text={'Über uns'} />
       <AboutSection />
       <Details />
       <DetailBoxes />

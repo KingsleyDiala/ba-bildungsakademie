@@ -27,7 +27,7 @@ export default CourseCard;
 const Item = styled.div`
   height: 100%;
   width: 100%;
-  border-radius: 0.3rem;
+  border-radius: .6rem;
   display: flex;
   flex-direction: column;
   justify-content: center;

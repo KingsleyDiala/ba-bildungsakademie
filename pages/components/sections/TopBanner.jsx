@@ -1,11 +1,13 @@
-import Image from 'next/image'
 import React from 'react'
 import styled from 'styled-components'
 import { device } from '../../../public/breakpoints'
 
-const TopBanner = ({ text }) => {
+const TopBanner = ({ text, image, alt }) => {
   return (
-    <Section>
+    <Section >
+      <div className='img'>
+        <img src={image} alt={alt} />
+      </div>
       <div className='gradient'></div>
       <Container>
         <h3>{ text }</h3>
@@ -25,7 +27,6 @@ const Section = styled.section`
   display: flex;
   justify-content: center;
   align-items: center;
-  background-image: url('/about.jpg');
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -34,6 +35,16 @@ const Section = styled.section`
     width: 100%;
     height: 100%;
     background: linear-gradient(270deg, rgba(6,27,87,0) 21%, rgba(6,27,87,1) 87%);
+  }
+  & img {
+    width: 100%;
+    height: auto;
+    position: absolute;
+    top: 50%;  /* position the top  edge of the element at the middle of the parent */
+    left: 50%; /* position the left edge of the element at the middle of the parent */
+
+    transform: translate(-50%, -50%); /* This is a shorthand of
+                                         translateX(-50%) and translateY(-50%) */
   }
   @media ${device.tablet} {
     display: none;

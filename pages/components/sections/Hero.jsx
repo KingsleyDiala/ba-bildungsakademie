@@ -39,7 +39,7 @@ const Hero = () => {
       >
         <SwiperSlide>
           <Slide>
-          <Image objectFit="cover" className="img" layout="fill" placeholder="blur" height={800} width={'100vw'}
+          <Image objectFit="cover" className="img" layout="fill" placeholder="blur" 
     src={hero1} alt={'Smiling woman'}
           />
           <Gradient></Gradient>
@@ -54,7 +54,7 @@ const Hero = () => {
 
         <SwiperSlide>
           <Slide> 
-            <Image height={800} width={'100vw'} objectFit="cover" className="img" layout="fill" placeholder="blur"
+            <Image  objectFit="cover" className="img" layout="fill" placeholder="blur"
     src={hero2}
           />
           <Gradient></Gradient>
@@ -70,7 +70,7 @@ const Hero = () => {
 
         <SwiperSlide>
           <Slide>
-          <Image objectFit="cover" className="img" layout="fill" placeholder="blur" height={800} width={'100vw'}
+          <Image objectFit="cover" className="img" layout="fill" placeholder="blur" 
     src={hero3}
           />
           <Gradient></Gradient>
