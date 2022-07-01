@@ -1,8 +1,8 @@
 import React from "react";
 import styled from 'styled-components';
 import BtnContained from './Btn_Contained';
-import courseImage from '../../../public/assests/course.jpg';
 import CourseCard from '../component/Course-Card';
+import course from '../../../public/course.jpg'
 // Import Swiper React components
 import { Swiper, SwiperSlide } from "swiper/react";
 
@@ -51,7 +51,7 @@ const CourseGrid = () => {
       >
             {
               [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14].map((item, index) => (
-                <SwiperSlide key={index}> <CourseCard title={'Motivationscoaching'} image={courseImage} category={'Coaching'} alt={'man signing documents'} /> </SwiperSlide>
+                <SwiperSlide key={index}> <CourseCard title={'Motivationscoaching'} image={course} category={'Coaching'} alt={'man signing documents'} /> </SwiperSlide>
               ))
             }
       </Swiper>

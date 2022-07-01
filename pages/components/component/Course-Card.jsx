@@ -25,8 +25,8 @@ export default CourseCard;
 
 // ==================== STYLED COMPONENTS ====================
 const Item = styled.div`
-  height: 100%;
-  width: 100%;
+  height: 320px;
+  width: 270px;
   border-radius: .6rem;
   display: flex;
   flex-direction: column;
@@ -47,7 +47,7 @@ const Item = styled.div`
 `
 const ImageContainer = styled.div`
   width: 100%;
-  height: 60%;
+  height: 190px;
   background-color: antiquewhite;
   overflow: hidden;
   position: relative;
@@ -85,7 +85,7 @@ const ImageContainer = styled.div`
 `
 const TextContainer = styled.div`
   width: 100%;
-  height: 40%;
+  height: 130px;
   padding: 20px;
   text-align: left ;
   & h6 {

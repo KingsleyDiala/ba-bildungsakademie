@@ -96,7 +96,6 @@ const ContainerRight = styled.div`
     border: none;
     transition: all .4s ease;
     &:hover {
-      box-shadow: 4px 5px 10px 3px rgba(0, 0, 0, .3);
       outline-color: ${({ theme }) => theme.color.secondary };
     }
     &:active {
@@ -104,7 +103,8 @@ const ContainerRight = styled.div`
       outline-color: ${({ theme }) => theme.color.secondary };
     }
     &:focus {
-      outline-color: ${({ theme }) => theme.color.secondary };
+      box-shadow: 4px 5px 10px 3px rgba(0, 0, 0, .2);
+      outline: none;
     }
   }
   @media ${device.laptop} {

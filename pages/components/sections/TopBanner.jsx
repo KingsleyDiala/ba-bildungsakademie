@@ -21,6 +21,7 @@ export default TopBanner;
 // =============== STYLED COMPONENTS ==================
 const Section = styled.section`
   position: relative;
+  overflow: hidden;
   top: 130px;
   width: 100%;
   height: 100%;
