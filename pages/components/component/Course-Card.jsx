@@ -2,12 +2,12 @@ import React from 'react';
 import styled from 'styled-components';
 import Image from 'next/image';
 
-const CourseCard = ({ index, category, title, image, alt }) => {
+const CourseCard = ({ index, category, title, image, alt, slug }) => {
   return (
     <Item key={index}>
       <ImageContainer className='item' >
         <div className='overlay'></div>
-        <Image className='img' placeholder='blur'  alt={alt} src={image} layout={'fill'} objectFit={'cover'} />
+        <Image priority='true' className='img' alt={alt} placeholder='blur' blurDataURL={image}  src={image} layout={'fill'} objectFit={'cover'} />
       </ImageContainer>
       <TextContainer>
         <p>{ category }</p>
@@ -38,10 +38,6 @@ const Item = styled.div`
   &:hover {
     box-shadow: 5px 9px 10px 2px rgba(0, 0, 0, .2);
     transition: all .4s ease;
-    & .img {
-      transform: scale(1.1);
-      transition: all .5s ease;
-    }
   }
 
 `
@@ -51,14 +47,26 @@ const ImageContainer = styled.div`
   background-color: antiquewhite;
   overflow: hidden;
   position: relative;
-  transition: all .4s ease ;
+  transition: all .4s ease;
+  position: relative;
   cursor: pointer;
+  &::after {
+    content: '';
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-image: radial-gradient(circle, #0b3574, #004581, #00558c, #006596, #18759e);
+    opacity: .2;
+  }
   &:active {
     & .item {
       transform: scale(.9);
     }
   }
   &:hover {
+    transition: all .4s ease;
     & .overlay {
     width: 100%;
     height: 100%;
@@ -81,6 +89,10 @@ const ImageContainer = styled.div`
       font-size: 1rem;
     }
   }
+  & .img {
+      transform: scale(1.1);
+      transition: all .5s ease;
+    }
   }
 `
 const TextContainer = styled.div`

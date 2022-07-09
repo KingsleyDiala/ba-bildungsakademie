@@ -17,7 +17,8 @@ import { Grid, Pagination, Navigation, Mousewheel, Keyboard,  Autoplay } from "s
 import { Mouse } from "@mui/icons-material";
 import { device } from "../../../public/breakpoints";
 
-const CourseGrid = () => {
+
+const CourseGrid = ({ courses }) => {
   return (
     <CoursesContainer>
       <Container>
@@ -50,20 +51,27 @@ const CourseGrid = () => {
         className="mySwiper"
       >
             {
-              [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14].map((item, index) => (
-                <SwiperSlide key={index}> <CourseCard title={'Motivationscoaching'} image={course} category={'Coaching'} alt={'man signing documents'} /> </SwiperSlide>
+              courses.map((item, index) => (
+                <SwiperSlide key={index}>
+                  <CourseCard
+                    key={index}
+                    title={item.courseHeading}
+                    image={item.featuredImage.url}
+                    category={item.categories[0].name}
+                    alt={item.featuredImage.fileName}
+                    index={index}
+                    slug={item.courseSlug}
+                  />
+                </SwiperSlide>
               ))
             }
-      </Swiper>
-
-          {/* {[1, 2, 3, 4, 5, 6, 7, 8].map((item, index) => (
-            <CourseCard index={index} title={'Motivational Coaching'} image={courseImage} category={'Coaching'} alt={'man signing documents'} />
-          ) )} */}
+          </Swiper>
+          
         </MiddleContainer>
 
 
         <BottomContainer>
-          <BtnContained text={'Alle Kurse ansehen'} />
+          <BtnContained link={'/kurse'} text={'Alle Kurse ansehen'} />
         </BottomContainer>
 
 

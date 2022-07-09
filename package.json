@@ -1,6 +1,7 @@
 {
   "name": "ba-bildungsakademie",
-  "version": "0.1.0",
+  "version": "1.0.0",
+  "description": "The Official Website of Ba Bildungsakademie",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -8,6 +9,8 @@
     "start": "next start",
     "lint": "next lint"
   },
+  "author": "Kingsley Diala",
+  "license": "Kingstine",
   "dependencies": {
     "@emotion/react": "^11.9.3",
     "@emotion/styled": "^11.9.3",

@@ -111,6 +111,9 @@ const HeroContainer = styled.div`
   }
 `
 const Slide = styled.div`
+  width: 100%;
+  height: 100%;
+  position: relative;
 `
 const Gradient = styled.div`
   height: 100%;

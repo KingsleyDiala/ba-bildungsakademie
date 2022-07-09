@@ -14,7 +14,7 @@ const BottomHeader = () => {
       <Container>
         <LogoContainer>
           <Link href={'/startseite'}>
-            <Image width={60} height={60} src={logo} alt='Logo' />
+            <img src='/assests/logo.png' alt='logo' />
           </Link>
         </LogoContainer>
         <NavContainer>
@@ -60,6 +60,11 @@ const Container = styled.section`
   justify-content: space-between;
 `
 const LogoContainer = styled.section`
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 60px;
+  height: 60px;
   transition: all .4s ease;
   &:hover {
     transform: scale(1.04);
@@ -67,6 +72,10 @@ const LogoContainer = styled.section`
   }
   &:active {
     transform: scale(.8);
+  }
+  & img {
+    width: 100%;
+    height: auto;
   }
 `
 

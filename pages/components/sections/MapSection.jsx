@@ -7,7 +7,7 @@ const MapSection = () => {
     <Section>
       <Container>
         <MapContainer>
-          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2510.462363088143!2d11.030420217443845!3d51.0076065!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47a46d6350e2b001%3A0x2088472a8c05365c!2sBA%20Bildungsakademie%20GmbH!5e0!3m2!1sen!2sde!4v1656697951390!5m2!1sen!2sde" style={{ border: '0'}} allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2510.462363088143!2d11.030420217443845!3d51.0076065!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47a46d6350e2b001%3A0x2088472a8c05365c!2sBA%20Bildungsakademie%20GmbH!5e0!3m2!1sen!2sde!4v1656697951390!5m2!1sen!2sde" style={{ border: '0'}} allowFullScreen="" loading="lazy" referrerPolicy="no-referrer-when-downgrade"></iframe>
         </MapContainer>
         <FormContainer>
           <TopContainer>

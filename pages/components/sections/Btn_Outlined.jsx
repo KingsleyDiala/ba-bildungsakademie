@@ -1,10 +1,7 @@
 import React from 'react'
 import styled from 'styled-components';
 
-const BtnOutlined = ({ text }) => {
-
-
-  // ================= STYLED COMPONENTS =============
+// ================= STYLED COMPONENTS =============
   const Container = styled.button`
   outline: none;
   background-color: transparent;
@@ -25,6 +22,9 @@ const BtnOutlined = ({ text }) => {
     transform: scale(.8);
   }
 `
+
+const BtnOutlined = ({ text }) => {
+
   return (
     <Container>
       {text}

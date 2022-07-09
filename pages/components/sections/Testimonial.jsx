@@ -3,6 +3,7 @@ import styled from 'styled-components'
 import React, { useRef, useState } from "react";
 import FormatQuoteIcon from '@mui/icons-material/FormatQuote';
 import { device } from '../../../public/breakpoints';
+import { getTestimonials, getCourses } from '../../services';
 // Import Swiper React components
 import { Swiper, SwiperSlide } from "swiper/react";
 import Rating from '@mui/material/Rating';
@@ -19,7 +20,7 @@ import { Pagination, Navigation, Autoplay } from "swiper";
 
 
 
-const Testimonial = () => {
+const Testimonial = ({ testimonies }) => {
   return (
     <TestimonialContainer>
       <Container>
@@ -45,22 +46,24 @@ const Testimonial = () => {
         className="mySwiper"
       >
             {
-              [1, 2, 3, 4, 5, 6].map((item, index) => (
+              testimonies.map((item, index) => (
                 <SwiperSlide key={index}>
               <Item>
                 <ContainerTop>
                   <FormatQuoteIcon className='quote'  />
 
-                  <p> Ich habe zwei Sommer lang an Kursen teilgenommen, um Englisch zu lernen. Ich habe Privatunterricht bei Benjamin Anthony besucht. Die Zeit war unbezahlbar, positiv, lustig und sehr lehrreich. Marie Claire ist kreativ, daher plane ich, spätestens im nächsten Sommer zu meinem Studium an der BA Bildungsakademie zurückzukehren.  </p>
+                  <p> {item.content.raw.children[0].children[0].text} </p>
                   <div>
-                    <Rating className='rating' name="read-only" value={5} readOnly  />
+                    <Rating className='rating' name="read-only" value={item.rating} readOnly  />
                   </div>
 
                 </ContainerTop>
                 <ContainerBottom>
-                  <ImageContainer></ImageContainer>
-                  <h6> Elizabeth Sofia </h6>
-                  <p> General English Course</p>
+                      <ImageContainer>
+                        <Image blurDataURL={item.photo.url} placeholder='blur' layout='fill' src={item.photo.url} objectFit='cover' />
+                  </ImageContainer>
+                  <h6> { item.name } </h6>
+                  <p> {item.courseName[0].courseHeading } </p>
                 </ContainerBottom>
               </Item>
         </SwiperSlide>
@@ -75,6 +78,18 @@ const Testimonial = () => {
 }
 
 export default Testimonial;
+
+
+// ==================== FETCH DATA FROM API =============
+
+export const getStaticProps = async () => {
+  const testimonies = (await getTestimonials()) || [];
+
+  return {
+    props : { testimonies }
+  }
+}
+
 
 
 
@@ -204,4 +219,5 @@ const ImageContainer = styled.div`
   border-radius: 50%;
   position: relative;
   top: -2.3rem;
+  overflow: hidden;
 `;

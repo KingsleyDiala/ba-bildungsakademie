@@ -3,6 +3,17 @@ import styled from 'styled-components';
 
 const BtnDarkOutline = ({ text }) => {
 
+  return (
+    <Container>
+      {text}
+    </Container>
+  )
+}
+
+export default BtnDarkOutline;
+
+
+
 
   // ================= STYLED COMPONENTS =============
   const Container = styled.button`
@@ -25,15 +36,6 @@ const BtnDarkOutline = ({ text }) => {
     transform: scale(.8);
   }
 `
-  return (
-    <Container>
-      {text}
-    </Container>
-  )
-}
-
-export default BtnDarkOutline;
-
 
 
 

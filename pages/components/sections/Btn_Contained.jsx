@@ -1,10 +1,21 @@
 import React from 'react'
 import styled from 'styled-components';
+import Link from 'next/link';
 
-const BtnContained = ({ text }) => {
+const BtnContained = ({ link, text }) => {
+  return (
+    <Container>
+      <Link href={link}>{text}</Link>
+    </Container>
+  )
+}
+
+export default BtnContained;
 
 
-  // ================= STYLED COMPONENTS =============
+
+
+// ================= STYLED COMPONENTS =============
   const Container = styled.button`
   outline: none;
   background-color: ${({ theme }) => theme.color.secondary };
@@ -26,14 +37,6 @@ const BtnContained = ({ text }) => {
     transform: scale(.8);
   }
 `
-  return (
-    <Container>
-      {text}
-    </Container>
-  )
-}
-
-export default BtnContained;
 
 
 

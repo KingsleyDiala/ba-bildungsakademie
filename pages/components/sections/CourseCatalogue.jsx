@@ -4,18 +4,27 @@ import CourseCard from '../component/Course-Card'
 import { device } from '../../../public/breakpoints'
 import course from '../../../public/course.jpg'
 
-const CourseCatalogue = () => {
+const CourseCatalogue = ({ courses }) => {
+
   return (
     <Section>
       <Container>
         <TopContainer>
-          <p> 14 Kurse gefunden </p>
+          <p> {courses.length} Kurse gefunden </p>
           <FilterContainer></FilterContainer>
         </TopContainer>
         <MiddleContainer>
           {
-            [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12,13].map((item, index) => (
-              <CourseCard category={'Coaching'} title={'Bewerbungstraining'} image={course} alt='man signing document' index={index} />
+            courses.map((item, index) => (
+              <CourseCard
+                key={index}
+                title={item.courseHeading}
+                image={item.featuredImage.url}
+                category={item.categories[0].name}
+                alt={item.featuredImage.fileName}
+                index={index}
+                slug={item.courseSlug}
+              />
             ))
           }
         </MiddleContainer>

@@ -4,6 +4,18 @@ import { UilArrowRight } from '@iconscout/react-unicons';
 
 const BtnOutlinedDark = ({ text }) => {
 
+  return (
+    <Container>
+      <span> {text}</span> <UilArrowRight />
+    </Container>
+  )
+}
+
+export default BtnOutlinedDark;
+
+
+
+
 
   // ================= STYLED COMPONENTS =============
   const Container = styled.button`
@@ -30,16 +42,3 @@ const BtnOutlinedDark = ({ text }) => {
     transform: scale(.8);
   }
 `
-  return (
-    <Container>
-      <span> {text}</span> <UilArrowRight />
-    </Container>
-  )
-}
-
-export default BtnOutlinedDark;
-
-
-
-
-

@@ -1,5 +1,6 @@
 import React from 'react'
 import { TopHeader, BottomHeader, Newsletter, TopFooter, MiddleFooter, BottomFooter, TopBanner } from './components/sections/index';
+import { getStaticProps } from './services';
 
 const Course = () => {
   return (
@@ -15,3 +16,9 @@ const Course = () => {
 }
 
 export default Course;
+
+
+
+export async function getStaticProps() {
+  const courses = (await get)
+}

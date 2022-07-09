@@ -1,13 +1,16 @@
 import React from 'react'
-import { TopHeader, BottomHeader, TopBanner,  Newsletter, TopFooter, MiddleFooter, CourseCatalogue, BottomFooter } from './components/sections/index';
+import { TopHeader, BottomHeader, TopBanner, Newsletter, TopFooter, MiddleFooter, CourseCatalogue, BottomFooter } from './components/sections/index';
+import { getCourses } from './services';
 
-const Courses = () => {
+const Courses = ({ courses }) => {
+
+  
   return (
     <>
       <TopHeader />
       <BottomHeader />
       <TopBanner image={'/courses.jpg'} text={'Alle Kurse'} alt={'woman siting in office with computer'} />
-      <CourseCatalogue />
+      <CourseCatalogue courses={courses} />
       <Newsletter />
       <TopFooter />
       <MiddleFooter />
@@ -17,3 +20,14 @@ const Courses = () => {
 }
 
 export default Courses;
+
+
+
+
+export async function getStaticProps() {
+  const courses = (await getCourses()) || [];
+
+  return {
+    props: courses
+  }
+}
