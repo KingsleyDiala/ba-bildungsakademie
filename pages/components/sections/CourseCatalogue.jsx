@@ -46,12 +46,25 @@ const Section = styled.section`
   justify-content: center;
 `;
 const Container = styled.div`
-  width: 1232px;
+  width: 1178px;
   height: fit-content;
   padding: 100px 0;
   display: flex;
   flex-direction: column;
   row-gap: 2rem;
+  @media (max-width: 1257px) {
+    width: 875px;
+  }
+  @media (max-width: 905px) {
+    width: 575px;
+  }
+  @media (max-width: 590px) {
+    width: 450px;
+    padding-top: 40px;
+  }
+  @media (max-width: 590px) {
+    width: 90%;
+  }
 `;
 const TopContainer = styled.div``;
 const FilterContainer = styled.div``;
@@ -61,5 +74,8 @@ const MiddleContainer = styled.div`
   justify-content: start;
   align-items: center;
   gap: 2rem;
+  @media (max-width: 590px) {
+    justify-content: center;
+  }
 `;
 const BottomContainer = styled.div``;
