@@ -60,7 +60,7 @@ const CourseGrid = ({ courses }) => {
                     category={item.categories[0].name}
                     alt={item.featuredImage.fileName}
                     index={index}
-                    slug={item.courseSlug}
+                    slug={item.slug}
                   />
                 </SwiperSlide>
               ))

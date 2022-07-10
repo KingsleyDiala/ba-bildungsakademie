@@ -16,7 +16,7 @@ export const getCourses = async () => {
   courses(locales: de_DE ) {
     id,
     courseHeading,
-    courseSlug,
+    slug,
     featuredImage(locales: en) {
       fileName,
       url

@@ -1,6 +1,7 @@
 import React from 'react';
 import styled from 'styled-components';
 import Image from 'next/image';
+import Link from 'next/link';
 
 const CourseCard = ({ index, category, title, image, alt, slug }) => {
   return (
@@ -10,8 +11,10 @@ const CourseCard = ({ index, category, title, image, alt, slug }) => {
         <Image priority='true' className='img' alt={alt} placeholder='blur' blurDataURL={image}  src={image} layout={'fill'} objectFit={'cover'} />
       </ImageContainer>
       <TextContainer>
-        <p>{ category }</p>
-        <h6> {title} </h6>
+        <p>{category}</p>
+        <Link href={'/kurs/[slug]'} as={`/kurs/${slug}`} >
+          <a><h6>{title}</h6></a>
+        </Link>
       </TextContainer>
     </Item>
   )

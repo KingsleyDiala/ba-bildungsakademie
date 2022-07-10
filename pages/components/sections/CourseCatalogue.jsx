@@ -1,11 +1,61 @@
-import React from 'react'
-import styled from 'styled-components'
+import React, { useEffect, useState } from 'react'
+import styled, { ThemeConsumer } from 'styled-components'
 import CourseCard from '../component/Course-Card'
+import ReactPaginate from 'react-paginate'
+import { ArrowRight, ArrowLeft } from '../component/Arrows'
 import { device } from '../../../public/breakpoints'
-import course from '../../../public/course.jpg'
 
-const CourseCatalogue = ({ courses }) => {
 
+const CourseCatalogue = ({ courses, itemsPerPage = 8 }) => {
+  
+
+  // We start with an empty list of items.
+  const [currentItems, setCurrentItems] = useState(null);
+  const [pageCount, setPageCount] = useState(0);
+  // Here we use item offsets; we could also use page offsets
+  // following the API or data you're working with.
+  const [itemOffset, setItemOffset] = useState(0);
+
+  useEffect(() => {
+    // Fetch items from another resources.
+    const endOffset = itemOffset + itemsPerPage;
+    console.log(`Loading items from ${itemOffset} to ${endOffset}`);
+    setCurrentItems(courses.slice(itemOffset, endOffset));
+    setPageCount(Math.ceil(courses.length / itemsPerPage));
+  }, [itemOffset, itemsPerPage]);
+
+  // Invoke when user click to request another page.
+  const handlePageClick = (event) => {
+    const newOffset = (event.selected * itemsPerPage) % courses.length;
+    console.log(
+      `User requested page number ${event.selected}, which is offset ${newOffset}`
+    );
+    setItemOffset(newOffset);
+  };
+
+  // Example items, to simulate fetching from another resources.
+const items = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14];
+
+  function Items({ currentItems }) {
+    return (
+      <>
+        {currentItems &&
+          currentItems.map((item, index) => (
+            <CourseCard
+                key={index}
+                title={item.courseHeading}
+                image={item.featuredImage.url}
+                category={item.categories[0].name}
+                alt={item.featuredImage.fileName}
+                index={index}
+                slug={item.slug}
+              />
+          ))}
+      </>
+    );
+  }
+  
+  
   return (
     <Section>
       <Container>
@@ -14,27 +64,33 @@ const CourseCatalogue = ({ courses }) => {
           <FilterContainer></FilterContainer>
         </TopContainer>
         <MiddleContainer>
-          {
-            courses.map((item, index) => (
-              <CourseCard
-                key={index}
-                title={item.courseHeading}
-                image={item.featuredImage.url}
-                category={item.categories[0].name}
-                alt={item.featuredImage.fileName}
-                index={index}
-                slug={item.courseSlug}
-              />
-            ))
-          }
+          {/*  Render the Paginated items function component */}
+          <Items currentItems={currentItems} />
         </MiddleContainer>
-        <BottomContainer></BottomContainer>
+        <BottomContainer>
+          <ReactPaginate
+            className='paginate'
+            activeLinkClassName= 'active'
+        breakLabel="..."
+        nextLabel={ <ArrowRight />}
+        onPageChange={handlePageClick}
+        pageRangeDisplayed={5}
+        pageCount={pageCount}
+        previousLabel={ <ArrowLeft />}
+        renderOnZeroPageCount={null}
+      />
+        </BottomContainer>
       </Container>
     </Section>
   )
 }
 
 export default CourseCatalogue;
+
+
+
+
+
 
 
 // =================== STYLED COMPONENTS =====================
@@ -78,4 +134,32 @@ const MiddleContainer = styled.div`
     justify-content: center;
   }
 `;
-const BottomContainer = styled.div``;
+const BottomContainer = styled.div`
+  margin-top: 3rem;
+  & .paginate {
+    display: flex;
+    column-gap: 1.5rem;
+    text-decoration: none;
+    list-style: none;
+    transition: all .4s ease;
+    align-items: center;
+    & .active {
+      padding: 4px 8px;
+      border-radius: 5px;
+      background-color: ${({ theme }) => theme.color.secondary };
+      color: ${({ theme }) => theme.color.primary };
+      text-align: center;
+    }
+    & * {
+      cursor: pointer;
+      &:active {
+        transform: scale(.8);
+      }
+    }
+  }
+  @media ${device.tablet} {
+    & .paginate {
+      justify-content: center;
+    }
+  }
+`;

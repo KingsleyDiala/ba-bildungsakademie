@@ -8,7 +8,7 @@ export default function Home() {
     <div className={styles.container}>
       <Head>
         <title>BA Bildungsakademie</title>
-        <link rel='icon' href='/logo.png' />
+        <link rel='icon' href='/assests/logo.png' />
       </Head>
       <div className={styles.body}>
 
