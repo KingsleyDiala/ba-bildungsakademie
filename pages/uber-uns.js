@@ -1,8 +1,9 @@
 import React from 'react'
 import { TopHeader, BottomHeader, AboutSection, OurMethod, Benefits, Newsletter, TopFooter, MiddleFooter, BottomFooter, MobileHeader, Details, DetailBoxes, CallToAction2, Testimonial, TopBanner } from './components/sections/index';
 import Tooltip from './components/component/Tooltip';
+import { getTestimonials } from './services';
 
-const About = () => {
+const About = ({ testimonies }) => {
   return (
     <>
       <Tooltip />
@@ -16,7 +17,7 @@ const About = () => {
       <CallToAction2 />
       <Benefits />
       <OurMethod />
-      <Testimonial />
+      <Testimonial testimonies={testimonies.testimonies}  />
       <Newsletter />
       <TopFooter />
       <MiddleFooter />
@@ -26,3 +27,15 @@ const About = () => {
 }
 
 export default About;
+
+
+
+// ==================== FETCH DATA FROM API =============
+
+export const getStaticProps = async () => {
+  const testimonies = (await getTestimonials()) || [];
+
+  return {
+    props : {testimonies}
+  }
+}

@@ -19,7 +19,6 @@ const CourseCatalogue = ({ courses, itemsPerPage = 8 }) => {
   useEffect(() => {
     // Fetch items from another resources.
     const endOffset = itemOffset + itemsPerPage;
-    console.log(`Loading items from ${itemOffset} to ${endOffset}`);
     setCurrentItems(courses.slice(itemOffset, endOffset));
     setPageCount(Math.ceil(courses.length / itemsPerPage));
   }, [itemOffset, itemsPerPage]);
@@ -27,9 +26,6 @@ const CourseCatalogue = ({ courses, itemsPerPage = 8 }) => {
   // Invoke when user click to request another page.
   const handlePageClick = (event) => {
     const newOffset = (event.selected * itemsPerPage) % courses.length;
-    console.log(
-      `User requested page number ${event.selected}, which is offset ${newOffset}`
-    );
     setItemOffset(newOffset);
   };
 

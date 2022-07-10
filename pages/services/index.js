@@ -65,4 +65,29 @@ export const getTestimonials = async () => {
   const data = await graphQLClient.request(query);
 
   return data;
+
+
+
+
+}
+export const getFaqs = async () => {
+  const endpoint = process.env.ENDPOINT;
+  const graphQLClient = new GraphQLClient(endpoint, {
+    Header: { authorization : process.env.GRAPH_CMS_TOKEN }
+  })
+
+  const query = gql`
+        query {
+  faqs (locales: de_DE) {
+    question,
+    answer {
+      text
+    }
+  }
+}
+    `
+  
+  const data = await graphQLClient.request(query);
+
+  return data;
 }

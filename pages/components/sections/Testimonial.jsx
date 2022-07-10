@@ -21,6 +21,7 @@ import { Pagination, Navigation, Autoplay } from "swiper";
 
 
 const Testimonial = ({ testimonies }) => {
+  console.log(testimonies);
   return (
     <TestimonialContainer>
       <Container>
@@ -80,15 +81,6 @@ const Testimonial = ({ testimonies }) => {
 export default Testimonial;
 
 
-// ==================== FETCH DATA FROM API =============
-
-export const getStaticProps = async () => {
-  const testimonies = (await getTestimonials()) || [];
-
-  return {
-    props : { testimonies }
-  }
-}
 
 
 

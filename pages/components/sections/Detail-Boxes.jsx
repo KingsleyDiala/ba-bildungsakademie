@@ -13,7 +13,7 @@ const DetailBoxes = () => {
           <h6> Ausbildungsinhalte</h6>
           <h2> Ausbildungs-Programm </h2>
           <p> Als Mitglied des Presseclubs der Universität Oxford haben wir Zugang zu relevanten Schulungsressourcen, Nachrichten und Artikeln, die ein vielfältiges Klassenzimmer für Sprachschüler bilden. Unsere Lernenden erhalten Zugang zu Online-Aktivitäten in der Sprache, die sie lernen, um ihr Wissen innerhalb und außerhalb des Klassenzimmers zu verbessern und zu verinnerlichen. </p>
-          <BtnContained text={'Kontakt'} />
+          <BtnContained link={'/kontakt'} text={'Kontakt'} />
         </LeftContainer>
         <RightContainer>
           <TopContainer>
@@ -21,7 +21,7 @@ const DetailBoxes = () => {
             <p className='back'> Die moderne Art des Unterrichts im Klassenzimmer: Ein Lehrer unterstützt die Lernenden mit einem individuellen Lehrplan in Konversationskursen in der Gruppe, auf Wunsch auch mit Privatunterricht oder Einzelunterricht. </p>
             <p className='front'> Wir bieten zahlreiche Themen aus verschiedenen Branchen an. Unser Professional-Kurs ist für Lernende geeignet, die ein strukturiertes Programm und einen vertieften Einblick in unternehmensrelevante Themen wünschen. </p>
             <div className='front btn'>
-              <BtnOutlined  text={'Kontakt'} />
+              <BtnOutlined link={'/kontakt'}  text={'Kontakt'} />
             </div>
           </TopContainer>
           <BottomContainer>
@@ -29,7 +29,7 @@ const DetailBoxes = () => {
             <p className='back'> Wir verwenden einen kommunikativen und aufgabenorientierten Ansatz, bei dem die mündlichen Fähigkeiten in praxisrelevanten Situationen trainiert werden. Rollenspiele, Übungen und Diskussionen sorgen für eine aktive Beteiligung der Teilnehmer, auch bei unterschiedlichen Lernstilen. </p>
             <p className='front'> Während der Ausbildung führen wir regelmäßige Evaluierungen durch. Nach Abschluss der Schulung geben wir eine detaillierte Bewertung der Lernfortschritte und Empfehlungen für weitere Maßnahmen. </p>
             <div className='front btn'>
-              <BtnOutlined text={'Kontakt'} />
+              <BtnOutlined link={'/kontakt'} text={'Kontakt'} />
             </div>
           </BottomContainer>
         </RightContainer>

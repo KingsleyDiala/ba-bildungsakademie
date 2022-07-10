@@ -2,7 +2,7 @@ import React from 'react'
 import { TopHeader, BottomHeader, TopBanner, Newsletter, TopFooter, MiddleFooter, BottomFooter, ContactSection, MobileHeader, MapSection } from './components/sections/index';
 
 const Contact = () => {
-  console.log(testimonies.testimonies[1].content.raw.children[0].children[0].text);
+
   return (
     <>
       <TopHeader />
