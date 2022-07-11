@@ -6,7 +6,7 @@ import { ArrowRight, ArrowLeft } from '../component/Arrows'
 import { device } from '../../../public/breakpoints'
 
 
-const CourseCatalogue = ({ courses, itemsPerPage = 8 }) => {
+const CourseCatalogue = ({ courses, itemsPerPage = 12 }) => {
   
 
   // We start with an empty list of items.
@@ -30,7 +30,6 @@ const CourseCatalogue = ({ courses, itemsPerPage = 8 }) => {
   };
 
   // Example items, to simulate fetching from another resources.
-const items = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14];
 
   function Items({ currentItems }) {
     return (
