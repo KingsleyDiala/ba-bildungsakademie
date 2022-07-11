@@ -1,9 +1,13 @@
 import React from 'react'
-import { TopHeader, BottomHeader, AboutSection, OurMethod, Benefits, Testimonial, Newsletter, TopFooter, MiddleFooter, BottomFooter } from './components/sections/index';
+import { TopHeader, BottomHeader, TopFooter, MiddleFooter, BottomFooter, MobileHeader } from './components/sections/index';
+import { Tooltip, ScrollToTopButton } from './components/component/index';
 
 const PrivacySettings = () => {
   return (
     <>
+      <MobileHeader />
+      <Tooltip />
+      <ScrollToTopButton />
       <TopHeader />
       <BottomHeader />
       <TopFooter />

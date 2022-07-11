@@ -1,14 +1,16 @@
 import React from 'react'
 import { TopHeader, BottomHeader, Hero, CourseGrid, AboutSection, OurMethod, Benefits, Testimonial, ContactSection, CallToAction, CallToAction2, Newsletter, TopFooter, MiddleFooter, BottomFooter, MobileHeader } from './components/sections/index';
-import Tooltip from './components/component/Tooltip';
 import { gql, GraphQLClient } from 'graphql-request';
 import { getCourses, getTestimonials } from './services';
+import { Tooltip, ScrollToTopButton } from './components/component/index';
+
 
 
 const Home = ({ courses, testimonies }) => {
 
   return (
     <>
+      <ScrollToTopButton />
       <Tooltip />
       <MobileHeader />
       <TopHeader />

@@ -1,10 +1,13 @@
 import React from 'react'
 import { TopHeader, MobileHeader, BottomHeader, TopBanner, Newsletter, TopFooter, MiddleFooter, BottomFooter, FAQSection } from './components/sections/index';
 import { getFaqs } from './services';
+import { Tooltip, ScrollToTopButton } from './components/component/index';
 
 const Faq = ({ faqs }) => {
   return (
     <>
+      <Tooltip />
+      <ScrollToTopButton />
       <TopHeader />
       <BottomHeader />
       <MobileHeader />
