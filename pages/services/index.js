@@ -13,7 +13,7 @@ export const getCourses = async () => {
 
   const query = gql`
       query {
-  courses(locales: de_DE ) {
+  courses(locales: de_DE first: 1000 ) {
     id,
     courseHeading,
     slug,
@@ -78,10 +78,38 @@ export const getFaqs = async () => {
 
   const query = gql`
         query {
-  faqs (locales: de_DE) {
+  faqs (locales: de_DE first: 1000) {
     question,
     answer {
       text
+    }
+  }
+}
+    `
+  
+  const data = await graphQLClient.request(query);
+
+  return data;
+}
+
+
+
+export const getPages = async () => {
+  const endpoint = process.env.ENDPOINT;
+  const graphQLClient = new GraphQLClient(endpoint, {
+    Header: { authorization : process.env.GRAPH_CMS_TOKEN }
+  })
+
+  const query = gql`
+        query {
+  pages (locales: de_DE first: 1000) {
+    name,
+    content {
+      html,
+    }
+    featuredImage (locales: en) {
+      fileName,
+      url
     }
   }
 }

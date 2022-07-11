@@ -1,8 +1,11 @@
 import React from 'react'
-import { TopHeader, BottomHeader, TopBanner, Newsletter, TopFooter, MiddleFooter, BottomFooter, MobileHeader, ContactSection } from './components/sections/index';
+import { TopHeader, BottomHeader, TopBanner, Newsletter, TopFooter, MiddleFooter, BottomFooter, MobileHeader, ContactSection, ConsultationSection } from './components/sections/index';
 import { Tooltip, ScrollToTopButton } from './components/component/index';
+import { getPages } from './services';
 
-const Consultation = () => {
+
+const Consultation = ({ pages }) => {
+  console.log(pages[0]);
   return (
     <>
       <Tooltip />
@@ -10,7 +13,8 @@ const Consultation = () => {
       <MobileHeader />
       <TopHeader />
       <BottomHeader />
-      <TopBanner text={'Beratung'} />
+      <TopBanner alt={pages[0].featuredImage[0].fileName} image={pages[0].featuredImage[0].url} text={pages[0].name} />
+      <ConsultationSection content={pages[0]} />
       <ContactSection />
       <Newsletter />
       <TopFooter />
@@ -21,3 +25,14 @@ const Consultation = () => {
 }
 
 export default Consultation;
+
+
+
+// Fetch pages data
+export const getStaticProps = async () => {
+  const pages = (await getPages()) || [];
+
+  return {
+    props: pages
+  };
+};

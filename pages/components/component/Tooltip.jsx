@@ -23,7 +23,7 @@ export default function Tooltip() {
     <>
       <SpeedDial
         ariaLabel="SpeedDial tooltip example"
-        sx={{ color: '#00062D', position: 'fixed', bottom: 106, right: 46 }}
+        sx={{ color: '#00062D', position: 'fixed', bottom: 100, right: 46 }}
         icon={<Link href={'/'}><HomeOutlinedIcon /></Link>}
         onClose={handleClose}
         onOpen={handleOpen}

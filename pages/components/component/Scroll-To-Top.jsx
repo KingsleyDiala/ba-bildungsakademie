@@ -20,7 +20,6 @@ const style = {
   display: 'flex',
   justifyContent: 'center',
   alignItems: 'center',
-
 }
 
 const ScrollToTopButton = () => {

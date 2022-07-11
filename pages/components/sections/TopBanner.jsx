@@ -35,7 +35,7 @@ const Section = styled.section`
     position: absolute;
     width: 100%;
     height: 100%;
-    background: linear-gradient(270deg, rgba(6,27,87,0) 21%, rgba(6,27,87,1) 87%);
+    background: linear-gradient(270deg, rgba(6,27,87,0.1) 21%, rgba(6,27,87,1) 87%);
   }
   & img {
     width: 100%;
