@@ -9,9 +9,9 @@ import Link from 'next/link';
 
 
 const actions = [
-  { icon: <SchoolOutlinedIcon sx={{ height: '25px', width: '25px' }} />, name: 'Bildungsakademie' },
-  { icon: <DirectionsCarFilledOutlinedIcon sx={{ height: '25px', width: '25px' }} />, name: 'Fahrschule' },
-  { icon: <BloodtypeOutlinedIcon sx={{ height: '25px', width: '25px' }} />, name: 'Pflege' },
+  { icon: <Link href={'/startseite'}><SchoolOutlinedIcon sx={{ opacity: '.8', color: '#00062D', padding: '5px', height: '35px', width: '35px' }} /></Link>, name: 'Bildungsakademie' },
+  { icon: <DirectionsCarFilledOutlinedIcon sx={{ opacity: '.8', color: '#00062D', padding: '5px', height: '35px', width: '35px' }} />, name: 'Fahrschule' },
+  { icon: <BloodtypeOutlinedIcon sx={{ opacity: '.8', color: '#00062D', padding: '5px', height: '35px', width: '35px' }} />, name: 'Pflege' },
 ];
 
 export default function Tooltip() {
@@ -24,7 +24,7 @@ export default function Tooltip() {
       <SpeedDial
         ariaLabel="SpeedDial tooltip example"
         sx={{ color: '#00062D', position: 'fixed', bottom: 46, right: 46 }}
-        icon={<HomeOutlinedIcon />}
+        icon={<Link href={'/'}><HomeOutlinedIcon /></Link>}
         onClose={handleClose}
         onOpen={handleOpen}
         open={open}

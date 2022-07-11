@@ -21,7 +21,6 @@ import { Pagination, Navigation, Autoplay } from "swiper";
 
 
 const Testimonial = ({ testimonies }) => {
-  console.log(testimonies);
   return (
     <TestimonialContainer>
       <Container>

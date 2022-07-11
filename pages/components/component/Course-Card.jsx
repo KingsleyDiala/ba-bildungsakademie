@@ -37,7 +37,7 @@ const Item = styled.div`
   align-items: center;
   overflow: hidden;
   border: 1px solid rgba(0, 0, 0, .1);
-  transition: all .5s ease;
+  transition: all .5s ease-in-out;
   &:hover {
     box-shadow: 5px 9px 10px 2px rgba(0, 0, 0, .2);
     transition: all .4s ease;
@@ -50,7 +50,7 @@ const ImageContainer = styled.div`
   background-color: antiquewhite;
   overflow: hidden;
   position: relative;
-  transition: all .4s ease;
+  transition: all .4s ease-in-out;
   position: relative;
   cursor: pointer;
   &::after {
@@ -69,17 +69,17 @@ const ImageContainer = styled.div`
     }
   }
   &:hover {
-    transition: all .4s ease;
+    transition: all .4s ease-in-out;
     & .overlay {
     width: 100%;
     height: 100%;
     background: rgba(0,0,0,.6);
     position: absolute;
-    transition: all .4s ease;
+    transition: all .4s ease-in-out;
     top: 0;
     left: 0;
     z-index: 1;
-    transition: all .4s ease;
+    transition: all .4s ease-in-out;
     &::after {
       content: 'Kursvorschau';
       width: 100%;
@@ -94,7 +94,7 @@ const ImageContainer = styled.div`
   }
   & .img {
       transform: scale(1.1);
-      transition: all .5s ease;
+      transition: all .5s ease-in-out;
     }
   }
 `
@@ -109,7 +109,7 @@ const TextContainer = styled.div`
     font-size: 1.1rem;
     opacity: .7;
     cursor: pointer;
-    transition: all .2s ease;
+    transition: all .2s ease-in-out;
     &:active {
       transform: scale(.8);
     }
@@ -123,7 +123,7 @@ const TextContainer = styled.div`
     opacity: .7;
     color: ${({ theme }) => theme.color.secondary2 };
     cursor: pointer;
-    transition: all .2s ease;
+    transition: all .2s ease-in-out;
     &:active {
       transform: scale(.8);
     }

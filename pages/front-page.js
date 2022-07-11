@@ -188,12 +188,12 @@ const FrontPage = () => {
 
             {/* =============  BA BILDUNGSAKADEMIE ============= */}
           <Item>
-            <Link href={'/home'}>
+            <Link href={'/startseite'}>
               <ImageContainer>
                 </ImageContainer>
             </Link>
             <ButtonContainer>
-              <Link href={'/home'}>
+              <Link href={'/startseite'}>
                 <Button sx={{
                   width: '100%', height: '100%', color: 'white', borderColor: 'white', border: '2px solid'
                 }} variant='outlined'> Bildungsakademie </Button>

@@ -7,7 +7,6 @@ import styled from 'styled-components';
 import { UilBars } from '@iconscout/react-unicons'
 import Link from 'next/link';
 import { UilEstate, UilCell, UilBookAlt, UilComments, UilPhone, UilEllipsisH } from '@iconscout/react-unicons'
-import logo from '../../../public/assests/logo.png'
 import Image from 'next/image';
 
 export default function Drawer() {
@@ -37,8 +36,8 @@ export default function Drawer() {
       onClick={toggleDrawer(anchor, false)}
       onKeyDown={toggleDrawer(anchor, false)}
     >
-      <div placeholder='blur' className='img'>
-        <Image src={logo} width={300} height={300} />
+      <div style={{ marginTop: '10px', padding: '10px 0px', textAlign: 'center'}} className='img'>
+        <Image  width={70} height={70} src={'/assests/logo.png'} objectFit='cover' />
       </div>
       <LinkContainer className='linkContainer'>
         <UilEstate className='icon' />
@@ -99,13 +98,6 @@ const Container = styled.div`
     &:active {
       transform: scale(.7);
     }
-  }
-  & .img {
-    position: relative;
-    width: 30px;
-    height: 30px;
-    margin: auto;
-    display: inline-block;
   }
 `;
 

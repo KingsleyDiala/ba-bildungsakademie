@@ -4,11 +4,14 @@ import React from 'react'
 import styled from 'styled-components'
 import logo from '../../../public/assests/logo.png';
 import { device } from '../../../public/breakpoints';
-
+import { useRouter } from 'next/router';
 
 // ================= FUNCTIONAL COMPONENT ==============
 
 const BottomHeader = () => {
+  const router = useRouter();
+  const currentRoute = router.pathname;
+
   return (
     <Header>
       <Container>
@@ -18,12 +21,41 @@ const BottomHeader = () => {
           </Link>
         </LogoContainer>
         <NavContainer>
-          <Link href={'/startseite'} > Startseite </Link>
-          <Link href={'/uber-uns'}> Über uns </Link>
-          <Link href={'/kurse'}> Kurse </Link>
-          <Link href={'/beratung'}> Beratung </Link>
-          <Link href={'/kontakt'}> Kontakt </Link>
-          <Link href={'/'}> Mehr </Link>
+          <Link
+            href={'/startseite'}
+          >
+            <a className={currentRoute === '/startseite' ? 'active' : 'inActive'}>Startseite</a>
+          </Link>
+
+          <Link
+            href={'/uber-uns'}>
+            <a className={currentRoute === '/uber-uns' ? 'active' : 'inActive'} >Über uns</a>
+          </Link>
+
+          <Link
+            href={'/kurse'}
+          >
+            <a className={currentRoute === '/kurse' ? 'active' : 'inActive'}>Kurse</a>
+          </Link>
+
+          <Link
+            href={'/beratung'}
+          >
+            <a className={currentRoute === '/beratung' ? 'active' : 'inActive'}>Beratung</a>
+          </Link>
+
+          <Link
+            href={'/kontakt'}
+          >
+            <a className={currentRoute === '/kontakt' ? 'active' : 'inActive'}>Kontakt</a>
+          </Link>
+
+          <Link
+            href={'/'}
+          >
+            Mehr
+          </Link>
+
         </NavContainer>
       </Container>
     </Header>
@@ -97,6 +129,10 @@ const NavContainer = styled.section`
     &:active {
       transform: scale(.8);
     }
+  }
+  & .active {
+    border-bottom: 2px solid ${({ theme }) => theme.color.secondary };
+    padding-bottom: 2px;
   }
 
   @media ${ device.laptop } {
