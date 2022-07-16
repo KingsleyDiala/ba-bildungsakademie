@@ -1,21 +1,31 @@
-import { useRouter } from 'next/router';
-import React from 'react'
-import { TopHeader, BottomHeader, Newsletter, TopFooter, MiddleFooter, BottomFooter, TopBanner, MobileHeader, CourseContentSection } from '../../components/sections';
-import { gql, GraphQLClient } from 'graphql-request';
-import { GolfCourseSharp } from '@mui/icons-material';
-import { getCourses } from '../../services';
-import { RichText } from '@graphcms/rich-text-react-renderer';
-
-
+import React from "react";
+import {
+  TopHeader,
+  BottomHeader,
+  Newsletter,
+  TopFooter,
+  MiddleFooter,
+  BottomFooter,
+  TopBanner,
+  MobileHeader,
+  CourseContentSection,
+} from "../../components/sections";
+import { gql, GraphQLClient } from "graphql-request";
+import { getCourses } from "../../services";
+import { useRouter } from "next/router";
 
 const Course = ({ courses }) => {
-  const course = courses[0]
+  const course = courses[0];
   return (
     <>
       <TopHeader />
       <BottomHeader />
       <MobileHeader />
-      <TopBanner alt={course.featuredImage.fileName} image={course.featuredImage.url} text={course.courseHeading} />
+      <TopBanner
+        alt={course.featuredImage.fileName}
+        image={course.featuredImage.url}
+        text={course.courseHeading}
+      />
       <CourseContentSection
         content={course}
         alt={course.featuredImage.fileName}
@@ -27,15 +37,12 @@ const Course = ({ courses }) => {
       <MiddleFooter />
       <BottomFooter />
     </>
-  )
-}
+  );
+};
 
 export default Course;
 
-
-
-
-const getCourseDetails = async () => {
+const getCourseDetails = async (slug) => {
   const endpoint = process.env.ENDPOINT;
   const graphQLClient = new GraphQLClient(endpoint, {
     Header: {
@@ -44,11 +51,11 @@ const getCourseDetails = async () => {
   });
 
   const query = gql`
-    query {
-      courses(locales: de_DE, where: { slug: "deutsch-in-der-pflege" }) {
+    query ($slug: String!) {
+      courses(locales: de_DE, where: { slug: $slug }) {
         courseHeading
         content {
-          raw,
+          raw
         }
         categories {
           name
@@ -62,27 +69,39 @@ const getCourseDetails = async () => {
     }
   `;
 
-  const data = await graphQLClient.request(query);
+  const variables = { slug };
+
+  const data = await graphQLClient.request(query, variables);
 
   return data;
-}
+};
 
+// // Implementing getServerSideProps
+// export const getServerSideProps = async (pageContext) => {
+//   const slug = pageContext.query.kurs;
+//   const courses = (await getCourseDetails(slug)) || [];
 
-export const getStaticProps = async () => {
-  const courses = (await getCourseDetails()) || [];
+//   return {
+//     props: courses,
+//   };
+// };
+
+export const getStaticProps = async ({ params }) => {
+  const slug = params.kurs;
+  const courses = (await getCourseDetails(slug)) || [];
 
   return {
-    props: courses
-  }
-}
+    props: courses,
+  };
+};
 
 export const getStaticPaths = async () => {
   const courses = (await getCourses()) || [];
-  const slugs = courses.courses.map(course => course.slug)
-  const paths = slugs.map(slug => ({ params: { kurs: slug } }))
-  
+  const slugs = courses.courses.map((course) => course.slug);
+  const paths = slugs.map((slug) => ({ params: { kurs: slug } }));
+
   return {
     paths,
     fallback: false,
-  }
-}
+  };
+};

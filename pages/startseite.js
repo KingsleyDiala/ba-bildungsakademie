@@ -1,13 +1,12 @@
 import React from 'react'
 import { TopHeader, BottomHeader, Hero, CourseGrid, AboutSection, OurMethod, Benefits, Testimonial, ContactSection, CallToAction, CallToAction2, Newsletter, TopFooter, MiddleFooter, BottomFooter, MobileHeader } from './components/sections/index';
-import { gql, GraphQLClient } from 'graphql-request';
 import { getCourses, getTestimonials } from './services';
 import { Tooltip, ScrollToTopButton, FloatingButtons } from './components/component/index';
-
+import { useRouter } from 'next/router';
 
 
 const Home = ({ courses, testimonies }) => {
-
+  const router = useRouter();
   return (
     <>
       <Tooltip />

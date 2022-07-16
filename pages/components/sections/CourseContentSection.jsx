@@ -7,7 +7,6 @@ import { RichText } from '@graphcms/rich-text-react-renderer';
 import { CallToAction, CourseFeatures } from '../widgets';
 
 const CourseContentSection = ({ content }) => {
-  console.log(content.content[0].raw.children);
   return (
     <Section>
       <Container>
