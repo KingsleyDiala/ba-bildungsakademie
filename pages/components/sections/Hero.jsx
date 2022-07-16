@@ -1,10 +1,10 @@
 import React from "react";
-import styled from 'styled-components';
-import hero1 from '../../../public/assests/hero1.jpg';
-import hero2 from '../../../public/assests/hero2.jpg';
-import hero3 from '../../../public/assests/hero3.jpg';
+import styled from "styled-components";
+import hero1 from "../../../public/assets/hero1.jpg";
+import hero2 from "../../../public/assets/hero2.jpg";
+import hero3 from "../../../public/assets/hero3.jpg";
 import Image from "next/image";
-import BtnOutlined from './Btn_Outlined';
+import BtnOutlined from "./Btn_Outlined";
 import { device } from "../../../public/breakpoints";
 
 // import swiper React components
@@ -19,10 +19,9 @@ import "swiper/css/pagination";
 import { Autoplay, Pagination, Navigation } from "swiper";
 
 const Hero = () => {
-
   return (
     <HeroContainer>
-    <Swiper
+      <Swiper
         spaceBetween={30}
         centeredSlides={true}
         autoplay={{
@@ -39,58 +38,81 @@ const Hero = () => {
       >
         <SwiperSlide>
           <Slide>
-          <Image objectFit="cover" className="img" layout="fill" placeholder="blur" 
-    src={hero1} alt={'Smiling woman'}
-          />
-          <Gradient></Gradient>
-          <TextBox>
-            <h1>WEITERBILDUNG <br /> <span>BEGINNT HIER</span></h1>
-            <p>Die BA Bildungsakademie GmbH ist eine Einrichtung, die sich um die fachlichen und kommunikativen Belange von Privat- und Geschäftsleuten kümmert.</p>
-            <BtnOutlined color={'primary'} text={'Mehr Erfahren'} />
+            <Image
+              objectFit="cover"
+              className="img"
+              layout="fill"
+              placeholder="blur"
+              src={hero1}
+              alt={"Smiling woman"}
+            />
+            <Gradient></Gradient>
+            <TextBox>
+              <h1>
+                WEITERBILDUNG <br /> <span>BEGINNT HIER</span>
+              </h1>
+              <p>
+                Die BA Bildungsakademie GmbH ist eine Einrichtung, die sich um
+                die fachlichen und kommunikativen Belange von Privat- und
+                Geschäftsleuten kümmert.
+              </p>
+              <BtnOutlined color={"primary"} text={"Mehr Erfahren"} />
             </TextBox>
-        </Slide>
+          </Slide>
         </SwiperSlide>
-
-
-        <SwiperSlide>
-          <Slide> 
-            <Image  objectFit="cover" className="img" layout="fill" placeholder="blur"
-    src={hero2}
-          />
-          <Gradient></Gradient>
-          <TextBox>
-            <h1><span>Wir sind Ihre</span> <br /> Arbeitsvermittler </h1>
-              <p>Die BA Bildungsakademie GmbH ist eine Einrichtung, die sich um die fachlichen</p>
-              <BtnOutlined text={'Mehr Erfharen'} />
-            </TextBox>
-        </Slide>
-        </SwiperSlide>
-
-
 
         <SwiperSlide>
           <Slide>
-          <Image objectFit="cover" className="img" layout="fill" placeholder="blur" 
-    src={hero3}
-          />
-          <Gradient></Gradient>
-          <TextBox>
-            <h1> <span>Wir sind</span> ihr <br /> Fahrleher</h1>
-              <p>Die BA Bildungsakademie GmbH ist eine Einrichtung, die sich um die fachlichen und kommunikativen Belange von Privat- und Geschäftsleuten kümmert.</p>
-              <BtnOutlined text={'Mehr Erfahren'} />
+            <Image
+              objectFit="cover"
+              className="img"
+              layout="fill"
+              placeholder="blur"
+              src={hero2}
+            />
+            <Gradient></Gradient>
+            <TextBox>
+              <h1>
+                <span>Wir sind Ihre</span> <br /> Arbeitsvermittler{" "}
+              </h1>
+              <p>
+                Die BA Bildungsakademie GmbH ist eine Einrichtung, die sich um
+                die fachlichen
+              </p>
+              <BtnOutlined text={"Mehr Erfharen"} />
             </TextBox>
-        </Slide>
+          </Slide>
+        </SwiperSlide>
+
+        <SwiperSlide>
+          <Slide>
+            <Image
+              objectFit="cover"
+              className="img"
+              layout="fill"
+              placeholder="blur"
+              src={hero3}
+            />
+            <Gradient></Gradient>
+            <TextBox>
+              <h1>
+                {" "}
+                <span>Wir sind</span> ihr <br /> Fahrleher
+              </h1>
+              <p>
+                Die BA Bildungsakademie GmbH ist eine Einrichtung, die sich um
+                die fachlichen und kommunikativen Belange von Privat- und
+                Geschäftsleuten kümmert.
+              </p>
+              <BtnOutlined text={"Mehr Erfahren"} />
+            </TextBox>
+          </Slide>
         </SwiperSlide>
       </Swiper>
-      
     </HeroContainer>
-  )
-}
+  );
+};
 export default Hero;
-
-
-
-
 
 // ==================== STYLED COMPONENTS ===================
 const HeroContainer = styled.div`
@@ -105,36 +127,47 @@ const HeroContainer = styled.div`
     height: 800px;
     width: 100%;
   }
-  @media ${ device.tablet } {
+  @media ${device.tablet} {
     top: 0px;
     padding-top: 70px;
   }
-`
+`;
 const Slide = styled.div`
   width: 100%;
   height: 100%;
   position: relative;
-`
+`;
 const Gradient = styled.div`
   height: 100%;
   width: 100%;
   position: absolute;
   top: 0;
   left: 0;
-  background: linear-gradient(270deg, rgba(6,27,87,0) 21%, rgba(6,27,87,1) 87%);
+  background: linear-gradient(
+    270deg,
+    rgba(6, 27, 87, 0) 21%,
+    rgba(6, 27, 87, 1) 87%
+  );
   z-index: 1;
   @media ${device.tablet} {
-    background-image: radial-gradient(circle, #0b3574, #004581, #00558c, #006596, #18759e);
-    opacity: .7;
+    background-image: radial-gradient(
+      circle,
+      #0b3574,
+      #004581,
+      #00558c,
+      #006596,
+      #18759e
+    );
+    opacity: 0.7;
   }
-`
+`;
 const TextBox = styled.div`
   position: relative;
   width: 40%;
   height: fit-content;
   padding: 20px 0;
   position: absolute;
-  color: ${({ theme }) => theme.color.primary };
+  color: ${({ theme }) => theme.color.primary};
   top: 40%;
   left: 10%;
   z-index: 1;
@@ -142,7 +175,7 @@ const TextBox = styled.div`
     width: 100%;
     line-height: 25px;
     margin-bottom: 30px;
-    opacity: .8;
+    opacity: 0.8;
   }
   & h1 {
     text-transform: uppercase;
@@ -160,7 +193,7 @@ const TextBox = styled.div`
     width: 100%;
     & p {
       width: 90%;
-      opacity: .9;
+      opacity: 0.9;
       font-weight: 500;
     }
     & h1 {
@@ -171,4 +204,4 @@ const TextBox = styled.div`
       font-size: 3rem;
     }
   }
-`
+`;

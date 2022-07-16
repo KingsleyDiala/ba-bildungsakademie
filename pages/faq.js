@@ -1,7 +1,17 @@
-import React from 'react'
-import { TopHeader, MobileHeader, BottomHeader, TopBanner, Newsletter, TopFooter, MiddleFooter, BottomFooter, FAQSection } from './components/sections/index';
-import { getFaqs } from './services';
-import { Tooltip, ScrollToTopButton } from './components/component/index';
+import React from "react";
+import {
+  TopHeader,
+  MobileHeader,
+  BottomHeader,
+  TopBanner,
+  Newsletter,
+  TopFooter,
+  MiddleFooter,
+  BottomFooter,
+  FAQSection,
+} from "./components/sections/index";
+import { getFaqs } from "./services";
+import { Tooltip, ScrollToTopButton } from "./components/component/index";
 
 const Faq = ({ faqs }) => {
   return (
@@ -11,21 +21,21 @@ const Faq = ({ faqs }) => {
       <TopHeader />
       <BottomHeader />
       <MobileHeader />
-      <TopBanner text={'FAQs'} image={'/assests/faq.jpg'} alt={'man and woman looking at a computer screen'} />
+      <TopBanner
+        text={"FAQs"}
+        image={"/assets/faq.jpg"}
+        alt={"man and woman looking at a computer screen"}
+      />
       <FAQSection faqs={faqs.faqs} />
       <Newsletter />
       <TopFooter />
       <MiddleFooter />
       <BottomFooter />
     </>
-  )
-}
+  );
+};
 
 export default Faq;
-
-
-
-
 
 // ==================== FETCH DATA FROM API =============
 
@@ -33,6 +43,6 @@ export const getStaticProps = async () => {
   const faqs = (await getFaqs()) || [];
 
   return {
-    props : {faqs}
-  }
-}
+    props: { faqs },
+  };
+};

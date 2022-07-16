@@ -4,7 +4,14 @@ import styled from 'styled-components';
 
 
 const ConsultationSection = ({ content }) => {
-  
+  console.log(content.content);
+  const data = content.content.html
+  try {
+    const text = JSON.parse(data)
+    console.log(text);
+  } catch (err) {
+    console.error(err);
+  }
 
   return (
     <Section>
@@ -64,9 +71,9 @@ const ConsultationSection = ({ content }) => {
           <p>Sie müssen den Gutschein demzufolge bei Ihrem Arbeitsvermittler(in) beantragen. Entsprechend ist es bei ALG 1 die Agentur für Arbeit bzw. das Jobcenter (ALG 2). Eine schriftliche Beantragung wird richtigerweise empfohlen. Dazu können Sie gerne mit uns Kontakt aufnehmen. Wir helfen Ihnen zudem bei allen anderen Anliegen.</p>
         <p>Sie haben spezielle Fragen zur Existenzgründungsberatung? Kontaktieren Sie uns noch heute und wir beraten Sie</p>
         </Box>
-    </Container>
+      </Container>
     </Section>
-  )
+  );
 }
 
 export default ConsultationSection;

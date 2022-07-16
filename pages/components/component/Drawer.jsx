@@ -1,13 +1,20 @@
-import * as React from 'react';
-import Box from '@mui/material/Box';
-import SwipeableDrawer from '@mui/material/SwipeableDrawer';
-import Button from '@mui/material/Button';
-import Divider from '@mui/material/Divider';
-import styled from 'styled-components';
-import { UilBars } from '@iconscout/react-unicons'
-import Link from 'next/link';
-import { UilEstate, UilCell, UilBookAlt, UilComments, UilPhone, UilEllipsisH } from '@iconscout/react-unicons'
-import Image from 'next/image';
+import * as React from "react";
+import Box from "@mui/material/Box";
+import SwipeableDrawer from "@mui/material/SwipeableDrawer";
+import Button from "@mui/material/Button";
+import Divider from "@mui/material/Divider";
+import styled from "styled-components";
+import { UilBars } from "@iconscout/react-unicons";
+import Link from "next/link";
+import {
+  UilEstate,
+  UilCell,
+  UilBookAlt,
+  UilComments,
+  UilPhone,
+  UilEllipsisH,
+} from "@iconscout/react-unicons";
+import Image from "next/image";
 
 export default function Drawer() {
   const [state, setState] = React.useState({
@@ -20,8 +27,8 @@ export default function Drawer() {
   const toggleDrawer = (anchor, open) => (event) => {
     if (
       event &&
-      event.type === 'keydown' &&
-      (event.key === 'Tab' || event.key === 'Shift')
+      event.type === "keydown" &&
+      (event.key === "Tab" || event.key === "Shift")
     ) {
       return;
     }
@@ -30,73 +37,89 @@ export default function Drawer() {
   };
 
   const list = (anchor) => (
-    <Box className='box'
-      sx={{ display: 'flex', flexDirection: 'column', rowGap: '1.5rem', width: anchor === 'top' || anchor === 'bottom' ? 'auto' : 250, padding: '60px 20px' }}
+    <Box
+      className="box"
+      sx={{
+        display: "flex",
+        flexDirection: "column",
+        rowGap: "1.5rem",
+        width: anchor === "top" || anchor === "bottom" ? "auto" : 250,
+        padding: "60px 20px",
+      }}
       role="presentation"
       onClick={toggleDrawer(anchor, false)}
       onKeyDown={toggleDrawer(anchor, false)}
     >
-      <div style={{ marginTop: '10px', padding: '10px 0px', textAlign: 'center'}} className='img'>
-        <Image  width={70} height={70} src={'/assests/logo.png'} objectFit='cover' />
+      <div
+        style={{ marginTop: "10px", padding: "10px 0px", textAlign: "center" }}
+        className="img"
+      >
+        <Image
+          width={70}
+          height={70}
+          src={"/assets/logo.png"}
+          objectFit="cover"
+        />
       </div>
-      <LinkContainer className='linkContainer'>
-        <UilEstate className='icon' />
-        <Link href={'/startseite'}> Startseite </Link>
+      <LinkContainer className="linkContainer">
+        <UilEstate className="icon" />
+        <Link href={"/startseite"}> Startseite </Link>
       </LinkContainer>
 
-      <LinkContainer className='linkContainer'>
-        <UilCell className='icon' />
-        <Link href={'/uber-uns'}> Über Uns </Link>
+      <LinkContainer className="linkContainer">
+        <UilCell className="icon" />
+        <Link href={"/uber-uns"}> Über Uns </Link>
       </LinkContainer>
 
-      <LinkContainer className='linkContainer'>
-        <UilBookAlt className='icon' />
-        <Link href={'/kurse'}> Kurse </Link>
+      <LinkContainer className="linkContainer">
+        <UilBookAlt className="icon" />
+        <Link href={"/kurse"}> Kurse </Link>
       </LinkContainer>
 
-      <LinkContainer className='linkContainer'>
-        <UilComments className='icon' />
-        <Link href={'/beratung'}> Beratung </Link>
+      <LinkContainer className="linkContainer">
+        <UilComments className="icon" />
+        <Link href={"/beratung"}> Beratung </Link>
       </LinkContainer>
 
-      <LinkContainer className='linkContainer'>
-        <UilPhone className='icon' />
-        <Link href={'/kontakt'}> Kontakt </Link>
+      <LinkContainer className="linkContainer">
+        <UilPhone className="icon" />
+        <Link href={"/kontakt"}> Kontakt </Link>
       </LinkContainer>
 
-      <LinkContainer className='linkContainer'>
-        <UilEllipsisH className='icon' />
-        <Link href={'/startseite'}> Mehr </Link>
+      <LinkContainer className="linkContainer">
+        <UilEllipsisH className="icon" />
+        <Link href={"/startseite"}> Mehr </Link>
       </LinkContainer>
-
     </Box>
   );
 
   return (
     <Container>
-          <Button onClick={toggleDrawer('left', true)}> <UilBars className='hamburger' /> </Button>
-          <SwipeableDrawer
-            anchor={'left'}
-            open={state['left']}
-            onClose={toggleDrawer('left', false)}
-            onOpen={toggleDrawer('left', true)}
-          >
-            {list('left')}
-          </SwipeableDrawer>
+      <Button onClick={toggleDrawer("left", true)}>
+        {" "}
+        <UilBars className="hamburger" />{" "}
+      </Button>
+      <SwipeableDrawer
+        anchor={"left"}
+        open={state["left"]}
+        onClose={toggleDrawer("left", false)}
+        onOpen={toggleDrawer("left", true)}
+      >
+        {list("left")}
+      </SwipeableDrawer>
     </Container>
   );
 }
-
 
 // ================== STYLED COMPONENT ================
 const Container = styled.div`
   & .hamburger {
     width: 35px;
     height: 35px;
-    color: ${({ theme }) => theme.color.primary };
-    transition: all .4s ease;
+    color: ${({ theme }) => theme.color.primary};
+    transition: all 0.4s ease;
     &:active {
-      transform: scale(.7);
+      transform: scale(0.7);
     }
   }
 `;
@@ -106,28 +129,28 @@ const LinkContainer = styled.div`
   width: 100%;
   height: fit-content;
   column-gap: 1rem;
-  background-color: ${({ theme }) => theme.color.accent2 };
+  background-color: ${({ theme }) => theme.color.accent2};
   padding: 5px 20px 5px 0;
   align-items: center;
   border-radius: 67px;
   & a:active {
-    background-color: ${({ theme }) => theme.color.accent1 };
-    transform: scale(.7);
+    background-color: ${({ theme }) => theme.color.accent1};
+    transform: scale(0.7);
   }
   & .icon {
     width: 30px;
     height: 30px;
-    background-color: ${({ theme }) => theme.color.secondary };
+    background-color: ${({ theme }) => theme.color.secondary};
     border-radius: 50%;
     padding: 5px;
-    color: ${({ theme }) => theme.color.primary };
+    color: ${({ theme }) => theme.color.primary};
   }
   & a {
-    transition: all .4s ease;
-    color: ${({ theme }) => theme.color.secondary };
+    transition: all 0.4s ease;
+    color: ${({ theme }) => theme.color.secondary};
     text-transform: uppercase;
     &:active {
       padding-left: 30px;
+    }
   }
-}
 `;

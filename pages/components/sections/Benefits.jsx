@@ -1,8 +1,8 @@
-import React from 'react'
-import styled from 'styled-components'
-import Image from 'next/image'
-import benefit from '../../../public/assests/benefit.jpg'
-import {device} from '../../../public/breakpoints'
+import React from "react";
+import styled from "styled-components";
+import Image from "next/image";
+import benefit from "../../../public/assets/benefit.jpg";
+import { device } from "../../../public/breakpoints";
 
 const Benefits = () => {
   return (
@@ -13,21 +13,35 @@ const Benefits = () => {
           <h1> Ihre Vorteile </h1>
         </TopContainer>
         <BottomContainer>
-          <p> Wir kommen zu Ihnen und halten Kurse in Ihrem Unternehmen ab, stellen aber auch einen geeigneten Raum für unsere Kunden außerhalb Ihres Unternehmens zur Verfügung. Wir organisieren Schulungen in Ihrem Unternehmen, um Ihnen den Stress der An- und Abreise zu ersparen. Wir bieten Ihnen auch die Möglichkeit, Ihr Arbeitsumfeld zu verlassen und sich in unserer Schulungseinrichtung weiterzubilden. Dies bleibt Ihnen überlassen, je nach Ihren Präferenzen. Wir freuen uns, den Prozess zu begleiten, wie erfolgreiche Kunden von unserem Programm profitieren können. </p>
+          <p>
+            {" "}
+            Wir kommen zu Ihnen und halten Kurse in Ihrem Unternehmen ab,
+            stellen aber auch einen geeigneten Raum für unsere Kunden außerhalb
+            Ihres Unternehmens zur Verfügung. Wir organisieren Schulungen in
+            Ihrem Unternehmen, um Ihnen den Stress der An- und Abreise zu
+            ersparen. Wir bieten Ihnen auch die Möglichkeit, Ihr Arbeitsumfeld
+            zu verlassen und sich in unserer Schulungseinrichtung
+            weiterzubilden. Dies bleibt Ihnen überlassen, je nach Ihren
+            Präferenzen. Wir freuen uns, den Prozess zu begleiten, wie
+            erfolgreiche Kunden von unserem Programm profitieren können.{" "}
+          </p>
 
           <ImageContainer>
-            <Image src={benefit} alt={'climbing up a staircase'} layout='fill' objectFit='cover' placeholder='blur' />
+            <Image
+              src={benefit}
+              alt={"climbing up a staircase"}
+              layout="fill"
+              objectFit="cover"
+              placeholder="blur"
+            />
           </ImageContainer>
-          
         </BottomContainer>
       </Container>
     </Benefit>
-  )
-}
+  );
+};
 
-export default Benefits
-
-
+export default Benefits;
 
 // ================== STYLED COMPONENTS =================
 const Benefit = styled.section`
@@ -48,7 +62,7 @@ const Container = styled.div`
   display: flex;
   justify-content: center;
   flex-direction: column;
-  background-color: ${({ theme }) => theme.color.lightGray };
+  background-color: ${({ theme }) => theme.color.lightGray};
   @media ${device.mobileL} {
     width: 100%;
   }
@@ -60,15 +74,15 @@ const TopContainer = styled.div`
   padding: 30px 100px;
   & h5 {
     margin-bottom: 0rem;
-    opacity: .5;
-    color: ${({ theme }) => theme.color.secondary };
+    opacity: 0.5;
+    color: ${({ theme }) => theme.color.secondary};
     margin-top: 0;
   }
   & h1 {
     margin-bottom: 0;
     margin-top: 0;
     opacity: 0.9;
-    color: ${({ theme }) => theme.color.secondary };
+    color: ${({ theme }) => theme.color.secondary};
   }
   @media ${device.tablet} {
     row-gap: 0rem;
@@ -104,7 +118,7 @@ const BottomContainer = styled.div`
     width: 48%;
     line-height: 1.6rem;
     font-size: 1.07rem;
-    opacity: .7;
+    opacity: 0.7;
   }
   @media ${device.tablet} {
     padding: 0px 80px;
@@ -120,14 +134,13 @@ const BottomContainer = styled.div`
   }
 `;
 
-
 const ImageContainer = styled.div`
   position: relative;
   width: 46%;
   height: 320px;
   overflow: hidden;
-  box-shadow: 10px 10px 30px 15px rgba(0, 0, 0, .1);
-  transition: all .4s ease;
+  box-shadow: 10px 10px 30px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.4s ease;
 
   @media ${device.tablet} {
     width: 100%;

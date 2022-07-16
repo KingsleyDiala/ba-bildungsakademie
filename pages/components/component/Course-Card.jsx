@@ -3,7 +3,7 @@ import styled from 'styled-components';
 import Image from 'next/image';
 import Link from 'next/link';
 
-const CourseCard = ({ index, category, title, image, alt, slug }) => {
+const CourseCard = ({ index, category, title, image, alt, slug, id }) => {
   return (
     <Item key={index}>
       <ImageContainer className='item' >
@@ -68,6 +68,9 @@ const ImageContainer = styled.div`
       transform: scale(.9);
     }
   }
+  & img {
+    transition: all .4s ease;
+  }
   &:hover {
     transition: all .4s ease-in-out;
     & .overlay {
@@ -79,8 +82,8 @@ const ImageContainer = styled.div`
     top: 0;
     left: 0;
     z-index: 1;
-    transition: all .4s ease-in-out;
     &::after {
+      transition: all .4s ease;
       content: 'Kursvorschau';
       width: 100%;
       height: 100%;

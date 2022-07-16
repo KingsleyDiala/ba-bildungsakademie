@@ -1,10 +1,10 @@
-import React from 'react'
-import styled from 'styled-components';
-import Button from '@mui/material/Button';
-import { device } from '../public/breakpoints';
-import Image from 'next/image';
-import logo from '../public/assests/logo.png'
-import Link from 'next/link';
+import React from "react";
+import styled from "styled-components";
+import Button from "@mui/material/Button";
+import { device } from "../public/breakpoints";
+import Image from "next/image";
+import logo from "../public/assets/logo.png";
+import Link from "next/link";
 
 // =================== STYLED COMPONENT ===================
 
@@ -18,14 +18,14 @@ const Hero = styled.div`
   @media (max-width: 200px) {
     display: none;
   }
-`
+`;
 const Container = styled.div`
   display: flex;
   flex-direction: column;
   position: relative;
   justify-content: center;
   align-items: center;
-  row-gap: 4rem;
+  row-gap: 3rem;
   z-index: 2;
 
   @media ${device.tablet} {
@@ -34,7 +34,7 @@ const Container = styled.div`
   @media ${device.mobileL} {
     row-gap: 4rem;
   }
-`
+`;
 const TextContainer = styled.div`
   height: fit-content;
   display: flex;
@@ -47,14 +47,13 @@ const TextContainer = styled.div`
   @media ${device.mobileL} {
     width: 90%;
   }
-
-`
+`;
 const LogoContainer = styled.div`
   position: absolute;
   height: 250px;
   width: 250px;
   z-index: 1;
-  opacity: .2;
+  opacity: 0.2;
   top: 8%;
   left: 50%;
   transform: translate(-50%, -50%);
@@ -62,7 +61,7 @@ const LogoContainer = styled.div`
   @media ${device.mobileL} {
     top: 5%;
   }
-`
+`;
 const ItemContainer = styled.div`
   width: fit-content;
   height: fit-content;
@@ -72,12 +71,13 @@ const ItemContainer = styled.div`
   column-gap: 3rem;
   position: relative;
   z-index: 2;
+  position: relative;
 
   @media ${device.laptopM} {
     width: 90%;
   }
 
-  @media ${device.laptop } {
+  @media ${device.laptop} {
     width: 95%;
   }
   @media ${device.tablet} {
@@ -89,15 +89,16 @@ const ItemContainer = styled.div`
   @media ${device.mobileL} {
     width: fit-content;
   }
-`
+`;
 const Title = styled.h2`
   margin: 0;
   color: aliceblue;
-  font-size: 2.5rem;
+  font-size: 2.3rem;
   text-align: center;
   font-weight: 900;
-  font-family: 'Roboto', sans-serif;
+  font-family: "Roboto", sans-serif;
   z-index: 2;
+  line-height: 2.9rem;
 
   @media ${device.tablet} {
     font-size: 2rem;
@@ -107,20 +108,20 @@ const Title = styled.h2`
   @media ${device.mobileL} {
     font-size: 1.8rem;
   }
-`
+`;
 const SubText = styled.p`
   margin: 0;
   color: aliceblue;
   font-size: 16px;
-  font-family: 'Poppins', sans-serif;
+  font-family: "Poppins", sans-serif;
   text-transform: capitalize;
   z-index: 2;
   text-align: center;
-`
+`;
 const Item = styled.div`
   max-width: 360px;
-  width: 360px;
-  max-height: 600px;
+  width: 290px;
+  max-height: 430px;
   height: 100%;
   display: flex;
   flex-direction: column;
@@ -147,83 +148,125 @@ const Item = styled.div`
     width: 90%;
     max-height: 500px;
   }
-
-`
+`;
 const ImageContainer = styled.div`
   width: 100%;
   height: 500px;
   background-color: lightgray;
   border-radius: 10px;
-  transition: transform .5s ease;
+  transition: transform 0.5s ease-out;
+  overflow: hidden;
+  position: relative;
   cursor: pointer;
-  &:hover {
+  &:hover * {
+    transition: all 0.4s ease-out;
     transform: scale(1.03);
   }
-`
+`;
 const ButtonContainer = styled.div`
   border-radius: 7px;
   width: 100%;
   height: 56px;
-  font-family: 'Poppins', sans-serif;
+  font-family: "Poppins", sans-serif;
   font-size: 18px;
   font-weight: 600;
-`
-
-
+`;
 
 // ==================  FUNCTION COMPONENT =================
 
 const FrontPage = () => {
   return (
-        <Hero>
-          <Container>
-            <TextContainer>
-              <LogoContainer>
-                <Image src={logo} alt='logo' />
-              </LogoContainer>
-                <Title> WILLKOMEN <br /> BEI DER <br /> BA BILDUNGSAKADEMIE </Title>
-              <SubText> Bitte wählen Sie eine Website, die Sie besuchen möchten.</SubText>
-              </TextContainer>
-            <ItemContainer>
-
-            {/* =============  BA BILDUNGSAKADEMIE ============= */}
+    <Hero>
+      <Container>
+        <TextContainer>
+          <LogoContainer>
+            <Image src={logo} alt="logo" />
+          </LogoContainer>
+          <Title>
+            {" "}
+            WILLKOMEN <br /> BEI DER <br /> BA BILDUNGSAKADEMIE{" "}
+          </Title>
+          <SubText>
+            {" "}
+            Bitte wählen Sie eine Website, die Sie besuchen möchten.
+          </SubText>
+        </TextContainer>
+        <ItemContainer>
+          {/* =============  BA BILDUNGSAKADEMIE ============= */}
           <Item>
-            <Link href={'/startseite'}>
+            <Link href={"/startseite"}>
               <ImageContainer>
-                </ImageContainer>
+                <Image
+                  placeholder="blur"
+                  objectFit="cover"
+                  blurDataURL="/assets/website.png"
+                  layout="fill"
+                  src={"/assets/website.png"}
+                />
+              </ImageContainer>
             </Link>
             <ButtonContainer>
-              <Link href={'/startseite'}>
-                <Button sx={{
-                  width: '100%', height: '100%', color: 'white', borderColor: 'white', border: '2px solid'
-                }} variant='outlined'> Bildungsakademie </Button>
+              <Link href={"/startseite"}>
+                <Button
+                  sx={{
+                    width: "100%",
+                    height: "100%",
+                    color: "white",
+                    borderColor: "white",
+                    border: "2px solid",
+                  }}
+                  variant="outlined"
+                >
+                  {" "}
+                  Bildungsakademie{" "}
+                </Button>
               </Link>
-                </ButtonContainer>
-              </Item>
+            </ButtonContainer>
+          </Item>
 
+          {/* =============  BA FAHRSCHULE ============= */}
+          <Item>
+            <ImageContainer></ImageContainer>
+            <ButtonContainer>
+              <Button
+                sx={{
+                  width: "100%",
+                  height: "100%",
+                  color: "white",
+                  borderColor: "white",
+                  border: "2px solid",
+                }}
+                variant="outlined"
+              >
+                {" "}
+                FAHRSCHULE{" "}
+              </Button>
+            </ButtonContainer>
+          </Item>
 
-              {/* =============  BA FAHRSCHULE ============= */}
-              <Item>
-                <ImageContainer>
-                </ImageContainer>
-                <ButtonContainer>
-                  <Button sx={{ width: '100%', height: '100%', color: 'white', borderColor: 'white', border: '2px solid' }} variant='outlined'> FAHRSCHULE </Button>
-                </ButtonContainer>
-              </Item>
-
-              {/* =============  BA PFLEGE ============= */}
-              <Item>
-                <ImageContainer>
-                </ImageContainer>
-                <ButtonContainer>
-                  <Button sx={{ width: '100%', height: '100%', color: 'white', borderColor: 'white', border: '2px solid' }} variant='outlined'> PFLEGE </Button>
-                </ButtonContainer>
-              </Item>
-
-              </ItemContainer>
-            </Container>
-          </Hero>
-  )
-}
+          {/* =============  BA PFLEGE ============= */}
+          <Item>
+            <ImageContainer></ImageContainer>
+            <ButtonContainer>
+              <Button
+                sx={{
+                  width: "100%",
+                  height: "100%",
+                  color: "white",
+                  borderColor: "white",
+                  border: "2px solid",
+                }}
+                variant="outlined"
+              >
+                {" "}
+                PFLEGE{" "}
+              </Button>
+            </ButtonContainer>
+          </Item>
+        </ItemContainer>
+      </Container>
+    </Hero>
+  );
+};
 
 export default FrontPage;

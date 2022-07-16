@@ -1,10 +1,10 @@
-import React from 'react'
-import styled from 'styled-components'
-import logo from '../../../public/assests/logo.png'
-import { UilBars } from '@iconscout/react-unicons'
-import Image from 'next/image'
-import { device } from '../../../public/breakpoints'
-import Drawer from '../component/Drawer'
+import React from "react";
+import styled from "styled-components";
+import logo from "../../../public/assets/logo.png";
+import { UilBars } from "@iconscout/react-unicons";
+import Image from "next/image";
+import { device } from "../../../public/breakpoints";
+import Drawer from "../component/Drawer";
 
 const MobileHeader = () => {
   return (
@@ -14,8 +14,8 @@ const MobileHeader = () => {
         <Drawer />
       </Container>
     </Header>
-  )
-}
+  );
+};
 
 export default MobileHeader;
 
@@ -23,7 +23,7 @@ export default MobileHeader;
 const Header = styled.section`
   display: none;
   width: 100%;
-  background-color: ${({ theme }) => theme.color.secondary };
+  background-color: ${({ theme }) => theme.color.secondary};
   z-index: 10;
   position: fixed;
   @media ${device.tablet} {
