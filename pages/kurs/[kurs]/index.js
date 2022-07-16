@@ -60,7 +60,8 @@ const getCourseDetails = async (slug) => {
           raw
         }
         categories {
-          name
+          name,
+          slug
         }
         id
         featuredImage(locales: en) {

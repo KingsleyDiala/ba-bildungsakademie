@@ -45,6 +45,7 @@ const CourseCatalogue = ({ courses, itemsPerPage = 12 }) => {
                 index={index}
               slug={item.slug}
               id={item.id}
+              categorySlug={item.categories[0].slug}
               />
           ))}
       </>

@@ -6,7 +6,7 @@ import { Divider } from '@mui/material'
 const CourseFeatures = () => {
   return (
     <Container>
-      <h6> Course Features </h6>
+      <h6> Kurs-Merkmale </h6>
       <Item>
         <p> Module </p> <p>3</p>
       </Item>

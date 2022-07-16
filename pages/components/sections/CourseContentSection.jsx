@@ -1,10 +1,11 @@
-import React from 'react'
-import styled from 'styled-components';
-import { device } from '../../../public/breakpoints';
-import Image from 'next/image';
+import React from "react";
+import styled from "styled-components";
+import { device } from "../../../public/breakpoints";
+import Image from "next/image";
 import ClassIcon from "@mui/icons-material/Class";
-import { RichText } from '@graphcms/rich-text-react-renderer';
-import { CallToAction, CourseFeatures } from '../widgets'
+import { RichText } from "@graphcms/rich-text-react-renderer";
+import { CallToAction, CourseFeatures } from "../widgets";
+import Link from "next/link";
 
 const CourseContentSection = ({ content }) => {
   return (
@@ -15,7 +16,15 @@ const CourseContentSection = ({ content }) => {
             <h3>{content.courseHeading}</h3>
             <div>
               <ClassIcon />
-              <p> Categorie: {content.categories[0].name} </p>
+              <h6>
+                Kategorie:
+              </h6>
+              <Link
+                href={"/kategorie/[kategorie]"}
+                as={`/kategorie/${content.categories[0].slug}`}
+              >
+                <p>{content.categories[0].name}</p>
+              </Link>
             </div>
           </TopContainer>
           <ImageContainer>
@@ -37,11 +46,9 @@ const CourseContentSection = ({ content }) => {
       </Container>
     </Section>
   );
-}
+};
 
 export default CourseContentSection;
-
-
 
 // =================== STYLED COMPONENTS ====================
 const Section = styled.div`
@@ -91,7 +98,6 @@ const ContentContainer = styled.div`
 const TopContainer = styled.div`
   width: 100%;
   height: fit-content;
-  padding-bottom: 20px;
   & h3 {
     opacity: 0.9;
     margin: 0;
@@ -108,6 +114,14 @@ const TopContainer = styled.div`
     align-items: center;
     column-gap: 10px;
     opacity: 0.7;
+    margin-top: 5px;
+    & p {
+      color: ${({ theme }) => theme.color.lightBlue};
+      cursor: pointer;
+    }
+    & h6 {
+      margin: 0 0 0 0;
+    }
   }
   @media ${device.tablet} {
     & h3 {

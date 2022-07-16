@@ -25,6 +25,7 @@ export const getCourses = async () => {
     }
     categories {
       name,
+      slug,
     }
   }
 }
@@ -144,7 +145,8 @@ export const getCategory = async (slug) => {
           courseHeading
           slug
           categories {
-            name
+            name,
+            slug,
           }
           featuredImage(locales: en) {
             fileName

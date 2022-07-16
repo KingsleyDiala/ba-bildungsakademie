@@ -3,7 +3,7 @@ import styled from 'styled-components';
 import Image from 'next/image';
 import Link from 'next/link';
 
-const CourseCard = ({ index, category, title, image, alt, slug, id }) => {
+const CourseCard = ({ index, category, title, image, alt, slug, id, categorySlug }) => {
   return (
     <Item key={index}>
       <ImageContainer className='item' >
@@ -11,7 +11,9 @@ const CourseCard = ({ index, category, title, image, alt, slug, id }) => {
         <Image priority='true' className='img' alt={alt} placeholder='blur' blurDataURL={image}  src={image} layout={'fill'} objectFit={'cover'} />
       </ImageContainer>
       <TextContainer>
-        <p>{category}</p>
+        <Link href={'/kategorie/[kategorie]'} as={`/kategorie/${categorySlug}`} >
+          <p>{category}</p>
+        </Link>
         <Link href={'/kurs/[slug]'} as={`/kurs/${slug}`} >
           <a><h6>{title}</h6></a>
         </Link>

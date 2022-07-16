@@ -167,6 +167,12 @@ const NavContainer = styled.section`
   align-items: center;
   justify-content: center;
   column-gap: 2rem;
+  & a {
+    transition: all .4s ease;
+    &:active {
+      transform: scale(.8);
+    }
+  }
   & ul {
     display: flex;
     align-items: center;
@@ -180,15 +186,11 @@ const NavContainer = styled.section`
   & li {
     font-size: 1rem;
     transition: all 0.2s ease;
-    cursor: pointer;
     &:hover {
       transform: scale(1.03);
       color: ${({ theme }) => theme.color.secondary};
       border-bottom: 2px solid ${({ theme }) => theme.color.secondary};
       padding-bottom: 2px;
-    }
-    &:active {
-      transform: scale(0.8);
     }
   }
   & .active {

@@ -12,27 +12,54 @@ const MegaMenu = ({ categories, highlights }) => {
           <TopContainer>
             <Categories>
               <h6>KATEGORIEN</h6>
-              <a>Deutsch</a>
+
+              <Link href={"/kategorie/[kategorie]"} as={`/kategorie/deutsch`}>
+                <a>Deutsch</a>
+              </Link>
               <Divider />
-              <a>Englisch</a>
+              <Link href={"/kategorie/[kategorie]"} as={`/kategorie/englisch`}>
+                <a>Englisch</a>
+              </Link>
               <Divider />
-              <a>Coaching</a>
+              <Link href={"/kategorie/[kategorie]"} as={`/kategorie/coaching`}>
+                <a>Coaching</a>
+              </Link>
               <Divider />
-              <a>Geshäftlich</a>
+              <Link
+                href={"/kategorie/[kategorie]"}
+                as={`/kategorie/geschaftlich`}
+              >
+                <a>Geschäftlich</a>
+              </Link>
               <Divider />
-              <a>Vermittlung</a>
+              <Link
+                href={"/kategorie/[kategorie]"}
+                as={`/kategorie/vermittlung`}
+              >
+                <a>Vermittlung</a>
+              </Link>
             </Categories>
             <Highlights>
               <h6>HIGHLIGHTS</h6>
-              <a>Bewerbungstraining</a>
+              <Link href={"/kurs/[kurs]"} as={`/kurs/bewerbungstraining`}>
+                <a>Bewerbungstraining</a>
+              </Link>
               <Divider />
-              <a>Motivationscoaching</a>
+              <Link href={"/kurs/[kurs]"} as={`/kurs/motivations-coaching`}>
+                <a>Motivationscoaching</a>
+              </Link>
               <Divider />
-              <a>Weiterbildung</a>
+              <Link href={"/weiterbildung"}>
+                <a>Weiterbildung</a>
+              </Link>
               <Divider />
-              <a>Umschulung</a>
+              <Link href={"/umschulung"}>
+                <a>Umschulung</a>
+              </Link>
               <Divider />
-              <a>Bildungsgutschein</a>
+              <Link href={"/bildungsgutschein"}>
+                <a>Bildungsgutschein</a>
+              </Link>
             </Highlights>
           </TopContainer>
           <BottomContainer>
@@ -117,6 +144,17 @@ const TopContainer = styled.div`
   column-gap: 2rem;
   & h6 {
     margin: 0 0 10px 0;
+  }
+  & a {
+    transition: all 0.4s ease;
+  }
+  & a:hover {
+    cursor: pointer;
+    padding-left: 10px;
+    color: ${({ theme }) => theme.color.lightBlue};
+    &:active {
+      transform: scale(.8);
+    }
   }
 `;
 const Categories = styled.div`
