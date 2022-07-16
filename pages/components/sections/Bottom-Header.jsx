@@ -61,8 +61,8 @@ const BottomHeader = () => {
             </li>
 
             <li>
-              <Link href={"/kurse"}>
-                <>
+              <>
+                <Link href={"/kurse"}>
                   <a
                   className={
                     currentRoute === "/kurse"
@@ -71,12 +71,12 @@ const BottomHeader = () => {
                   }
                 >
                   <span>KURSE{<UilAngleDown className="icon" />}</span>
-                </a>
+                  </a>
+                  </Link>
                 <div className="megaMenu">
                   <MegaMenu />
                 </div>
-                </>
-              </Link>
+              </>
             </li>
             <li>
               <Link href={"/beratung"}>
