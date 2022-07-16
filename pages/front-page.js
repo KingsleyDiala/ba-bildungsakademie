@@ -10,7 +10,12 @@ import Link from "next/link";
 
 const Hero = styled.div`
   height: fit-content;
-  width: fit-content;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  & * {
+  }
 
   @media ${device.mobileL} {
     padding: 100px 0;
@@ -20,6 +25,8 @@ const Hero = styled.div`
   }
 `;
 const Container = styled.div`
+  padding: 50px 0px;
+  width: 90%;
   display: flex;
   flex-direction: column;
   position: relative;
@@ -63,7 +70,7 @@ const LogoContainer = styled.div`
   }
 `;
 const ItemContainer = styled.div`
-  width: fit-content;
+  width: 100%;
   height: fit-content;
   display: flex;
   justify-content: center;
@@ -93,7 +100,7 @@ const ItemContainer = styled.div`
 const Title = styled.h2`
   margin: 0;
   color: aliceblue;
-  font-size: 2.3rem;
+  font-size: 2.5rem;
   text-align: center;
   font-weight: 900;
   font-family: "Roboto", sans-serif;
@@ -119,9 +126,9 @@ const SubText = styled.p`
   text-align: center;
 `;
 const Item = styled.div`
-  max-width: 360px;
-  width: 290px;
-  max-height: 430px;
+  max-width: 300px;
+  width: 30%;
+  max-height: 500px;
   height: 100%;
   display: flex;
   flex-direction: column;
