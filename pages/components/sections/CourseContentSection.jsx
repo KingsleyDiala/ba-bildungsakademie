@@ -4,7 +4,7 @@ import { device } from '../../../public/breakpoints';
 import Image from 'next/image';
 import ClassIcon from "@mui/icons-material/Class";
 import { RichText } from '@graphcms/rich-text-react-renderer';
-import { CallToAction, CourseFeatures } from '../widgets';
+import { CallToAction, CourseFeatures } from '../widgets'
 
 const CourseContentSection = ({ content }) => {
   return (

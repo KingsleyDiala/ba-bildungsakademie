@@ -12,12 +12,14 @@ import {
 } from "../../components/sections";
 import { gql, GraphQLClient } from "graphql-request";
 import { getCourses } from "../../services";
-import { useRouter } from "next/router";
+import { Tooltip, ScrollToTopButton } from "../../components/component/index";
 
 const Course = ({ courses }) => {
   const course = courses[0];
   return (
     <>
+      <Tooltip />
+      <ScrollToTopButton />
       <TopHeader />
       <BottomHeader />
       <MobileHeader />
