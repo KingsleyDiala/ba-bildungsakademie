@@ -2,6 +2,8 @@
 import { gql, GraphQLClient } from 'graphql-request';
 
 
+
+// ============ FETCHING COURSES ==============
 export const getCourses = async () => {
   const endpoint = process.env.ENDPOINT;
   const graphQLClient = new GraphQLClient(endpoint, {
@@ -35,7 +37,7 @@ export const getCourses = async () => {
 
 
 
-
+// ============ FETCHING TESTIMONIALS ==============
 export const getTestimonials = async () => {
   const endpoint = process.env.ENDPOINT;
   const graphQLClient = new GraphQLClient(endpoint, {
@@ -66,10 +68,10 @@ export const getTestimonials = async () => {
 
   return data;
 
-
-
-
 }
+
+
+// ============ FETCHING FAQS ==============
 export const getFaqs = async () => {
   const endpoint = process.env.ENDPOINT;
   const graphQLClient = new GraphQLClient(endpoint, {
@@ -94,6 +96,7 @@ export const getFaqs = async () => {
 
 
 
+// ============ FETCHING PAGES ==============
 export const getPages = async () => {
   const endpoint = process.env.ENDPOINT;
   const graphQLClient = new GraphQLClient(endpoint, {
@@ -119,3 +122,69 @@ export const getPages = async () => {
 
   return data;
 }
+
+
+// ============ FETCHING SINGLE CATEGORY ==============
+export const getCategory = async (slug) => {
+  const endpoint = process.env.ENDPOINT;
+  const graphQLClient = new GraphQLClient(endpoint, {
+    Header: { authorization: process.env.GRAPH_CMS_TOKEN },
+  });
+
+  const query = gql`
+    query ($slug: String!) {
+      categories(locales: de_DE, where: { slug: $slug }, first: 1000) {
+        name
+        slug
+        featuredImage(locales: en) {
+          fileName
+          url
+        }
+        courses {
+          courseHeading
+          slug
+          categories {
+            name
+          }
+          featuredImage(locales: en) {
+            fileName
+            url
+          }
+        }
+      }
+    }
+  `;
+
+  const variables = {slug};
+
+  const data = await graphQLClient.request(query, variables);
+
+  return data;
+};
+
+
+
+// ============ FETCHING ALL CATEGORY ==============
+export const getCategories = async () => {
+  const endpoint = process.env.ENDPOINT;
+  const graphQLClient = new GraphQLClient(endpoint, {
+    Header: { authorization: process.env.GRAPH_CMS_TOKEN },
+  });
+
+  const query = gql`
+    query {
+      categories(locales: de_DE, first: 1000) {
+        name
+        slug
+      }
+    }
+  `;
+
+
+  const data = await graphQLClient.request(query);
+
+  return data;
+};
+
+
+
