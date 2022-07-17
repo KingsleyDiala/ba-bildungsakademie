@@ -1,12 +1,18 @@
 import React from 'react'
 import styled from 'styled-components';
 import { UilArrowRight } from '@iconscout/react-unicons';
+import Link from 'next/link';
 
-const BtnOutlinedDark = ({ text }) => {
+const BtnOutlinedDark = ({ text, link }) => {
 
   return (
     <Container>
-      <span> {text}</span> <UilArrowRight />
+      <Link href={link}>
+        <>
+          <span>{text}</span> <UilArrowRight />
+        </>
+      </Link>
+      
     </Container>
   )
 }

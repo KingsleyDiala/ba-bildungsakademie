@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import React from 'react'
 import styled from 'styled-components';
 
@@ -23,11 +24,12 @@ import styled from 'styled-components';
   }
 `
 
-const BtnOutlined = ({ text }) => {
+const BtnOutlined = ({ text, link }) => {
 
   return (
     <Container>
-      {text}
+      <Link href={link}>{text}</Link>
+      
     </Container>
   )
 }

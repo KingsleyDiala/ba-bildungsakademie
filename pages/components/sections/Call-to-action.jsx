@@ -14,7 +14,7 @@ const CallToAction = () => {
             <p>  Lernen Sie mit uns </p>
           </TextContainer>
           <ButtonContainer>
-            <BtnOutlinedDark text={'JETZT LOSLEGEN'} />
+            <BtnOutlinedDark link={'/kurse'} text={'JETZT LOSLEGEN'} />
           </ButtonContainer>
         </InnerContainer>
       </Container>

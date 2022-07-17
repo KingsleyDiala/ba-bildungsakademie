@@ -56,7 +56,7 @@ const Hero = () => {
                 die fachlichen und kommunikativen Belange von Privat- und
                 Geschäftsleuten kümmert.
               </p>
-              <BtnOutlined color={"primary"} text={"Mehr Erfahren"} />
+              <BtnOutlined link={'/weiterbildung'} color={"primary"} text={"Mehr Erfahren"} />
             </TextBox>
           </Slide>
         </SwiperSlide>
@@ -79,7 +79,7 @@ const Hero = () => {
                 Die BA Bildungsakademie GmbH ist eine Einrichtung, die sich um
                 die fachlichen
               </p>
-              <BtnOutlined text={"Mehr Erfharen"} />
+              <BtnOutlined link={'/arbeitsvermittlung'} text={"Mehr Erfharen"} />
             </TextBox>
           </Slide>
         </SwiperSlide>
@@ -104,7 +104,7 @@ const Hero = () => {
                 die fachlichen und kommunikativen Belange von Privat- und
                 Geschäftsleuten kümmert.
               </p>
-              <BtnOutlined text={"Mehr Erfahren"} />
+              <BtnOutlined link={'/uber-uns'} text={"Mehr Erfahren"} />
             </TextBox>
           </Slide>
         </SwiperSlide>

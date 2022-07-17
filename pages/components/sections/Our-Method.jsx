@@ -12,7 +12,7 @@ const OurMethod = () => {
           <h3> Unsere Lehrmethode </h3>
           <p className='top'> Striving to make language learning a more beautiful, fun and interactive process. </p>
           <p className='bottom'> BA Academy is the perfect institution for you. We offer you tailor-made language training that is tailored exclusively to your individual and business needs. Our many years of experience in the training and coaching of non-native-speaking English and German-speaking specialists make our success. </p>
-          <BtnDarkOutline text={'Mehr Erfahren'} />
+          <BtnDarkOutline link={'/uber-uns'} text={'Mehr Erfahren'} />
         </LeftContainer>
         <RightContainer>
 

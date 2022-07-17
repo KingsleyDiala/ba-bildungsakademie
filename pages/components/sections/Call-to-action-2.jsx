@@ -11,7 +11,7 @@ const CallToAction2 = () => {
         <h5> LERNEN MIT UNS BEGINNEN </h5>
         <h2> VERBESSERN SIE IHRE FÄHIGKEITEN MIT DEN BESTEN 
           KURSE </h2>
-        <BtnOutlined text={'Jetzt loslegen'} />
+        <BtnOutlined link={'/kurse'} text={'Jetzt loslegen'} />
       </Container>
     </Section>
   )
