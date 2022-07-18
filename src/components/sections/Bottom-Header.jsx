@@ -7,6 +7,7 @@ import { device } from "../../../public/breakpoints";
 import { useRouter } from "next/router";
 import { Dropdown, MegaMenu } from "../component/index";
 import { UilAngleDown } from "@iconscout/react-unicons";
+import { Divider } from "@mui/material";
 
 // Drop down menu children with links
 const more = [
@@ -64,20 +65,75 @@ const BottomHeader = () => {
               <>
                 <Link href={"/kurse"}>
                   <a
-                  className={
-                    currentRoute === "/kurse"
-                      ? "active link kurse"
-                      : "inActive link kurse"
-                  }
-                >
-                  <span>KURSE{<UilAngleDown className="icon" />}</span>
+                    className={
+                      currentRoute === "/kurse"
+                        ? "active link kurse"
+                        : "inActive link kurse"
+                    }
+                  >
+                    <span>KURSE{<UilAngleDown className="icon" />}</span>
                   </a>
-                  </Link>
+                </Link>
                 <div className="megaMenu">
                   <MegaMenu />
                 </div>
               </>
             </li>
+
+            <li className="linkHover">
+              <>
+                <a
+                  className={
+                    currentRoute === "/arbeitsvermittlung" || currentRoute ===
+                    "/bildungsgutschein"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  <span>VERMITTLUNG{<UilAngleDown className="icon" />}</span>
+                </a>
+                <div className="dropDownMenu">
+                  <div className="box">
+                    <Link href={"/arbeitsvermittlung"}>
+                      <a
+                        className={
+                          currentRoute === "/arbeitsvermittlung"
+                            ? "active link"
+                            : "inActive link"
+                        }
+                      >
+                        Arbeitsvermittlung
+                      </a>
+                    </Link>
+
+                    <Divider />
+                    <Link href={"/bildungsgutschein"}>
+                      <a
+                        className={
+                          currentRoute === "/bildungsgutschein"
+                            ? "active link kurse"
+                            : "inActive link kurse"
+                        }
+                      >
+                        Bildungsgutschein
+                      </a>
+                    </Link>
+
+                    <Divider />
+                    <Link href={"#"}>
+                      <a
+                        className={
+                          currentRoute === "/arbeitsvermittlungsgutschein"
+                            ? "active link kurse"
+                            : "inActive link kurse"
+                        }
+                      >Gutschein beantragen</a>
+                    </Link>
+                  </div>
+                </div>
+              </>
+            </li>
+
             <li>
               <Link href={"/beratung"}>
                 <a
@@ -104,10 +160,77 @@ const BottomHeader = () => {
                 </a>
               </Link>
             </li>
-            <li>
-              <Link href={"/"}>
-                <a className="link">MEHR</a>
-              </Link>
+
+            <li className="linkHover">
+              <>
+                <a
+                  className={
+                    currentRoute === "/faq" ||
+                    currentRoute === "/anmeldung" ||
+                    currentRoute === "/datenschutz" ||
+                    currentRoute === "/impressum"
+                      ? "active link"
+                      : "inActive link"
+                  }
+                >
+                  <span>MEHR{<UilAngleDown className="icon" />}</span>
+                </a>
+                <div className="dropDownMenu">
+                  <div className="box">
+                    <Link href={"/faq"}>
+                      <a
+                        className={
+                          currentRoute === "/faq"
+                            ? "active link kurse"
+                            : "inActive link kurse"
+                        }
+                      >
+                        FAQs
+                      </a>
+                    </Link>
+
+                    <Divider />
+                    <Link href={"/anmeldung"}>
+                      <a
+                        className={
+                          currentRoute === "/anmeldung"
+                            ? "active link kurse"
+                            : "inActive link kurse"
+                        }
+                      >
+                        Anmeldung
+                      </a>
+                    </Link>
+
+                    <Divider />
+                    <Link href={"/datenschutz"}>
+                      <a
+                        className={
+                          currentRoute === "/datenschutz"
+                            ? "active link kurse"
+                            : "inActive link kurse"
+                        }
+                      >
+                        {" "}
+                        Datenschutz
+                      </a>
+                    </Link>
+
+                    <Divider />
+                    <Link href={"/impressum"}>
+                      <a
+                        className={
+                          currentRoute === "/impressum"
+                            ? "active link kurse"
+                            : "inActive link kurse"
+                        }
+                      >
+                        Impressum
+                      </a>
+                    </Link>
+                  </div>
+                </div>
+              </>
             </li>
           </ul>
         </NavContainer>
@@ -168,9 +291,9 @@ const NavContainer = styled.section`
   justify-content: center;
   column-gap: 2rem;
   & a {
-    transition: all .4s ease;
+    transition: all 0.4s ease;
     &:active {
-      transform: scale(.8);
+      transform: scale(0.8);
     }
   }
   & ul {
@@ -194,18 +317,65 @@ const NavContainer = styled.section`
     }
   }
   & .active {
-    border-bottom: 2px solid ${({ theme }) => theme.color.lightBlue};
-    padding-bottom: 2px;
     color: ${({ theme }) => theme.color.lightBlue};
     &:hover {
-      border: 0;
-      padding: 0;
       color: ${({ theme }) => theme.color.lightBlue};
     }
   }
 
+  & .dropDownMenu {
+    width: 270px;
+    position: absolute;
+    display: none;
+    right: -3rem;
+    top: 1rem;
+    padding-top: 1.5rem;
+    border-radius: 10px;
+    animation: swipeInDropdown 0.3s forwards;
+
+    @keyframes swipeInDropdown {
+      from {
+        right: -9rem;
+        opacity: 0;
+      }
+      to {
+        right: -5rem;
+        opacity: 1;
+      }
+    }
+  }
+
+  & .box {
+    display: inline-flex;
+    flex-direction: column;
+    row-gap: 0.8rem;
+    background-color: ${({ theme }) => theme.color.accent2};
+    padding: 20px 25px;
+    width: 270px;
+    border-radius: 10px;
+    & a {
+      transition: all 0.4s ease;
+    }
+    & a:hover {
+      padding-left: 10px;
+      color: ${({ theme }) => theme.color.lightBlue};
+    }
+    & a:active {
+      transform: scale(0.8);
+    }
+  }
+
+  & .linkHover:hover {
+    cursor: pointer;
+  }
+
+  & .linkHover:hover .dropDownMenu {
+    display: inline-flex;
+  }
+
   & ul li:hover .megaMenu {
     display: flex;
+    row-gap: 1rem;
   }
   & span {
     display: flex;

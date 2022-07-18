@@ -3,8 +3,12 @@ import styled from "styled-components";
 import Image from "next/image";
 import { Divider } from "@mui/material";
 import Link from "next/link";
+import { useRouter } from "next/router";
 
-const MegaMenu = ({ categories, highlights }) => {
+const MegaMenu = () => {
+  const router = useRouter();
+  const currentRoute = router.pathname;
+
   return (
     <Box className="megaMenu">
       <Container>
@@ -14,7 +18,15 @@ const MegaMenu = ({ categories, highlights }) => {
               <h6>KATEGORIEN</h6>
 
               <Link href={"/kategorie/[kategorie]"} as={`/kategorie/deutsch`}>
-                <a>Deutsch</a>
+                <a
+                  className={
+                    currentRoute === "/deutsch"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  Deutsch
+                </a>
               </Link>
               <Divider />
               <Link href={"/kategorie/[kategorie]"} as={`/kategorie/englisch`}>
