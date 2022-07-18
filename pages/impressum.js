@@ -2,15 +2,12 @@ import React from "react";
 import {
   TopHeader,
   BottomHeader,
-  AboutSection,
-  OurMethod,
-  Benefits,
-  Testimonial,
-  Newsletter,
+  TopBanner,
   TopFooter,
   MiddleFooter,
   BottomFooter,
   MobileHeader,
+  ImpressumSection,
 } from "../src/components/sections/index";
 import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
 
@@ -22,6 +19,12 @@ const Impressum = () => {
       <ScrollToTopButton />
       <TopHeader />
       <BottomHeader />
+      <TopBanner
+        alt={"picture of a contact icons"}
+        text={"Impressum"}
+        image={"/assets/impressum.jpg"}
+      />
+      <ImpressumSection />
       <TopFooter />
       <MiddleFooter />
       <BottomFooter />
