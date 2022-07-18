@@ -21,6 +21,8 @@ export const ArrowLeft = () => {
 }
 
 
+
+
 // =================== STYLED COMPONENT ==================
 const Container = styled.div`
   transition: all 1s ease;
