@@ -1,6 +1,18 @@
-import React from 'react'
-import { TopHeader, BottomHeader, Newsletter, TopFooter, MiddleFooter, BottomFooter, MobileHeader } from './components/sections/index';
-import { Tooltip, ScrollToTopButton, MegaMenu } from './components/component/index';
+import React from "react";
+import {
+  TopHeader,
+  BottomHeader,
+  Newsletter,
+  TopFooter,
+  MiddleFooter,
+  BottomFooter,
+  MobileHeader,
+} from "../src/components/sections/index";
+import {
+  Tooltip,
+  ScrollToTopButton,
+  MegaMenu,
+} from "../src/components/component/index";
 
 const Anmeldung = () => {
   return (
@@ -16,7 +28,7 @@ const Anmeldung = () => {
       <MiddleFooter />
       <BottomFooter />
     </>
-  )
-}
+  );
+};
 
 export default Anmeldung;

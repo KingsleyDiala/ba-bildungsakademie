@@ -9,10 +9,13 @@ import {
   TopBanner,
   MobileHeader,
   CourseContentSection,
-} from "../../components/sections";
+} from "../../../src/components/sections/index";
 import { gql, GraphQLClient } from "graphql-request";
-import { getCourses } from "../../services";
-import { Tooltip, ScrollToTopButton } from "../../components/component/index";
+import { getCourses } from "../../api/services/index";
+import {
+  Tooltip,
+  ScrollToTopButton,
+} from "../../../src/components/component/index";
 
 const Course = ({ courses }) => {
   const course = courses[0];
@@ -60,7 +63,7 @@ const getCourseDetails = async (slug) => {
           raw
         }
         categories {
-          name,
+          name
           slug
         }
         id

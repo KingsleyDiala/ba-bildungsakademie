@@ -1,24 +1,19 @@
-
-import styled from 'styled-components'
+import styled from "styled-components";
 import React, { useRef, useState } from "react";
-import FormatQuoteIcon from '@mui/icons-material/FormatQuote';
-import { device } from '../../../public/breakpoints';
-import { getTestimonials, getCourses } from '../../services';
+import FormatQuoteIcon from "@mui/icons-material/FormatQuote";
+import { device } from "../../../public/breakpoints";
+import { getTestimonials, getCourses } from "../../../pages/api/services/index";
 // Import Swiper React components
 import { Swiper, SwiperSlide } from "swiper/react";
-import Rating from '@mui/material/Rating';
-import Image from 'next/image';
+import Rating from "@mui/material/Rating";
+import Image from "next/image";
 
 // Import Swiper styles
 import "swiper/css";
 import "swiper/css/pagination";
 
-
-
 // import required modules
 import { Pagination, Navigation, Autoplay } from "swiper";
-
-
 
 const Testimonial = ({ testimonies }) => {
   return (
@@ -31,58 +26,60 @@ const Testimonial = ({ testimonies }) => {
         <BottomContainer>
           <Swiper
             autoplay={{
-          delay: 3000,
-          disableOnInteraction: true,
-        }}
-        slidesPerView={4}
-        centeredSlides={true}
-        spaceBetween={30}
-        grabCursor={true}
-        pagination={{
-          clickable: true,
-        }}
+              delay: 3000,
+              disableOnInteraction: true,
+            }}
+            slidesPerView={4}
+            centeredSlides={true}
+            spaceBetween={30}
+            grabCursor={true}
+            pagination={{
+              clickable: true,
+            }}
             navigation={true}
-        modules={[Pagination, Navigation, Autoplay ]}
-        className="mySwiper"
-      >
-            {
-              testimonies.map((item, index) => (
-                <SwiperSlide key={index}>
-              <Item>
-                <ContainerTop>
-                  <FormatQuoteIcon className='quote'  />
+            modules={[Pagination, Navigation, Autoplay]}
+            className="mySwiper"
+          >
+            {testimonies.map((item, index) => (
+              <SwiperSlide key={index}>
+                <Item>
+                  <ContainerTop>
+                    <FormatQuoteIcon className="quote" />
 
-                  <p> {item.content.raw.children[0].children[0].text} </p>
-                  <div>
-                    <Rating className='rating' name="read-only" value={item.rating} readOnly  />
-                  </div>
-
-                </ContainerTop>
-                <ContainerBottom>
-                      <ImageContainer>
-                        <Image blurDataURL={item.photo.url} placeholder='blur' layout='fill' src={item.photo.url} objectFit='cover' />
-                  </ImageContainer>
-                  <h6> { item.name } </h6>
-                  <p> {item.courseName[0].courseHeading } </p>
-                </ContainerBottom>
-              </Item>
-        </SwiperSlide>
-              ))
-            }
+                    <p> {item.content.raw.children[0].children[0].text} </p>
+                    <div>
+                      <Rating
+                        className="rating"
+                        name="read-only"
+                        value={item.rating}
+                        readOnly
+                      />
+                    </div>
+                  </ContainerTop>
+                  <ContainerBottom>
+                    <ImageContainer>
+                      <Image
+                        blurDataURL={item.photo.url}
+                        placeholder="blur"
+                        layout="fill"
+                        src={item.photo.url}
+                        objectFit="cover"
+                      />
+                    </ImageContainer>
+                    <h6> {item.name} </h6>
+                    <p> {item.courseName[0].courseHeading} </p>
+                  </ContainerBottom>
+                </Item>
+              </SwiperSlide>
+            ))}
           </Swiper>
-          
         </BottomContainer>
       </Container>
     </TestimonialContainer>
-  )
-}
+  );
+};
 
 export default Testimonial;
-
-
-
-
-
 
 // ================== STYLED COMPONENTS ===================
 const TestimonialContainer = styled.section`
@@ -111,7 +108,7 @@ const Container = styled.div`
 const TopContainer = styled.div`
   text-align: center;
   & p {
-    opacity: .6;
+    opacity: 0.6;
   }
   & h4 {
     opacity: 0.9;
@@ -137,19 +134,19 @@ const BottomContainer = styled.div`
     padding-bottom: 80px;
     padding-top: 40px;
 
-  /* Center slide text vertically */
-  display: -webkit-box;
-  display: -ms-flexbox;
-  display: -webkit-flex;
-  display: flex;
-  -webkit-box-pack: center;
-  -ms-flex-pack: center;
-  -webkit-justify-content: center;
-  justify-content: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
-  -webkit-align-items: center;
-  align-items: center;
+    /* Center slide text vertically */
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    -webkit-justify-content: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    -webkit-align-items: center;
+    align-items: center;
   }
   @media ${device.mobileL} {
     width: 100%;
@@ -174,16 +171,16 @@ const ContainerTop = styled.div`
   height: fit-content;
   padding: 40px 40px 60px 40px;
   border-radius: 10px;
-  box-shadow: 3px 3px 8px 4px rgba(0,0,0, .1);
+  box-shadow: 3px 3px 8px 4px rgba(0, 0, 0, 0.1);
   & .quote {
     width: 70px;
     height: 70px;
-    opacity: .9;
-    color: ${({ theme }) => theme.color.secondary2 };
+    opacity: 0.9;
+    color: ${({ theme }) => theme.color.secondary2};
   }
   & p {
     line-height: 1.4rem;
-    opacity: .8;
+    opacity: 0.8;
   }
 `;
 const ContainerBottom = styled.div`

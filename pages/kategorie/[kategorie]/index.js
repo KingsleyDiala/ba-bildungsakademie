@@ -9,9 +9,9 @@ import {
   CourseCatalogue,
   BottomFooter,
   MobileHeader,
-} from "../../components/sections/index";
-import { getCategory, getCategories } from "../../services/index";
-import { Tooltip, ScrollToTopButton } from "../../components/component/index";
+} from "../../../src/components/sections/index";
+import { getCategory, getCategories } from '../../api/services/index'
+import { Tooltip, ScrollToTopButton } from "../../../src/components/component/index";
 
 const Kategorie = ({ categories }) => {
   const category = categories[0];

@@ -108,6 +108,7 @@ export const getPages = async () => {
         query {
   pages (locales: de_DE first: 1000) {
     name,
+    slug,
     content {
       html,
     }

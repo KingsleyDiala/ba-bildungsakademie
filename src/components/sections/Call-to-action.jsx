@@ -1,6 +1,6 @@
 import React from 'react';
 import styled from 'styled-components';
-import BtnOutlinedDark from '../component/Btn-Out-Dark';
+import BtnOutlinedDark from '../sections/Btn_Dark_Out';
 import { device } from '../../../public/breakpoints';
 
 

@@ -1,6 +1,13 @@
-import React from 'react'
-import { TopHeader, BottomHeader, MobileHeader, TopFooter, MiddleFooter, BottomFooter } from './components/sections/index';
-import { Tooltip, ScrollToTopButton } from './components/component/index';
+import React from "react";
+import {
+  TopHeader,
+  BottomHeader,
+  MobileHeader,
+  TopFooter,
+  MiddleFooter,
+  BottomFooter,
+} from "../src/components/sections/index";
+import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
 
 const PrivacyPolicy = () => {
   return (
@@ -14,7 +21,7 @@ const PrivacyPolicy = () => {
       <MiddleFooter />
       <BottomFooter />
     </>
-  )
-}
+  );
+};
 
 export default PrivacyPolicy;

@@ -1,9 +1,29 @@
-import React from 'react'
-import { TopHeader, BottomHeader, Hero, CourseGrid, AboutSection, OurMethod, Benefits, Testimonial, ContactSection, CallToAction, CallToAction2, Newsletter, TopFooter, MiddleFooter, BottomFooter, MobileHeader } from './components/sections/index';
-import { getCourses, getTestimonials } from './services';
-import { Tooltip, ScrollToTopButton, FloatingButtons } from './components/component/index';
-import { useRouter } from 'next/router';
-
+import React from "react";
+import {
+  TopHeader,
+  BottomHeader,
+  Hero,
+  CourseGrid,
+  AboutSection,
+  OurMethod,
+  Benefits,
+  Testimonial,
+  ContactSection,
+  CallToAction,
+  CallToAction2,
+  Newsletter,
+  TopFooter,
+  MiddleFooter,
+  BottomFooter,
+  MobileHeader,
+} from "../src/components/sections/index";
+import { getCourses, getTestimonials } from "./api/services/index";
+import {
+  Tooltip,
+  ScrollToTopButton,
+  FloatingButtons,
+} from "../src/components/component/index";
+import { useRouter } from "next/router";
 
 const Home = ({ courses, testimonies }) => {
   const router = useRouter();
@@ -28,13 +48,10 @@ const Home = ({ courses, testimonies }) => {
       <MiddleFooter />
       <BottomFooter />
     </>
-  )
-}
+  );
+};
 
 export default Home;
-
-
-
 
 export async function getStaticProps() {
   const courses = (await getCourses()) || [];
@@ -43,9 +60,8 @@ export async function getStaticProps() {
   return {
     props: {
       courses: courses,
-      testimonies: testimonies
+      testimonies: testimonies,
     },
     revalidate: 1,
-  }
+  };
 }
-

@@ -1,9 +1,19 @@
-import React from 'react'
-import { TopHeader, BottomHeader, TopBanner, Newsletter, TopFooter, MiddleFooter, BottomFooter, ContactSection, MobileHeader, MapSection } from './components/sections/index';
-import { Tooltip, ScrollToTopButton } from './components/component/index';
+import React from "react";
+import {
+  TopHeader,
+  BottomHeader,
+  TopBanner,
+  Newsletter,
+  TopFooter,
+  MiddleFooter,
+  BottomFooter,
+  ContactSection,
+  MobileHeader,
+  MapSection,
+} from "../src/components/sections/index";
+import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
 
 const Contact = () => {
-
   return (
     <>
       <Tooltip />
@@ -11,7 +21,11 @@ const Contact = () => {
       <TopHeader />
       <BottomHeader />
       <MobileHeader />
-      <TopBanner image={'/call-center.jpg'} alt={'woman calling at calling center'} text={'Kontakt'} />
+      <TopBanner
+        image={"/call-center.jpg"}
+        alt={"woman calling at calling center"}
+        text={"Kontakt"}
+      />
       <ContactSection />
       <MapSection />
       <Newsletter />
@@ -19,10 +33,7 @@ const Contact = () => {
       <MiddleFooter />
       <BottomFooter />
     </>
-  )
-}
+  );
+};
 
 export default Contact;
-
-
-

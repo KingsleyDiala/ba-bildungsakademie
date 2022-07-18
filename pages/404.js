@@ -1,5 +1,5 @@
 import React from 'react'
-import { TopHeader, BottomHeader, AboutSection, OurMethod, Benefits, Testimonial, Newsletter, TopFooter, MiddleFooter, BottomFooter, FourSection, MobileHeader, } from './components/sections/index';
+import { TopHeader, BottomHeader, AboutSection, OurMethod, Benefits, Testimonial, Newsletter, TopFooter, MiddleFooter, BottomFooter, FourSection, MobileHeader, } from '../src/components/sections/index';
 
 const Four = () => {
   return (

@@ -9,9 +9,9 @@ import {
   MiddleFooter,
   BottomFooter,
   FAQSection,
-} from "./components/sections/index";
-import { getFaqs } from "./services";
-import { Tooltip, ScrollToTopButton } from "./components/component/index";
+} from "../src/components/sections/index";
+import { getFaqs } from "./api/services/index";
+import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
 
 const Faq = ({ faqs }) => {
   return (

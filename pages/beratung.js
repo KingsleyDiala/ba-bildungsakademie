@@ -1,8 +1,18 @@
-import React from 'react'
-import { TopHeader, BottomHeader, TopBanner, Newsletter, TopFooter, MiddleFooter, BottomFooter, MobileHeader, ContactSection, ConsultationSection } from './components/sections/index';
-import { Tooltip, ScrollToTopButton } from './components/component/index';
-import { getPages } from './services';
-
+import React from "react";
+import {
+  TopHeader,
+  BottomHeader,
+  TopBanner,
+  Newsletter,
+  TopFooter,
+  MiddleFooter,
+  BottomFooter,
+  MobileHeader,
+  ContactSection,
+  ConsultationSection,
+} from "../src/components/sections/index";
+import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
+import { getPages } from "./api/services/index";
 
 const Consultation = ({ pages }) => {
   console.log(pages[0]);
@@ -13,7 +23,11 @@ const Consultation = ({ pages }) => {
       <MobileHeader />
       <TopHeader />
       <BottomHeader />
-      <TopBanner alt={pages[0].featuredImage[0].fileName} image={pages[0].featuredImage[0].url} text={pages[0].name} />
+      <TopBanner
+        alt={pages[0].featuredImage[0].fileName}
+        image={pages[0].featuredImage[0].url}
+        text={pages[0].name}
+      />
       <ConsultationSection content={pages[0]} />
       <ContactSection />
       <Newsletter />
@@ -21,18 +35,16 @@ const Consultation = ({ pages }) => {
       <MiddleFooter />
       <BottomFooter />
     </>
-  )
-}
+  );
+};
 
 export default Consultation;
-
-
 
 // Fetch pages data
 export const getStaticProps = async () => {
   const pages = (await getPages()) || [];
 
   return {
-    props: pages
+    props: pages,
   };
 };
