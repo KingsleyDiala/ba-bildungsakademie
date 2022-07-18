@@ -110,7 +110,7 @@ export const getPages = async () => {
     name,
     slug,
     content {
-      html,
+      raw,
     }
     featuredImage (locales: en) {
       fileName,
@@ -124,6 +124,36 @@ export const getPages = async () => {
 
   return data;
 }
+
+
+// ============ FETCHING A SINGLE PAGE ==============
+export const getPage = async (slug) => {
+  const endpoint = process.env.ENDPOINT;
+  const graphQLClient = new GraphQLClient(endpoint, {
+    Header: { authorization : process.env.GRAPH_CMS_TOKEN }
+  })
+
+  const query = gql`
+        query ($slug: String!) {
+  pages (locales: de_DE, where: { slug: $slug }) {
+    name,
+    slug,
+    content {
+      raw,
+    }
+    featuredImage (locales: en) {
+      fileName,
+      url
+    }
+  }
+}
+    `
+  const variables = {slug}
+  const data = await graphQLClient.request(query, variables);
+
+  return data;
+}
+
 
 
 // ============ FETCHING SINGLE CATEGORY ==============

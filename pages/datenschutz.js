@@ -4,12 +4,17 @@ import {
   BottomHeader,
   MobileHeader,
   TopFooter,
+  TopBanner,
   MiddleFooter,
   BottomFooter,
+  DatenschutzSection,
 } from "../src/components/sections/index";
 import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
+import { getPage } from "./api/services";
 
-const PrivacyPolicy = () => {
+const PrivacyPolicy = ({ page }) => {
+  const content = page.pages[0];
+
   return (
     <>
       <MobileHeader />
@@ -17,6 +22,12 @@ const PrivacyPolicy = () => {
       <ScrollToTopButton />
       <TopHeader />
       <BottomHeader />
+      <TopBanner
+        alt={content.featuredImage[0].fileName}
+        image={content.featuredImage[0].url}
+        text={"Datenschutz"}
+      />
+      <DatenschutzSection content={content} />
       <TopFooter />
       <MiddleFooter />
       <BottomFooter />
@@ -25,3 +36,14 @@ const PrivacyPolicy = () => {
 };
 
 export default PrivacyPolicy;
+
+
+// Fetch Data from api
+export const getStaticProps = async () => {
+  const page = (await getPage("datenschutz")) || [];
+
+  return {
+    props: {page}
+  }
+}
+
