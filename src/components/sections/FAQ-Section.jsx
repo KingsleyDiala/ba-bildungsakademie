@@ -71,17 +71,18 @@ const Container = styled.div`
   }
   & .question {
     border-radius: 10px;
-    transition: all .2s ease;
+    transition: all 0.2s ease;
+    background-color: ${({ theme }) => theme.color.accent2};
     &:hover {
-      background-color: ${({ theme }) => theme.color.secondary };
-      color: ${({ theme }) => theme.color.primary };
+      background-color: ${({ theme }) => theme.color.secondary};
+      color: ${({ theme }) => theme.color.primary};
       & .angleDown {
-        color: ${({ theme }) => theme.color.primary };
+        color: ${({ theme }) => theme.color.primary};
       }
     }
     &:active {
-      background-color: ${({ theme }) => theme.color.secondary };
-      color: ${({ theme }) => theme.color.primary };
+      background-color: ${({ theme }) => theme.color.secondary};
+      color: ${({ theme }) => theme.color.primary};
     }
   }
   @media ${device.tablet} {
