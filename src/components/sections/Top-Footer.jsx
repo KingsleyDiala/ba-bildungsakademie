@@ -87,7 +87,7 @@ const Container = styled.div`
     transition: all .4s ease;
     &:hover {
       color: ${({ theme }) => theme.color.accent1 };
-      transform: scale(1.03);
+      padding-left: 10px;
     }
     &:active {
       transform: scale(.8);
