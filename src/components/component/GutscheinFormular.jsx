@@ -25,19 +25,19 @@ const GutscheinFormular = () => {
         </TextContainer>
         <FormContainer>
           <form>
-            <label for="vorname">
+            <label>
               Vorname
               <input id="vorname" type={"text"} required name="Vorname" />
             </label>
-            <label>
+            <label htmlFor="nachname">
               Nachname
               <input id="nachname" type={"text"} required name="Nachname" />
             </label>
-            <label for="geburtsdatum">
+            <label htmlFor="geburtsdatum">
               Geburtsdatum
               <input id="geburtsdatum" type={"date"} name="Geburtsdatum" />
             </label>
-            <label for="kundenNummer">
+            <label htmlFor="kundenNummer">
               Kunden/BG-Nummer
               <input
                 id="kundenNummer"
@@ -45,11 +45,11 @@ const GutscheinFormular = () => {
                 name="Kunden/BG-Nummer"
               />
             </label>
-            <label for="anschrift">
+            <label htmlFor="anschrift">
               Anschrift
               <input id="anschrift" type={"text"} name="Anschrift" />
             </label>
-            <label for="email">
+            <label htmlFor="email">
               E-mail-Adresse
               <input id="email" type={"email"} required name="E-Mail-Adresse" />
             </label>
@@ -164,8 +164,9 @@ const GutscheinFormular = () => {
                   required
                 />
                 <p>
-                  Hiermit akzeptiere ich die <Link href={'/datenschutz'} >Datenschutzerklärung</Link>{" "}
-                  und erkläre mich einverstanden, dass meine in das das
+                  Hiermit akzeptiere ich die{" "}
+                  <Link href={"/datenschutz"}>Datenschutzerklärung</Link> und
+                  erkläre mich einverstanden, dass meine in das das
                   Kontaktformular eingegebenen Daten elektronisch gespeichert
                   und zum Zweck der Kontaktaufnahme verarbeitet und genutzt
                   werden!
