@@ -43,10 +43,9 @@ const Hero = () => {
               className="img"
               layout="fill"
               placeholder="blur"
-              src={hero1}
-              alt={"Smiling woman"}
+              src={"/assets/slider-2.jpg"}
+              blurDataURL={"/assets/slider-2.jpg"}
             />
-            <Gradient></Gradient>
             <TextBox>
               <h1>
                 WEITERBILDUNG <br /> <span>BEGINNT HIER</span>
@@ -56,7 +55,11 @@ const Hero = () => {
                 die fachlichen und kommunikativen Belange von Privat- und
                 Geschäftsleuten kümmert.
               </p>
-              <BtnOutlined link={'/weiterbildung'} color={"primary"} text={"Mehr Erfahren"} />
+              <BtnOutlined
+                link={"/weiterbildung"}
+                color={"primary"}
+                text={"Mehr Erfahren"}
+              />
             </TextBox>
           </Slide>
         </SwiperSlide>
@@ -68,7 +71,9 @@ const Hero = () => {
               className="img"
               layout="fill"
               placeholder="blur"
-              src={hero2}
+              blurDataURL="/assets/hero 2.jpg"
+              alt="professional-smiling-businesswoman-introduce-her"
+              src={"/assets/hero 2.jpg"}
             />
             <Gradient></Gradient>
             <TextBox>
@@ -79,7 +84,10 @@ const Hero = () => {
                 Die BA Bildungsakademie GmbH ist eine Einrichtung, die sich um
                 die fachlichen
               </p>
-              <BtnOutlined link={'/arbeitsvermittlung'} text={"Mehr Erfharen"} />
+              <BtnOutlined
+                link={"/arbeitsvermittlung"}
+                text={"Mehr Erfharen"}
+              />
             </TextBox>
           </Slide>
         </SwiperSlide>
@@ -91,12 +99,13 @@ const Hero = () => {
               className="img"
               layout="fill"
               placeholder="blur"
-              src={hero3}
+              src={"/assets/hero3.jpeg"}
+              blurDataURL={"/assets/hero3.jpeg"}
+              alt={"happy-black-muslim-woman-in-hijab-sitting-in-car"}
             />
             <Gradient></Gradient>
             <TextBox>
               <h1>
-                {" "}
                 <span>Wir sind</span> ihr <br /> Fahrleher
               </h1>
               <p>
@@ -104,7 +113,33 @@ const Hero = () => {
                 die fachlichen und kommunikativen Belange von Privat- und
                 Geschäftsleuten kümmert.
               </p>
-              <BtnOutlined link={'/uber-uns'} text={"Mehr Erfahren"} />
+              <BtnOutlined link={"/uber-uns"} text={"Mehr Erfahren"} />
+            </TextBox>
+          </Slide>
+        </SwiperSlide>
+
+        <SwiperSlide>
+          <Slide>
+            <Image
+              objectFit="cover"
+              className="img"
+              layout="fill"
+              placeholder="blur"
+              src={"/assets/hero4.jpg"}
+              blurDataURL={"/assets/hero4.jpg"}
+              alt={"happy-black-muslim-woman-in-hijab-sitting-in-car"}
+            />
+            <Gradient></Gradient>
+            <TextBox>
+              <h1>
+                <span>Wir sind eine</span> <br /> Pflegeeinrichtung
+              </h1>
+              <p>
+                Die BA Bildungsakademie GmbH ist eine Einrichtung, die sich um
+                die fachlichen und kommunikativen Belange von Privat- und
+                Geschäftsleuten kümmert.
+              </p>
+              <BtnOutlined link={"/uber-uns"} text={"Mehr Erfahren"} />
             </TextBox>
           </Slide>
         </SwiperSlide>
@@ -143,11 +178,7 @@ const Gradient = styled.div`
   position: absolute;
   top: 0;
   left: 0;
-  background: linear-gradient(
-    270deg,
-    rgba(6, 27, 87, 0) 21%,
-    rgba(6, 27, 87, 1) 87%
-  );
+  background: linear-gradient(270deg, rgba(28, 181, 224, .0) 0%, #000851 90%);
   z-index: 1;
   @media ${device.tablet} {
     background-image: radial-gradient(
