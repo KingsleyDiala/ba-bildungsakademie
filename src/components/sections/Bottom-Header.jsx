@@ -28,7 +28,7 @@ const BottomHeader = () => {
       <Container>
         <LogoContainer>
           <Link href={"/startseite"}>
-            <img src="/assets/logo.png" alt="logo" />
+            <img src="/assets/logo1.jpg" alt="logo" />
           </Link>
         </LogoContainer>
         <NavContainer>
@@ -269,8 +269,8 @@ const LogoContainer = styled.section`
   display: flex;
   justify-content: center;
   align-items: center;
-  width: 60px;
-  height: 60px;
+  width: 180px;
+  height: 90px;
   transition: all 0.4s ease;
   &:hover {
     transform: scale(1.04);

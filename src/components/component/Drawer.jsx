@@ -55,9 +55,9 @@ export default function Drawer() {
         className="img"
       >
         <Image
-          width={70}
-          height={70}
-          src={"/assets/logo.png"}
+          width={150}
+          height={150}
+          src={"/assets/logo2.png"}
           objectFit="cover"
         />
       </div>
