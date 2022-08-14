@@ -203,7 +203,7 @@ const TextBox = styled.div`
   position: absolute;
   color: ${({ theme }) => theme.color.primary};
   top: 40%;
-  left: 10%;
+  left: 5%;
   z-index: 1;
   & p {
     width: 100%;

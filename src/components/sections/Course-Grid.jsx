@@ -96,6 +96,9 @@ const CoursesContainer = styled.section`
   justify-content: center;
   align-items: center;
   overflow: hidden;
+  @media ${device.tablet} {
+    top: 0;
+  }
 `
 const Container = styled.div`
   padding: 100px 0;

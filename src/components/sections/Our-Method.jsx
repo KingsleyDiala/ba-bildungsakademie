@@ -56,7 +56,9 @@ const Method = styled.div`
   justify-content: center;
   align-items: center;
   overflow: hidden;
-
+  @media ${device.tablet} {
+    top: 0;
+  }
 `;
 const Container = styled.div`
   max-width: 1232px;

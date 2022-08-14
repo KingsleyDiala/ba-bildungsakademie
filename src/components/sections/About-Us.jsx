@@ -52,7 +52,7 @@ const About = styled.section`
   justify-content: center;
   background-color: ${({ theme }) => theme.color.secondary};
   @media ${device.tablet} {
-    top: 90px;
+    top: 0;
   }
 `;
 const Container = styled.div`

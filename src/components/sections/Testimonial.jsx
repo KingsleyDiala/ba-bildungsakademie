@@ -29,7 +29,7 @@ const Testimonial = ({ testimonies }) => {
               delay: 3000,
               disableOnInteraction: true,
             }}
-            slidesPerView={4}
+            slidesPerView={3}
             centeredSlides={true}
             spaceBetween={30}
             grabCursor={true}
@@ -124,10 +124,9 @@ const BottomContainer = styled.div`
   position: relative;
   & .mySwiper {
     height: fit-content;
-    width: 100%;
   }
   & .swiper-slide {
-    width: 350px !important;
+    min-width: 350px;
     height: fit-content;
     text-align: center;
     font-size: 18px;
@@ -148,7 +147,7 @@ const BottomContainer = styled.div`
     -webkit-align-items: center;
     align-items: center;
   }
-  @media ${device.mobileL} {
+  @media ${device.tablet} {
     width: 100%;
   }
 `;

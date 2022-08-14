@@ -53,6 +53,9 @@ const Benefit = styled.section`
   position: relative;
   top: 130px;
   overflow: hidden;
+  @media ${device.tablet} {
+    top: 0;
+  }
 `;
 const Container = styled.div`
   padding: 100px 0;
