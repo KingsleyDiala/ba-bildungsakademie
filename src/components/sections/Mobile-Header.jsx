@@ -1,7 +1,5 @@
 import React from "react";
 import styled from "styled-components";
-import logo from "../../../public/assets/logo1.jpg";
-import { UilBars } from "@iconscout/react-unicons";
 import Image from "next/image";
 import { device } from "../../../public/breakpoints";
 import Drawer from "../component/Drawer";
@@ -10,7 +8,7 @@ const MobileHeader = () => {
   return (
     <Header>
       <Container>
-        <Image src={logo} height={45} width={160} />
+        <Image src={"/assets/logo1.jpg"} height={45} width={160} />
         <Drawer />
       </Container>
     </Header>
