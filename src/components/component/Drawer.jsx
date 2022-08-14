@@ -43,7 +43,7 @@ export default function Drawer() {
         display: "flex",
         flexDirection: "column",
         rowGap: "1.5rem",
-        width: anchor === "top" || anchor === "bottom" ? "auto" : 250,
+        width: anchor === "top" || anchor === "bottom" ? "auto" : 350,
         padding: "60px 20px",
       }}
       role="presentation"
@@ -96,8 +96,7 @@ export default function Drawer() {
   return (
     <Container>
       <Button onClick={toggleDrawer("left", true)}>
-        {" "}
-        <UilBars className="hamburger" />{" "}
+        <UilBars className="hamburger" />
       </Button>
       <SwipeableDrawer
         anchor={"left"}

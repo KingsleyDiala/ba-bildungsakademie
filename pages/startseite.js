@@ -16,6 +16,7 @@ import {
   MiddleFooter,
   BottomFooter,
   MobileHeader,
+  HeroMobile,
 } from "../src/components/sections/index";
 import { getCourses, getTestimonials } from "./api/services/index";
 import {
@@ -35,6 +36,7 @@ const Home = ({ courses, testimonies }) => {
       <TopHeader />
       <BottomHeader />
       <Hero />
+      <HeroMobile />
       <CourseGrid courses={courses.courses} />
       <AboutSection />
       <OurMethod />

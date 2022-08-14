@@ -163,6 +163,7 @@ const HeroContainer = styled.div`
     width: 100%;
   }
   @media ${device.tablet} {
+    display: none;
     top: 0px;
     padding-top: 70px;
   }
