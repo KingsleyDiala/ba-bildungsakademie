@@ -2,24 +2,38 @@ import React from 'react';
 import styled from 'styled-components';
 import Image from 'next/image';
 import Link from 'next/link';
+import { device } from '../../../public/breakpoints';
 
-const CourseCard = ({ index, category, title, image, alt, slug, id, categorySlug }) => {
+const CourseCard = ({ index, category, title, image, alt, slug, id, categorySlug, assert }) => {
   return (
     <Item key={index}>
-      <ImageContainer className='item' >
-        <div className='overlay'></div>
-        <Image priority='true' className='img' alt={alt} placeholder='blur' blurDataURL={image}  src={image} layout={'fill'} objectFit={'cover'} />
+      <Link href={"/kurs/[slug]"} as={`/kurs/${slug}`}>
+        <ImageContainer className="item">
+        <div className="overlay"></div>
+        <Image
+          priority="true"
+          className="img"
+          alt={alt}
+          placeholder="blur"
+          blurDataURL={image}
+          src={image}
+          layout={"fill"}
+          objectFit={"cover"}
+        />
       </ImageContainer>
+      </Link>
       <TextContainer>
-        <Link href={'/kategorie/[kategorie]'} as={`/kategorie/${categorySlug}`} >
+        <Link href={"/kategorie/[kategorie]"} as={`/kategorie/${categorySlug}`}>
           <p>{category}</p>
         </Link>
-        <Link href={'/kurs/[slug]'} as={`/kurs/${slug}`} >
-          <a><h6>{title}</h6></a>
+        <Link href={"/kurs/[slug]"} as={`/kurs/${slug}`}>
+          <a>
+            <h6>{title}</h6>
+          </a>
         </Link>
       </TextContainer>
     </Item>
-  )
+  );
 }
 
 export default CourseCard;
@@ -44,11 +58,14 @@ const Item = styled.div`
     box-shadow: 5px 9px 10px 2px rgba(0, 0, 0, .2);
     transition: all .4s ease;
   }
-
+  @media ${device.mobileL} {
+    width: 100%;
+    height: 380px;
+  }
 `
 const ImageContainer = styled.div`
   width: 100%;
-  height: 190px;
+  height: 250px;
   background-color: antiquewhite;
   overflow: hidden;
   position: relative;
