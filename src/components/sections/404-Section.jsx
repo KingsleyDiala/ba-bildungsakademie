@@ -10,7 +10,7 @@ const FourSection = () => {
         <h1> 404 </h1>
         <h4> ES TUT UNS LEID, SEITE NICHT GEFUNDEN </h4>
         <p> Leider konnte die von Ihnen gesuchte Seite nicht gefunden werden. Möglicherweise ist sie vorübergehend nicht verfügbar, wurde verschoben oder existiert nicht mehr. Überprüfen Sie die von Ihnen eingegebene Url auf Fehler und versuchen Sie es erneut. </p>
-        <a href='http://localhost:3000/startseite'> Zurück zur Startseite <EastIcon /> </a>
+        <a href='/startseite'> Zurück zur Startseite <EastIcon /> </a>
       </Container>
     </Section>
   )
