@@ -26,8 +26,8 @@ const Contact = () => {
         alt={"woman calling at calling center"}
         text={"Kontakt"}
       />
-      <ContactSection />
       <MapSection />
+      <ContactSection />
       <Newsletter />
       <TopFooter />
       <MiddleFooter />
