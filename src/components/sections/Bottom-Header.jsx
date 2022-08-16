@@ -270,6 +270,7 @@ const LogoContainer = styled.section`
   justify-content: center;
   align-items: center;
   width: 180px;
+  min-width: 180px;
   height: 90px;
   transition: all 0.4s ease;
   &:hover {

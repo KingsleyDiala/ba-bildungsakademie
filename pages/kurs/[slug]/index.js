@@ -93,7 +93,7 @@ const getCourseDetails = async (slug) => {
 // };
 
 export const getStaticProps = async ({ params }) => {
-  const slug = params.kurs;
+  const slug = params.slug;
   const courses = (await getCourseDetails(slug)) || [];
 
   return {
@@ -104,7 +104,7 @@ export const getStaticProps = async ({ params }) => {
 export const getStaticPaths = async () => {
   const courses = (await getCourses()) || [];
   const slugs = courses.courses.map((course) => course.slug);
-  const paths = slugs.map((slug) => ({ params: { kurs: slug } }));
+  const paths = slugs.map((slug) => ({ params: { slug: slug } }));
 
   return {
     paths,
