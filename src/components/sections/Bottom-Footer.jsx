@@ -3,9 +3,10 @@ import styled from 'styled-components';
 import { device } from '../../../public/breakpoints';
 
 const Footer = () => {
+  let year = new Date().getFullYear();
   return (
     <Section>
-        <p> Copyright BA Bildungsakademie GmbH © 2022. Alle Rechte vorbehalten </p>
+        <p> Copyright BA Bildungsakademie GmbH © {year}. Alle Rechte vorbehalten </p>
     </Section>
   )
 }

@@ -2,13 +2,11 @@ import React, { useEffect, useState } from 'react'
 import styled, { ThemeConsumer } from 'styled-components'
 import CourseCard from '../component/Course-Card'
 import ReactPaginate from 'react-paginate'
-import { ArrowRight, ArrowLeft } from '../component/Arrows'
+import { ArrowLeft, ArrowRight, CategorySelect } from '../component'
 import { device } from '../../../public/breakpoints'
 
 
 const CourseCatalogue = ({ courses, itemsPerPage = 12 }) => {
-  
-
   // We start with an empty list of items.
   const [currentItems, setCurrentItems] = useState(null);
   const [pageCount, setPageCount] = useState(0);
@@ -58,7 +56,9 @@ const CourseCatalogue = ({ courses, itemsPerPage = 12 }) => {
       <Container>
         <TopContainer>
           <p> {courses.length} Kurse gefunden </p>
-          <FilterContainer></FilterContainer>
+          <FilterContainer>
+            <CategorySelect />
+          </FilterContainer>
         </TopContainer>
         <MiddleContainer>
           {/*  Render the Paginated items function component */}
@@ -104,7 +104,7 @@ const Container = styled.div`
   padding: 100px 0;
   display: flex;
   flex-direction: column;
-  row-gap: 2rem;
+  row-gap: 3rem;
   @media (max-width: 1257px) {
     width: 875px;
   }
@@ -119,7 +119,11 @@ const Container = styled.div`
     width: 90%;
   }
 `;
-const TopContainer = styled.div``;
+const TopContainer = styled.div`
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+`;
 const FilterContainer = styled.div``;
 const MiddleContainer = styled.div`
   display: flex;

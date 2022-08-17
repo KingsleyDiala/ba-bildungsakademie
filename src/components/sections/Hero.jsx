@@ -179,7 +179,11 @@ const Gradient = styled.div`
   position: absolute;
   top: 0;
   left: 0;
-  background: linear-gradient(270deg, rgba(28, 181, 224, .0) 0%, #000851 90%);
+  background: linear-gradient(
+    220deg,
+    rgba(28, 181, 224, .4) 0%,
+    rgba(0, 8, 81, 1) 100%
+  );
   z-index: 1;
   @media ${device.tablet} {
     background-image: radial-gradient(
