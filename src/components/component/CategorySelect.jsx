@@ -21,6 +21,7 @@ const CategorySelect = () => {
   return (
     <Container>
       <Button
+        sx={{ height: '20px'}}
         id="basic-button"
         aria-controls={open ? "basic-menu" : undefined}
         aria-haspopup="true"
@@ -33,6 +34,7 @@ const CategorySelect = () => {
         </div>
       </Button>
       <Menu
+        sx={{ width: '100%' }}
         className='menu'
         id="basic-menu"
         anchorEl={anchorEl}
@@ -82,6 +84,6 @@ const Container = styled.div`
     column-gap: 5px;
   }
   & .menu {
-    width: 100%;
+    display: none;
   }
 `;
