@@ -36,6 +36,9 @@ const Section = styled.section`
   justify-content: center;
   align-items: center;
   background-color: #f2f4f7;
+  @media ${device.tablet} {
+    top: 97px;
+  }
 `;
 const Container = styled.div`
   height: fit-content;
@@ -52,6 +55,7 @@ const Container = styled.div`
   @media ${device.tablet} {
     flex-direction: column;
     row-gap: 2rem;
+    padding: 80px 0;
   }
 `;
 const ContainerLeft = styled.div`

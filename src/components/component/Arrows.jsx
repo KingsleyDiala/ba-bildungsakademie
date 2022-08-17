@@ -1,6 +1,7 @@
 import React from 'react'
 import styled from 'styled-components'
 import { UilAngleRightB, UilAngleLeftB } from '@iconscout/react-unicons'
+import { device } from '../../../public/breakpoints'
 
 // RIGHT ARROW
 export const ArrowRight = () => {
@@ -30,10 +31,15 @@ const Container = styled.div`
   justify-content: center;
   align-items: center;
   padding: 3px;
-  background-color: ${({ theme }) => theme.color.secondary2 };
-  color: ${({ theme }) => theme.color.primary };
+  background-color: ${({ theme }) => theme.color.secondary2};
+  color: ${({ theme }) => theme.color.primary};
   border-radius: 5px;
   &:active {
-    transform: scale(.8);
+    transform: scale(0.8);
   }
-`
+  @media ${device.tablet} {
+    &:active {
+      transform: none;
+    }
+  }
+`;

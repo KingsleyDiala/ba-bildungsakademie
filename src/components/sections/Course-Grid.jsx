@@ -97,7 +97,7 @@ const CoursesContainer = styled.section`
   align-items: center;
   overflow: hidden;
   @media ${device.tablet} {
-    top: 0;
+    top: 97px !important;
   }
 `
 const Container = styled.div`
@@ -116,6 +116,7 @@ const Container = styled.div`
 }
 @media ${device.tablet} {
   width: 95%;
+  padding: 80px 0;
 }
 `
 const TopContainer = styled.div`
@@ -129,10 +130,15 @@ const TopContainer = styled.div`
     margin-bottom: 1rem;
   }
   & p {
-    opacity: .8rem;
-    color: ${({ theme }) => theme.color.secondary2 };
+    opacity: 0.8rem;
+    color: ${({ theme }) => theme.color.secondary2};
   }
-`
+  @media ${device.tablet} {
+    & h3 {
+      font-size: 2rem;
+    }
+  }
+`;
 const MiddleContainer = styled.div`
   padding: 20px 10px;
   width: 100%;

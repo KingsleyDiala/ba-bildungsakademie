@@ -2,6 +2,7 @@ import React from "react";
 import styled from "styled-components";
 import { UilArrowRight } from "@iconscout/react-unicons";
 import Link from "next/link";
+import { device } from "../../../public/breakpoints";
 
 const BtnBlockWhite = ({ text, link }) => {
   return (
@@ -47,5 +48,10 @@ const Container = styled.button`
     justify-content: center;
     align-items: center;
     column-gap: 8px;
+  }
+  @media ${device.tablet} {
+    &:active {
+      transform: none;
+    }
   }
 `;

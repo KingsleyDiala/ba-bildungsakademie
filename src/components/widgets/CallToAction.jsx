@@ -45,6 +45,13 @@ const Container = styled.div`
   @media ${device.laptopM} {
     width: 100%;
   }
+  @media ${device.tablet} {
+    &:hover {
+      img {
+        transform: none;
+      }
+    }
+  }
 `;
 const Overlay = styled.div`
   position: absolute;

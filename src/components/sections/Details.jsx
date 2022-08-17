@@ -37,7 +37,9 @@ const Section = styled.section`
   display: flex;
   justify-content: center;
   align-items: center;
-
+  @media ${device.tablet} {
+    top: 97px;
+  }
 `;
 const Container = styled.section`
   width: 80%;
@@ -57,6 +59,7 @@ const Container = styled.section`
   }
   @media ${device.tablet} {
     flex-direction: column;
+    padding: 80px 0;
   }
   @media ${device.mobileL} {
     width: 90%;

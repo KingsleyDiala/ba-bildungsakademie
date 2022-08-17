@@ -51,6 +51,9 @@ const Section = styled.div`
   display: flex;
   justify-content: center;
   align-items: center;
+  @media ${device.tablet} {
+    top: 97px;
+  }
 `;
 const Container = styled.div`
   width: 80%;
@@ -68,6 +71,7 @@ const Container = styled.div`
   @media ${device.tablet} {
     flex-direction: column-reverse;
     row-gap: 4rem;
+    padding: 80px 0;
   }
   @media ${device.mobileL} {
     width: 100%;

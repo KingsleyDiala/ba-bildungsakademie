@@ -48,12 +48,15 @@ const ContactContainer = styled.div`
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: ${({ theme }) => theme.color.secondary };
+  background-color: ${({ theme }) => theme.color.secondary};
   top: 130px;
   overflow: hidden;
+  @media ${device.tablet} {
+    top: 97px;
+  }
 `;
 const Container = styled.section`
-  color: ${({ theme }) => theme.color.primary };
+  color: ${({ theme }) => theme.color.primary};
   width: 70%;
   max-width: 1232px;
   height: fit-content;
@@ -63,6 +66,9 @@ const Container = styled.section`
   row-gap: 3rem;
   justify-content: center;
   align-items: center;
+  @media ${device.tablet} {
+    padding: 80px 0;
+  }
   @media ${device.laptop} {
     width: 90%;
   }
@@ -75,11 +81,16 @@ const TopContainer = styled.div`
   height: fit-content;
   text-align: center;
   & h3 {
-    opacity: .9;
+    opacity: 0.9;
     margin-top: 0;
   }
   & p {
-    opacity: .7;
+    opacity: 0.7;
+  }
+  @media ${device.tablet} {
+    & h3 {
+      font-size: 2rem;
+    }
   }
 `;
 const BottomContainer = styled.div`

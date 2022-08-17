@@ -57,7 +57,7 @@ const Method = styled.div`
   align-items: center;
   overflow: hidden;
   @media ${device.tablet} {
-    top: 0;
+    top: 97px;
   }
 `;
 const Container = styled.div`
@@ -75,6 +75,7 @@ const Container = styled.div`
   @media ${device.tablet} {
     flex-direction: column;
     row-gap: 2rem;
+    padding: 80px 0;
   }
 `;
 const LeftContainer = styled.div`
@@ -117,7 +118,7 @@ const LeftContainer = styled.div`
   }
   @media ${device.mobileS} {
     & h3 {
-      font-size: 2.5rem;
+      font-size: 2rem;
     }
   }
 

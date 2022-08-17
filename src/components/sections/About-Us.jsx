@@ -11,7 +11,6 @@ const AboutSection = () => {
         <LeftContainer>
           <h3> Über uns </h3>
           <p className="top">
-            {" "}
             BA English Communication Training GmbH has trainers all over
             Germany. Our network of competent language trainers makes us a
             strong and nationwide partner for you. Our priority is to make it as
@@ -20,7 +19,6 @@ const AboutSection = () => {
           </p>
 
           <p className="bottom">
-            {" "}
             We have experience with people from all professions, and therefore
             have the right skills to navigate you professionally and
             individually through a particular course.
@@ -52,7 +50,7 @@ const About = styled.section`
   justify-content: center;
   background-color: ${({ theme }) => theme.color.secondary};
   @media ${device.tablet} {
-    top: 0;
+    top: 97px;
   }
 `;
 const Container = styled.div`
@@ -68,8 +66,9 @@ const Container = styled.div`
     flex-direction: column;
     row-gap: 3rem;
     width: 90%;
+    padding: 80px 0;
   }
-  @media ${device.tablet} {
+  @media ${device.mobileL} {
     row-gap: 1rem;
   }
 `;
@@ -100,6 +99,9 @@ const LeftContainer = styled.div`
   @media ${device.mobileL} {
     & .top {
       margin-top: 1rem;
+    }
+    & h3 {
+      font-size: 2.1rem;
     }
   }
 `;

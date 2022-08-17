@@ -46,23 +46,26 @@ export default CourseCard;
 const Item = styled.div`
   height: 320px;
   width: 270px;
-  border-radius: .6rem;
+  border-radius: 0.6rem;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   overflow: hidden;
-  border: 1px solid rgba(0, 0, 0, .1);
-  transition: all .5s ease-in-out;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  transition: all 0.5s ease-in-out;
   &:hover {
-    box-shadow: 5px 9px 10px 2px rgba(0, 0, 0, .2);
-    transition: all .4s ease;
+    box-shadow: 5px 9px 10px 2px rgba(0, 0, 0, 0.2);
+    transition: all 0.4s ease;
   }
   @media ${device.mobileL} {
     width: 100%;
     height: 380px;
+    &:hover {
+      box-shadow: none;
+    }
   }
-`
+`;
 const ImageContainer = styled.div`
   width: 100%;
   height: 250px;

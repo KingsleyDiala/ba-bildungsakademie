@@ -22,12 +22,15 @@ export default MiddleFooter
 const Section = styled.section`
   position: relative;
   top: 130px;
-  background-color: ${({ theme }) => theme.color.secondary };
+  background-color: ${({ theme }) => theme.color.secondary};
   margin-top: 1px;
   display: flex;
   justify-content: center;
   align-items: center;
   overflow: hidden;
+  @media ${device.tablet} {
+    top: 97px;
+  }
 `;
 const Container = styled.div`
   color: ${({ theme }) => theme.color.primary };

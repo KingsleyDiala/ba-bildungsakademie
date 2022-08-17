@@ -35,20 +35,37 @@ const Section = styled.section`
     position: absolute;
     width: 100%;
     height: 100%;
-    background: linear-gradient(270deg, rgba(6,27,87,0.1) 21%, rgba(6,27,87,1) 87%);
+    background: linear-gradient(
+      270deg,
+      rgba(6, 27, 87, 0.1) 21%,
+      rgba(6, 27, 87, 1) 87%
+    );
   }
   & img {
     width: 100%;
-    height: auto;
+    height: 100%;
+    object-fit: cover;
     position: absolute;
-    top: 50%;  /* position the top  edge of the element at the middle of the parent */
-    left: 50%; /* position the left edge of the element at the middle of the parent */
-
-    transform: translate(-50%, -50%); /* This is a shorthand of
-                                         translateX(-50%) and translateY(-50%) */
+    top: 0;
   }
   @media ${device.tablet} {
-    display: none;
+    top: 97px;
+  }
+  & .gradient {
+    background: linear-gradient(
+      270deg,
+      rgba(6, 27, 87, 0.1) 11%,
+      rgba(6, 27, 87, 0.9) 67%
+    );
+  }
+  @media ${device.mobileL} {
+    & .gradient {
+      background: linear-gradient(
+        270deg,
+        rgba(6, 27, 87, 0.1) 0%,
+        rgba(6, 27, 87, 0.7) 0%
+      );
+    }
   }
 `;
 const Container = styled.div`
@@ -60,6 +77,15 @@ const Container = styled.div`
     margin: 0;
     font-size: 3rem;
     text-align: center;
-    color: ${({ theme }) => theme.color.primary };
+    color: ${({ theme }) => theme.color.primary};
+  }
+  @media ${device.tablet} {
+    padding: 150px 0;
+  }
+  @media ${device.mobileL} {
+    & h3 {
+      font-size: 2rem;
+      width: 95%;
+    }
   }
 `;

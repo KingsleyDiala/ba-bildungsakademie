@@ -32,8 +32,8 @@ const About = ({ testimonies }) => {
         alt={"secretary in office"}
         text={"Über uns"}
       />
-      <AboutSection />
       <Details />
+      <AboutSection />
       <DetailBoxes />
       <CallToAction2 />
       <Benefits />

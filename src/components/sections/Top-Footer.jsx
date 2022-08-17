@@ -61,6 +61,7 @@ const Section = styled.section`
   @media ${device.tablet} {
     border-top-left-radius: 10px;
     border-top-right-radius: 10px;
+    top: 97px;
   }
 `;
 const Container = styled.div`
@@ -103,6 +104,7 @@ const Container = styled.div`
     flex-wrap: wrap;
     column-gap: 4rem;
     row-gap: 4rem;
+    padding: 80px 0;
     & h5 {
       margin: 0;
     }

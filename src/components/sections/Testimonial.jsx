@@ -91,6 +91,9 @@ const TestimonialContainer = styled.section`
   justify-content: center;
   align-items: center;
   overflow: hidden;
+  @media ${device.tablet} {
+    top: 97px;
+  }
 `;
 const Container = styled.div`
   width: 80%;
@@ -101,8 +104,12 @@ const Container = styled.div`
   height: fit-content;
   row-gap: 4rem;
   align-items: center;
+  @media ${device.tablet} {
+    padding: 80px 0;
+  }
   @media ${device.mobileL} {
     width: 100%;
+    padding-top: 40px;
   }
 `;
 const TopContainer = styled.div`
@@ -114,7 +121,7 @@ const TopContainer = styled.div`
     opacity: 0.9;
   }
   @media ${device.mobileL} {
-    padding: 0 5%;
+    width: 95%;
   }
 `;
 const BottomContainer = styled.div`

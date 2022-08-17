@@ -54,7 +54,7 @@ const Benefit = styled.section`
   top: 130px;
   overflow: hidden;
   @media ${device.tablet} {
-    top: 0;
+    top: 97px;
   }
 `;
 const Container = styled.div`
@@ -66,6 +66,9 @@ const Container = styled.div`
   justify-content: center;
   flex-direction: column;
   background-color: ${({ theme }) => theme.color.lightGray};
+  @media ${device.tablet} {
+    padding: 80px 0;
+  }
   @media ${device.mobileL} {
     width: 100%;
   }
