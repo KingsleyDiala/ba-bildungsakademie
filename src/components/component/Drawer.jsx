@@ -4,7 +4,7 @@ import SwipeableDrawer from "@mui/material/SwipeableDrawer";
 import Button from "@mui/material/Button";
 import Divider from "@mui/material/Divider";
 import styled from "styled-components";
-import { UilBars } from "@iconscout/react-unicons";
+import { UilBars, UilAngleDown } from "@iconscout/react-unicons";
 import Link from "next/link";
 import {
   UilEstate,
@@ -73,7 +73,9 @@ export default function Drawer() {
 
       <LinkContainer className="linkContainer">
         <UilBookAlt className="icon" />
-        <Link href={"/kurse"}> Kurse </Link>
+        <Link href={"/kurse"}>
+          <div><p>KURS</p> <UilAngleDown className='arrowDown' /></div>
+        </Link>
       </LinkContainer>
 
       <LinkContainer className="linkContainer">
@@ -88,7 +90,9 @@ export default function Drawer() {
 
       <LinkContainer className="linkContainer">
         <UilEllipsisH className="icon" />
-        <Link href={"/startseite"}> Mehr </Link>
+        <Link href={"/startseite"}><div>
+          <p>MEHR</p> <UilAngleDown className='arrowDown' />
+        </div></Link>
       </LinkContainer>
     </Box>
   );
@@ -145,11 +149,23 @@ const LinkContainer = styled.div`
     color: ${({ theme }) => theme.color.primary};
   }
   & a {
+    position: relative;
+    width: 100%;
     transition: all 0.4s ease;
     color: ${({ theme }) => theme.color.secondary};
     text-transform: uppercase;
     &:active {
       padding-left: 30px;
+    }
+  }
+  & div {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    & .arrowDown {
+      position: relative;
     }
   }
 `;
