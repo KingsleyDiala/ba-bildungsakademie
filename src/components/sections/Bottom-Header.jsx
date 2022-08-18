@@ -118,7 +118,7 @@ const BottomHeader = () => {
                   </Link>
 
                   <Divider />
-                  <Link href={"#"}>
+                  <Link href={"/anmeldung"}>
                     <a
                       className={
                         currentRoute === "/arbeitsvermittlungsgutschein"

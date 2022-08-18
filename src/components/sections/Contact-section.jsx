@@ -20,13 +20,13 @@ const ContactSection = () => {
           <LocationContainer>
             <UilLocationPoint className="icon" />
             <h4> Unser Standort </h4>
-            <p> Stotternheimer str. 6/7, 99086 Erfurt </p>
+            <p> Stotternheimer str. 7, 99086 Erfurt </p>
           </LocationContainer>
 
           <PhoneContainer>
             <UilPhoneVolume className="icon" />
             <h4> Kontakt </h4>
-            <a href="tel:+(+49-160%20944%20820%2049"> +49-160 944 820 49 </a>
+            <a href="tel:+(+49-160%20944%20820%2049"> 0361/78988101 </a>
           </PhoneContainer>
 
           <EmailContainer>

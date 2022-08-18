@@ -123,7 +123,7 @@ const Hero = () => {
             <Gradient></Gradient>
             <TextBox>
               <h1>
-                <span>Wir sind</span> ihr <br /> Fahrleher
+                <span>Wir sind</span> Ihr <br /> Fahrleher
               </h1>
               <p>
                 Die BA Bildungsakademie GmbH ist eine Einrichtung, die sich um
@@ -149,7 +149,7 @@ const Hero = () => {
             <Gradient></Gradient>
             <TextBox>
               <h1>
-                <span>Wir sind eine</span> <br /> Pflegeeinrichtung
+                <span>Wir sind Ihre</span> <br /> Pflege
               </h1>
               <p>
                 Die BA Bildungsakademie GmbH ist eine Einrichtung, die sich um

@@ -45,7 +45,7 @@ const HeroMobile = () => {
             />
             <TextBox>
               <h1>
-                WEITERBILDUNG <br />{" "}
+                WEITERBILDUNG <br />
                 <span>
                   BEGINNT <br /> HIER
                 </span>
@@ -132,7 +132,7 @@ const HeroMobile = () => {
             <Gradient></Gradient>
             <TextBox>
               <h1>
-                <span>Wir sind eine</span> <br /> Pflegeeinrichtung
+                <span>Wir sind Ihr</span> <br /> Pflege
               </h1>
               <p>
                 Die BA Bildungsakademie GmbH ist eine Einrichtung, die sich um

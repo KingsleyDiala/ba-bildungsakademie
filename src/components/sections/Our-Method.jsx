@@ -16,15 +16,16 @@ const OurMethod = () => {
         <LeftContainer>
           <h3> Unsere Lehrmethode </h3>
           <p className="top">
-            Striving to make language learning a more beautiful, fun and
-            interactive process.
+            Wir bemühen uns, das Sprachenlernen zu einem schöneren,
+            unterhaltsameren und interaktiveren Prozess zu machen.
           </p>
           <p className="bottom">
-            BA Academy is the perfect institution for you. We offer you
-            tailor-made language training that is tailored exclusively to your
-            individual and business needs. Our many years of experience in the
-            training and coaching of non-native-speaking English and
-            German-speaking specialists make our success.
+            Die BA Bildungsakademie ist die richtige Institution für Sie. Wir
+            bieten Ihnen eine maßgeschneiderte Sprachausbildung, die sich
+            ausschließlich an Ihren individuellen und geschäftlichen Bedürfnisse
+            zugeschnitten ist. Unsere langjährigen Erfahrungen im Training und
+            Coaching von nicht-muttersprachlichen englischen und
+            deutschsprachigen Fachkräften machen unseren Erfolg aus.
           </p>
 
           <BtnDarkOutline link={"/uber-uns"} text={"Mehr Erfahren"} />

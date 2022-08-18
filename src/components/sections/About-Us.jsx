@@ -11,17 +11,18 @@ const AboutSection = () => {
         <LeftContainer>
           <h3> Über uns </h3>
           <p className="top">
-            BA English Communication Training GmbH has trainers all over
-            Germany. Our network of competent language trainers makes us a
-            strong and nationwide partner for you. Our priority is to make it as
-            easy as possible for you to train in your company and to support you
-            in how best to improve your language skills.
+            Die BA Bildungsakademie hat Ausbilder in ganz Deutschland. Unser
+            Netzwerk an kompetenten Sprachtrainern macht uns zu einem starker
+            und bundesweiter Partner für Sie. Unser Ziel ist es, Ihnen die Ihnen
+            die Weiterbildung in Ihrem Unternehmen so einfach wie möglich zu
+            machen und Sie wie Sie Ihre Sprachkenntnisse am besten verbessern
+            können.
           </p>
 
           <p className="bottom">
-            We have experience with people from all professions, and therefore
-            have the right skills to navigate you professionally and
-            individually through a particular course.
+            Wir haben Erfahrung mit Menschen aus allen Berufsgruppen und daher
+            die richtigen Fähigkeiten, um Sie professionell und 
+            individuell durch einen bestimmten Kurs zu führen.
           </p>
         </LeftContainer>
 

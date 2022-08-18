@@ -1,51 +1,51 @@
-import React from 'react';
-import styled from 'styled-components';
-import Link from 'next/link';
-import { device } from '../../../public/breakpoints';
-
+import React from "react";
+import styled from "styled-components";
+import Link from "next/link";
+import { device } from "../../../public/breakpoints";
 
 const TopFooter = () => {
   return (
     <Section>
       <Container>
-
         <ContactContainer>
           <h5> KONTAKT </h5>
-          <p> Stotternheimer str. 6/7, 99086 <br /> Erfurt Thüringen Germany </p>
-          <a href='tel:+(+49-160%20944%20820%2049'> +49-160 944 820 49 </a>
-          <a href='mailto:service@ba-bildungsakademie.de'> service@ba-bildungsakademie.de</a>
+          <p>
+            Stotternheimer str. 7, 99086 <br /> Erfurt Thüringen Germany
+          </p>
+          <a href="tel:+(+49-160%20944%20820%2049"> 0361/78988101 </a>
+          <a href="mailto:service@ba-bildungsakademie.de">
+            service@ba-bildungsakademie.de
+          </a>
         </ContactContainer>
 
         <QuickLinksContainer>
           <h5> Schnelle Links </h5>
-          <Link href={'/uber-uns'}> Über uns </Link>
-          <Link href={'/kontakt'}> Kontakt </Link>
-          <Link href={'/faq'}> FAQs </Link>
-          <Link href={'/anmeldung'}> Registration </Link>
+          <Link href={"/uber-uns"}> Über uns </Link>
+          <Link href={"/kontakt"}> Kontakt </Link>
+          <Link href={"/faq"}> FAQs </Link>
+          <Link href={"/anmeldung"}> Registration </Link>
         </QuickLinksContainer>
 
         <CourseContainer>
           <h5> Neue Kurse </h5>
-          <a href='#'> Deutschkurs </a>
-          <a href='#'> Englischkurs </a>
-          <a href='#'> JobCoaching </a>
-          <a href='#'> Bewerbungstraining </a>
+          <a href="#"> Deutschkurs </a>
+          <a href="#"> Englischkurs </a>
+          <a href="#"> JobCoaching </a>
+          <a href="#"> Bewerbungstraining </a>
         </CourseContainer>
 
         <UsefulLinks>
           <h5> Nützliche Links </h5>
-          <Link href={'/datenschutz'}> Datenschutz </Link>
-          <Link href={'/impressum'}> Impressum </Link>
-          <Link href={'/datenschutzeinstellungen'}> Datenschutzeinstellung </Link>
+          <Link href={"/datenschutz"}> Datenschutz </Link>
+          <Link href={"/impressum"}> Impressum </Link>
+          <Link href={"/datenschutzeinstellungen"}>Datenschutzeinstellung</Link>
         </UsefulLinks>
       </Container>
     </Section>
-  )
-}
+  );
+};
 
 export default TopFooter;
-
-
 
 //================ STYLED COMPONENTS ==================
 const Section = styled.section`
@@ -56,7 +56,7 @@ const Section = styled.section`
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: ${({ theme }) => theme.color.secondary };
+  background-color: ${({ theme }) => theme.color.secondary};
   top: 130px;
   @media ${device.tablet} {
     border-top-left-radius: 10px;
@@ -65,7 +65,7 @@ const Section = styled.section`
   }
 `;
 const Container = styled.div`
-  color: ${({ theme }) => theme.color.primary };
+  color: ${({ theme }) => theme.color.primary};
   display: flex;
   justify-content: center;
   align-items: flex-start;
@@ -81,21 +81,21 @@ const Container = styled.div`
   }
   & h5 {
     margin: 0 0 2rem 0;
-    opacity: .9;
+    opacity: 0.9;
   }
   & a {
-    opacity: .7;
-    transition: all .4s ease;
+    opacity: 0.7;
+    transition: all 0.4s ease;
     &:hover {
-      color: ${({ theme }) => theme.color.accent1 };
+      color: ${({ theme }) => theme.color.accent1};
       padding-left: 10px;
     }
     &:active {
-      transform: scale(.8);
+      transform: scale(0.8);
     }
   }
   & p {
-    opacity: .7;
+    opacity: 0.7;
   }
   @media ${device.laptop} {
     width: 90%;

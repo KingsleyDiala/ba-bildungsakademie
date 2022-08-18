@@ -13,6 +13,7 @@ import {
 } from "../src/components/sections/index";
 import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
 import { getPages } from "./api/services/index";
+import { AnimatedOnScroll } from "react-animated-css-onscroll";
 
 const English = ({ pages }) => {
   return (
