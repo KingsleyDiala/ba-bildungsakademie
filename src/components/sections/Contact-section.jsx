@@ -1,7 +1,11 @@
-import React from 'react';
-import styled from 'styled-components';
-import { UilLocationPoint, UilPhoneVolume, UilEnvelopeAlt } from '@iconscout/react-unicons';
-import { device } from '../../../public/breakpoints';
+import React from "react";
+import styled from "styled-components";
+import {
+  UilLocationPoint,
+  UilPhoneVolume,
+  UilEnvelopeAlt,
+} from "@iconscout/react-unicons";
+import { device } from "../../../public/breakpoints";
 
 const ContactSection = () => {
   return (
@@ -11,34 +15,34 @@ const ContactSection = () => {
           <h3> Kontakt aufnehmen </h3>
           <p> Für weitere Fragen, kontaktieren Sie uns </p>
         </TopContainer>
-        <BottomContainer>
 
+        <BottomContainer>
           <LocationContainer>
-            <UilLocationPoint className='icon'  />
+            <UilLocationPoint className="icon" />
             <h4> Unser Standort </h4>
             <p> Stotternheimer str. 6/7, 99086 Erfurt </p>
           </LocationContainer>
 
           <PhoneContainer>
-            <UilPhoneVolume className='icon' />
+            <UilPhoneVolume className="icon" />
             <h4> Kontakt </h4>
-            <a href='tel:+(+49-160%20944%20820%2049'> +49-160 944 820 49 </a>
+            <a href="tel:+(+49-160%20944%20820%2049"> +49-160 944 820 49 </a>
           </PhoneContainer>
 
           <EmailContainer>
-            <UilEnvelopeAlt className='icon' />
+            <UilEnvelopeAlt className="icon" />
             <h4> Schreiben Sie uns </h4>
-            <a href='mailto:service@ba-bildungsakademie.de'> service@ba-bildungsakademie.de</a>
+            <a href="mailto:service@ba-bildungsakademie.de">
+              service@ba-bildungsakademie.de
+            </a>
           </EmailContainer>
-
         </BottomContainer>
       </Container>
     </ContactContainer>
-  )
-}
+  );
+};
 
 export default ContactSection;
-
 
 // ==================== STYLED COMPONENTS ====================
 const ContactContainer = styled.div`
@@ -113,15 +117,16 @@ const BottomContainer = styled.div`
     width: 50px;
     height: 50px;
   }
-  & p, a {
-    opacity: .7;
-    transition: all .4s ease;
+  & p,
+  a {
+    opacity: 0.7;
+    transition: all 0.4s ease;
     cursor: pointer;
     &:hover {
-      color: ${({ theme }) => theme.color.accent1 };
+      color: ${({ theme }) => theme.color.accent1};
     }
     &:active {
-      transform: scale(.8);
+      transform: scale(0.8);
     }
   }
   @media ${device.tablet} {
@@ -140,7 +145,6 @@ const BottomContainer = styled.div`
     }
   }
 `;
-const LocationContainer = styled.div`
-`;
+const LocationContainer = styled.div``;
 const PhoneContainer = styled.div``;
 const EmailContainer = styled.div``;

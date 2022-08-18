@@ -14,7 +14,7 @@ const FourSection = () => {
           Leider konnte die von Ihnen gesuchte Seite nicht gefunden werden.
           Möglicherweise ist sie vorübergehend nicht verfügbar, wurde verschoben
           oder existiert nicht mehr. Überprüfen Sie die von Ihnen eingegebene
-          Url auf Fehler und versuchen Sie es erneut.{" "}
+          Url auf Fehler und versuchen Sie es erneut.
         </p>
         <Link href={"/startseite"}>
           <a>

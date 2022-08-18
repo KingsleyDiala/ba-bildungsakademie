@@ -1,26 +1,36 @@
-import React from 'react';
-import styled from 'styled-components';
-import Image from 'next/image';
-import Link from 'next/link';
-import { device } from '../../../public/breakpoints';
+import React from "react";
+import styled from "styled-components";
+import Image from "next/image";
+import Link from "next/link";
+import { device } from "../../../public/breakpoints";
 
-const CourseCard = ({ index, category, title, image, alt, slug, id, categorySlug, assert }) => {
+const CourseCard = ({
+  index,
+  category,
+  title,
+  image,
+  alt,
+  slug,
+  id,
+  categorySlug,
+  assert,
+}) => {
   return (
     <Item key={index}>
       <Link href={"/kurs/[slug]"} as={`/kurs/${slug}`}>
         <ImageContainer className="item">
-        <div className="overlay"></div>
-        <Image
-          priority="true"
-          className="img"
-          alt={alt}
-          placeholder="blur"
-          blurDataURL={image}
-          src={image}
-          layout={"fill"}
-          objectFit={"cover"}
-        />
-      </ImageContainer>
+          <div className="overlay"></div>
+          <Image
+            priority="true"
+            className="img"
+            alt={alt}
+            placeholder="blur"
+            blurDataURL={image}
+            src={image}
+            layout={"fill"}
+            objectFit={"cover"}
+          />
+        </ImageContainer>
       </Link>
       <TextContainer>
         <Link href={"/kategorie/[kategorie]"} as={`/kategorie/${categorySlug}`}>
@@ -34,13 +44,9 @@ const CourseCard = ({ index, category, title, image, alt, slug, id, categorySlug
       </TextContainer>
     </Item>
   );
-}
+};
 
 export default CourseCard;
-
-
-
-
 
 // ==================== STYLED COMPONENTS ====================
 const Item = styled.div`
@@ -72,88 +78,95 @@ const ImageContainer = styled.div`
   background-color: antiquewhite;
   overflow: hidden;
   position: relative;
-  transition: all .4s ease-in-out;
+  transition: all 0.4s ease-in-out;
   position: relative;
   cursor: pointer;
   &::after {
-    content: '';
+    content: "";
     width: 100%;
     height: 100%;
     position: absolute;
     top: 0;
     left: 0;
-    background-image: radial-gradient(circle, #0b3574, #004581, #00558c, #006596, #18759e);
-    opacity: .2;
+    background-image: radial-gradient(
+      circle,
+      #0b3574,
+      #004581,
+      #00558c,
+      #006596,
+      #18759e
+    );
+    opacity: 0.2;
   }
   &:active {
     & .item {
-      transform: scale(.9);
+      transform: scale(0.9);
     }
   }
   & img {
-    transition: all .4s ease;
+    transition: all 0.4s ease;
   }
   &:hover {
-    transition: all .4s ease-in-out;
+    transition: all 0.4s ease-in-out;
     & .overlay {
-    width: 100%;
-    height: 100%;
-    background: rgba(0,0,0,.6);
-    position: absolute;
-    transition: all .4s ease-in-out;
-    top: 0;
-    left: 0;
-    z-index: 1;
-    &::after {
-      transition: all .4s ease;
-      content: 'Kursvorschau';
       width: 100%;
       height: 100%;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      color: ${({ theme }) => theme.color.accent1 };
+      background: rgba(0, 0, 0, 0.6);
+      position: absolute;
+      transition: all 0.4s ease-in-out;
+      top: 0;
+      left: 0;
       z-index: 1;
-      font-size: 1rem;
+      &::after {
+        transition: all 0.4s ease;
+        content: "Kursvorschau";
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: ${({ theme }) => theme.color.accent1};
+        z-index: 1;
+        font-size: 1rem;
+      }
     }
-  }
-  & .img {
+    & .img {
       transform: scale(1.1);
-      transition: all .5s ease-in-out;
+      transition: all 0.5s ease-in-out;
     }
   }
-`
+`;
 const TextContainer = styled.div`
   width: 100%;
   height: 130px;
   padding: 20px;
-  text-align: left ;
+  text-align: left;
   & h6 {
-    margin-top: .3rem;
+    margin-top: 0.3rem;
     font-weight: 500;
     font-size: 1.1rem;
-    opacity: .7;
+    opacity: 0.7;
     cursor: pointer;
-    transition: all .2s ease-in-out;
+    transition: all 0.2s ease-in-out;
     &:active {
-      transform: scale(.8);
+      transform: scale(0.8);
     }
     &:hover {
-      color: ${({ theme }) => theme.color.secondary2 };
+      color: ${({ theme }) => theme.color.secondary2};
     }
   }
   & p {
-    font-size: .9rem;
+    font-size: 0.9rem;
     font-weight: 400;
-    opacity: .7;
-    color: ${({ theme }) => theme.color.secondary2 };
+    opacity: 0.7;
+    color: ${({ theme }) => theme.color.secondary2};
     cursor: pointer;
-    transition: all .2s ease-in-out;
+    transition: all 0.2s ease-in-out;
     &:active {
-      transform: scale(.8);
+      transform: scale(0.8);
     }
     &:hover {
-      color: ${({ theme }) => theme.color.secondary2 };
+      color: ${({ theme }) => theme.color.secondary2};
     }
   }
-`
+`;

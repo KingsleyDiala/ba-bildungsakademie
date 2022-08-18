@@ -2,7 +2,7 @@ import styled from "styled-components";
 import React, { useRef, useState } from "react";
 import FormatQuoteIcon from "@mui/icons-material/FormatQuote";
 import { device } from "../../../public/breakpoints";
-import { getTestimonials, getCourses } from "../../../pages/api/services/index";
+
 // Import Swiper React components
 import { Swiper, SwiperSlide } from "swiper/react";
 import Rating from "@mui/material/Rating";
@@ -23,6 +23,7 @@ const Testimonial = ({ testimonies }) => {
           <h4> Lesen Sie, was unsere Kunden sagen </h4>
           <p> Zeugnisse von einigen unserer registrierten Kunden </p>
         </TopContainer>
+
         <BottomContainer>
           <Swiper
             autoplay={{

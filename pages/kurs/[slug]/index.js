@@ -12,6 +12,7 @@ import {
 } from "../../../src/components/sections/index";
 import { gql, GraphQLClient } from "graphql-request";
 import { getCourses } from "../../api/services/index";
+import { AnimatedOnScroll } from "react-animated-css-onscroll";
 import {
   Tooltip,
   ScrollToTopButton,
@@ -21,26 +22,32 @@ const Course = ({ courses }) => {
   const course = courses[0];
   return (
     <>
-      <Tooltip />
-      <ScrollToTopButton />
-      <TopHeader />
-      <BottomHeader />
-      <MobileHeader />
-      <TopBanner
-        alt={course.featuredImage.fileName}
-        image={course.featuredImage.url}
-        text={course.courseHeading}
-      />
-      <CourseContentSection
-        content={course}
-        alt={course.featuredImage.fileName}
-        image={course.featuredImage.url}
-        categories={course.categories}
-      />
-      <Newsletter />
-      <TopFooter />
-      <MiddleFooter />
-      <BottomFooter />
+      <AnimatedOnScroll
+        animationIn="fadeIn"
+        animationInDuration="1000"
+        animationInDelay="100"
+      >
+        <Tooltip />
+        <ScrollToTopButton />
+        <TopHeader />
+        <BottomHeader />
+        <MobileHeader />
+        <TopBanner
+          alt={course.featuredImage.fileName}
+          image={course.featuredImage.url}
+          text={course.courseHeading}
+        />
+        <CourseContentSection
+          content={course}
+          alt={course.featuredImage.fileName}
+          image={course.featuredImage.url}
+          categories={course.categories}
+        />
+        <Newsletter />
+        <TopFooter />
+        <MiddleFooter />
+        <BottomFooter />
+      </AnimatedOnScroll>
     </>
   );
 };

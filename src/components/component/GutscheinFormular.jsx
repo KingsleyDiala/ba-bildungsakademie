@@ -164,7 +164,7 @@ const GutscheinFormular = () => {
                   required
                 />
                 <p>
-                  Hiermit akzeptiere ich die{" "}
+                  Hiermit akzeptiere ich die
                   <Link href={"/datenschutz"}>Datenschutzerklärung</Link> und
                   erkläre mich einverstanden, dass meine in das das
                   Kontaktformular eingegebenen Daten elektronisch gespeichert

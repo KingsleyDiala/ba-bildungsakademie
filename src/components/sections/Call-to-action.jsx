@@ -1,8 +1,7 @@
-import React from 'react';
-import styled from 'styled-components';
-import BtnOutlinedDark from '../sections/Btn_Dark_Out';
-import { device } from '../../../public/breakpoints';
-
+import React from "react";
+import styled from "styled-components";
+import BtnOutlinedDark from "../sections/Btn_Dark_Out";
+import { device } from "../../../public/breakpoints";
 
 const CallToAction = () => {
   return (
@@ -11,19 +10,18 @@ const CallToAction = () => {
         <InnerContainer>
           <TextContainer>
             <h3> VERBESSERN SIE IHRE SPRACHKENNTNISSE MIT DEM BESTEN KURS </h3>
-            <p>  Lernen Sie mit uns </p>
+            <p> Lernen Sie mit uns </p>
           </TextContainer>
           <ButtonContainer>
-            <BtnOutlinedDark link={'/kurse'} text={'JETZT LOSLEGEN'} />
+            <BtnOutlinedDark link={"/kurse"} text={"JETZT LOSLEGEN"} />
           </ButtonContainer>
         </InnerContainer>
       </Container>
     </Section>
-  )
-}
+  );
+};
 
 export default CallToAction;
-
 
 // =================== STYLED COMPONENTS ================
 const Section = styled.section`
@@ -63,13 +61,13 @@ const Container = styled.div`
 const InnerContainer = styled.div`
   width: 100%;
   height: 100%;
-  background-color: ${({ theme }) => theme.color.primary };
+  background-color: ${({ theme }) => theme.color.primary};
   padding: 9% 5%;
   display: flex;
   justify-content: space-between;
   column-gap: 2rem;
   align-items: center;
-  border-left: 6px solid ${({ theme }) => theme.color.secondary };
+  border-left: 6px solid ${({ theme }) => theme.color.secondary};
   box-shadow: 10px 4px 15px 7px rgba(0, 0, 0, 0.1);
   @media ${device.mobileL} {
     flex-direction: column;
@@ -85,7 +83,7 @@ const TextContainer = styled.div`
     font-size: 2.1rem;
   }
   & p {
-    opacity: .6;
+    opacity: 0.6;
   }
   @media ${device.tablet} {
     & h3 {
@@ -99,5 +97,4 @@ const TextContainer = styled.div`
     }
   }
 `;
-const ButtonContainer = styled.div`
-`;
+const ButtonContainer = styled.div``;

@@ -1,8 +1,13 @@
-import React from 'react'
-import styled from 'styled-components';
-import BtnDarkOutline from './Btn_Dark_Out';
-import { UilComments, UilBookReader, UilUserArrows, UilUserMd } from '@iconscout/react-unicons'
-import { device } from '../../../public/breakpoints';
+import React from "react";
+import styled from "styled-components";
+import BtnDarkOutline from "./Btn_Dark_Out";
+import {
+  UilComments,
+  UilBookReader,
+  UilUserArrows,
+  UilUserMd,
+} from "@iconscout/react-unicons";
+import { device } from "../../../public/breakpoints";
 
 const OurMethod = () => {
   return (
@@ -10,41 +15,47 @@ const OurMethod = () => {
       <Container>
         <LeftContainer>
           <h3> Unsere Lehrmethode </h3>
-          <p className='top'> Striving to make language learning a more beautiful, fun and interactive process. </p>
-          <p className='bottom'> BA Academy is the perfect institution for you. We offer you tailor-made language training that is tailored exclusively to your individual and business needs. Our many years of experience in the training and coaching of non-native-speaking English and German-speaking specialists make our success. </p>
-          <BtnDarkOutline link={'/uber-uns'} text={'Mehr Erfahren'} />
+          <p className="top">
+            Striving to make language learning a more beautiful, fun and
+            interactive process.
+          </p>
+          <p className="bottom">
+            BA Academy is the perfect institution for you. We offer you
+            tailor-made language training that is tailored exclusively to your
+            individual and business needs. Our many years of experience in the
+            training and coaching of non-native-speaking English and
+            German-speaking specialists make our success.
+          </p>
+
+          <BtnDarkOutline link={"/uber-uns"} text={"Mehr Erfahren"} />
         </LeftContainer>
         <RightContainer>
-
-          <Item className='margin-top'>
+          <Item className="margin-top">
             <UilComments size={70} />
             <p> Kommunikativer Ansatz </p>
           </Item>
 
-          <Item className='hover2'>
+          <Item className="hover2">
             <UilBookReader size={70} />
             <p> Authentische Lernmaterialien und Umgebung </p>
           </Item>
 
-          <Item className='hover2' >
+          <Item className="hover2">
             <UilUserArrows size={70} />
             <p> Studentenzentrierter Unterricht </p>
           </Item>
 
-          <Item className='margin-bottom'>
-            <UilUserMd size={70}  />
+          <Item className="margin-bottom">
+            <UilUserMd size={70} />
             <p> Integrated Grammar Instruction </p>
           </Item>
-
         </RightContainer>
       </Container>
     </Method>
-  )
-}
+  );
+};
 
 export default OurMethod;
-
-
 
 // =================== STYLED COMPONENTS ===================
 const Method = styled.div`
@@ -95,7 +106,7 @@ const LeftContainer = styled.div`
     opacity: 0.7;
   }
   & .bottom {
-    opacity: .7;
+    opacity: 0.7;
     margin-bottom: 3rem;
   }
   @media ${device.laptopM} {
@@ -121,7 +132,6 @@ const LeftContainer = styled.div`
       font-size: 2rem;
     }
   }
-
 `;
 const RightContainer = styled.div`
   width: 48%;
@@ -154,27 +164,27 @@ const Item = styled.div`
   max-width: 230px;
   background-color: ${({ theme }) => theme.color.secondary};
   border-radius: 5px;
-  color: ${({ theme }) => theme.color.primary };
+  color: ${({ theme }) => theme.color.primary};
   padding: 40px;
   position: relative;
   display: flex;
   flex-direction: column;
   justify-content: center;
   row-gap: 1.5rem;
-  transition: all .4s ease;
+  transition: all 0.4s ease;
   & p {
     font-size: 1.2rem;
     font-weight: 500;
     text-align: left !important;
   }
   &:hover {
-    background-color: ${({ theme }) => theme.color.accent1 };
-    color: ${({ theme }) => theme.color.secondary };
+    background-color: ${({ theme }) => theme.color.accent1};
+    color: ${({ theme }) => theme.color.secondary};
   }
   &.hover2 {
     &:hover {
-      background-color: ${({ theme }) => theme.color.accent2 };
-    color: ${({ theme }) => theme.color.secondary };
+      background-color: ${({ theme }) => theme.color.accent2};
+      color: ${({ theme }) => theme.color.secondary};
     }
   }
   @media ${device.laptopM} {

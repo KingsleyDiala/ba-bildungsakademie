@@ -12,25 +12,33 @@ import {
 } from "../src/components/sections/index";
 import { getCourses } from "./api/services/index";
 import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
+import { AnimatedOnScroll } from "react-animated-css-onscroll";
+
 
 const Courses = ({ courses }) => {
   return (
     <>
-      <Tooltip />
-      <ScrollToTopButton />
-      <TopHeader />
-      <BottomHeader />
-      <MobileHeader />
-      <TopBanner
-        image={"/courses.jpg"}
-        text={"Alle Kurse"}
-        alt={"woman siting in office with computer"}
-      />
-      <CourseCatalogue courses={courses} />
-      <Newsletter />
-      <TopFooter />
-      <MiddleFooter />
-      <BottomFooter />
+      <AnimatedOnScroll
+        animationIn="fadeIn"
+        animationInDuration="1000"
+        animationInDelay="100"
+      >
+        <Tooltip />
+        <ScrollToTopButton />
+        <TopHeader />
+        <BottomHeader />
+        <MobileHeader />
+        <TopBanner
+          image={"/courses.jpg"}
+          text={"Alle Kurse"}
+          alt={"woman siting in office with computer"}
+        />
+        <CourseCatalogue courses={courses} />
+        <Newsletter />
+        <TopFooter />
+        <MiddleFooter />
+        <BottomFooter />
+      </AnimatedOnScroll>
     </>
   );
 };

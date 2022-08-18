@@ -1,26 +1,23 @@
-import React from 'react';
-import styled from 'styled-components';
-import BtnOutlined from './Btn_Outlined';
-import { device } from '../../../public/breakpoints';
+import React from "react";
+import styled from "styled-components";
+import BtnOutlined from "./Btn_Outlined";
+import { device } from "../../../public/breakpoints";
 
 const CallToAction2 = () => {
   return (
     <Section>
-      <div className='gradient'></div>
+      <div className="gradient"></div>
       <Container>
         <h5> LERNEN MIT UNS BEGINNEN </h5>
-        <h2> VERBESSERN SIE IHRE FÄHIGKEITEN MIT DEN BESTEN 
-          KURSE </h2>
-        <BtnOutlined link={'/kurse'} text={'Jetzt loslegen'} />
+        <h2> VERBESSERN SIE IHRE FÄHIGKEITEN MIT DEN BESTEN KURSE </h2>
+
+        <BtnOutlined link={"/kurse"} text={"Jetzt loslegen"} />
       </Container>
     </Section>
-  )
-}
+  );
+};
 
 export default CallToAction2;
-
-
-
 
 // ================== STYLED COMPONENTS ===================
 const Section = styled.section`

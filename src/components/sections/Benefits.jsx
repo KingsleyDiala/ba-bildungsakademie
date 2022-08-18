@@ -12,9 +12,9 @@ const Benefits = () => {
           <h5> Warum Sie uns wählen sollten </h5>
           <h1> Ihre Vorteile </h1>
         </TopContainer>
+
         <BottomContainer>
           <p>
-            {" "}
             Wir kommen zu Ihnen und halten Kurse in Ihrem Unternehmen ab,
             stellen aber auch einen geeigneten Raum für unsere Kunden außerhalb
             Ihres Unternehmens zur Verfügung. Wir organisieren Schulungen in
@@ -23,7 +23,7 @@ const Benefits = () => {
             zu verlassen und sich in unserer Schulungseinrichtung
             weiterzubilden. Dies bleibt Ihnen überlassen, je nach Ihren
             Präferenzen. Wir freuen uns, den Prozess zu begleiten, wie
-            erfolgreiche Kunden von unserem Programm profitieren können.{" "}
+            erfolgreiche Kunden von unserem Programm profitieren können.
           </p>
 
           <ImageContainer>

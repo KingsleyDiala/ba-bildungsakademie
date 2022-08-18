@@ -17,22 +17,28 @@ import { getPages } from "./api/services/index";
 const English = ({ pages }) => {
   return (
     <>
-      <Tooltip />
-      <ScrollToTopButton />
-      <MobileHeader />
-      <TopHeader />
-      <BottomHeader />
-      <TopBanner
-        alt={pages[4].featuredImage[0].fileName}
-        image={pages[4].featuredImage[0].url}
-        text={pages[4].name}
-      />
-      <EnglishSection content={pages[4]} />
-      <ContactSection />
-      <Newsletter />
-      <TopFooter />
-      <MiddleFooter />
-      <BottomFooter />
+      <AnimatedOnScroll
+        animationIn="fadeIn"
+        animationInDuration="1000"
+        animationInDelay="100"
+      >
+        <Tooltip />
+        <ScrollToTopButton />
+        <MobileHeader />
+        <TopHeader />
+        <BottomHeader />
+        <TopBanner
+          alt={pages[4].featuredImage[0].fileName}
+          image={pages[4].featuredImage[0].url}
+          text={pages[4].name}
+        />
+        <EnglishSection content={pages[4]} />
+        <ContactSection />
+        <Newsletter />
+        <TopFooter />
+        <MiddleFooter />
+        <BottomFooter />
+      </AnimatedOnScroll>
     </>
   );
 };

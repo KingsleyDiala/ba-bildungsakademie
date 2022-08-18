@@ -15,7 +15,7 @@ const AboutSection = () => {
             Germany. Our network of competent language trainers makes us a
             strong and nationwide partner for you. Our priority is to make it as
             easy as possible for you to train in your company and to support you
-            in how best to improve your language skills.{" "}
+            in how best to improve your language skills.
           </p>
 
           <p className="bottom">
@@ -24,6 +24,7 @@ const AboutSection = () => {
             individually through a particular course.
           </p>
         </LeftContainer>
+
         <RightContainer>
           <Image
             src={about}

@@ -1,4 +1,5 @@
 import React from "react";
+import { AnimatedOnScroll } from "react-animated-css-onscroll";
 import {
   TopHeader,
   BottomHeader,
@@ -10,29 +11,38 @@ import {
   BottomFooter,
   MobileHeader,
 } from "../../../src/components/sections/index";
-import { getCategory, getCategories } from '../../api/services/index'
-import { Tooltip, ScrollToTopButton } from "../../../src/components/component/index";
+import { getCategory, getCategories } from "../../api/services/index";
+import {
+  Tooltip,
+  ScrollToTopButton,
+} from "../../../src/components/component/index";
 
 const Kategorie = ({ categories }) => {
   const category = categories[0];
   const courses = categories[0].courses;
   return (
     <>
-      <Tooltip />
-      <ScrollToTopButton />
-      <TopHeader />
-      <BottomHeader />
-      <MobileHeader />
-      <TopBanner
-        image={category.featuredImage.url}
-        text={category.name}
-        alt={category.featuredImage.fileName}
-      />
-      <CourseCatalogue courses={courses} />
-      <Newsletter />
-      <TopFooter />
-      <MiddleFooter />
-      <BottomFooter />
+      <AnimatedOnScroll
+        animationIn="fadeIn"
+        animationInDuration="1000"
+        animationInDelay="100"
+      >
+        <Tooltip />
+        <ScrollToTopButton />
+        <TopHeader />
+        <BottomHeader />
+        <MobileHeader />
+        <TopBanner
+          image={category.featuredImage.url}
+          text={category.name}
+          alt={category.featuredImage.fileName}
+        />
+        <CourseCatalogue courses={courses} />
+        <Newsletter />
+        <TopFooter />
+        <MiddleFooter />
+        <BottomFooter />
+      </AnimatedOnScroll>
     </>
   );
 };
@@ -58,4 +68,3 @@ export const getStaticPaths = async () => {
     fallback: false,
   };
 };
-

@@ -24,31 +24,38 @@ import {
   ScrollToTopButton,
   FloatingButtons,
 } from "../src/components/component/index";
+import { AnimatedOnScroll } from "react-animated-css-onscroll";
 import { useRouter } from "next/router";
 
 const Home = ({ courses, testimonies }) => {
   const router = useRouter();
   return (
     <>
-      <Tooltip />
-      <ScrollToTopButton />
-      <MobileHeader />
-      <TopHeader />
-      <BottomHeader />
-      <Hero />
-      <HeroMobile />
-      <CourseGrid courses={courses.courses} />
-      <AboutSection />
-      <OurMethod />
-      <Benefits />
-      <CallToAction2 />
-      <Testimonial testimonies={testimonies.testimonies} />
-      <ContactSection />
-      <CallToAction />
-      <Newsletter />
-      <TopFooter />
-      <MiddleFooter />
-      <BottomFooter />
+      <AnimatedOnScroll
+        animationIn="fadeIn"
+        animationInDuration="1000"
+        animationInDelay="100"
+      >
+        <Tooltip />
+        <ScrollToTopButton />
+        <MobileHeader />
+        <TopHeader />
+        <BottomHeader />
+        <Hero />
+        <HeroMobile />
+        <CourseGrid courses={courses.courses} />
+        <AboutSection />
+        <OurMethod />
+        <Benefits />
+        <CallToAction2 />
+        <Testimonial testimonies={testimonies.testimonies} />
+        <ContactSection />
+        <CallToAction />
+        <Newsletter />
+        <TopFooter />
+        <MiddleFooter />
+        <BottomFooter />
+      </AnimatedOnScroll>
     </>
   );
 };

@@ -1,7 +1,6 @@
-import React from 'react'
-import styled, { ThemeConsumer } from 'styled-components';
-import { device } from '../../../public/breakpoints';
-
+import React from "react";
+import styled from "styled-components";
+import { device } from "../../../public/breakpoints";
 
 const Newsletter = () => {
   return (
@@ -9,21 +8,27 @@ const Newsletter = () => {
       <Container>
         <ContainerLeft>
           <h5> Abonnieren Sie den Newsletter </h5>
-          <p> Möchten Sie unsere neuesten Nachrichten, Angebote und Sonderaktionen erhalten? </p>
+          <p>
+            Möchten Sie unsere neuesten Nachrichten, Angebote und Sonderaktionen
+            erhalten?
+          </p>
         </ContainerLeft>
         <ContainerRight>
           <form>
-            <input required placeholder='jemandem@beispiel.com' type={'email'} />
+            <input
+              required
+              placeholder="jemandem@beispiel.com"
+              type={"email"}
+            />
             <Button> Abonnieren </Button>
           </form>
         </ContainerRight>
       </Container>
     </Section>
-  )
-}
+  );
+};
 
 export default Newsletter;
-
 
 // ================ STYLED COMPONENTS ================
 const Section = styled.section`
@@ -64,11 +69,11 @@ const ContainerLeft = styled.div`
   & h5 {
     margin-top: 0;
     margin-bottom: 1.4rem;
-    opacity: .9;
+    opacity: 0.9;
     font-size: 1.5rem;
   }
   & p {
-    opacity: .6;
+    opacity: 0.6;
     font-size: 1rem;
   }
   @media ${device.tablet} {
@@ -91,23 +96,23 @@ const ContainerRight = styled.div`
     height: fit-content;
   }
   & input {
-    width: 80% ;
+    width: 80%;
     height: 50px;
     padding: 10px 30px;
     font-size: 1rem;
     border-radius: 30px;
     background-color: lightgray;
     border: none;
-    transition: all .4s ease;
+    transition: all 0.4s ease;
     &:hover {
-      outline-color: ${({ theme }) => theme.color.secondary };
+      outline-color: ${({ theme }) => theme.color.secondary};
     }
     &:active {
-      box-shadow: 4px 5px 10px 3px rgba(0, 0, 0, .3);
-      outline-color: ${({ theme }) => theme.color.secondary };
+      box-shadow: 4px 5px 10px 3px rgba(0, 0, 0, 0.3);
+      outline-color: ${({ theme }) => theme.color.secondary};
     }
     &:focus {
-      box-shadow: 4px 5px 10px 3px rgba(0, 0, 0, .2);
+      box-shadow: 4px 5px 10px 3px rgba(0, 0, 0, 0.2);
       outline: none;
     }
   }
@@ -127,27 +132,27 @@ const ContainerRight = styled.div`
     }
   }
 `;
-  const Button = styled.button`
+const Button = styled.button`
   outline: none;
-  background-color: ${({ theme }) => theme.color.secondary };
-  border: 2px solid ${({ theme }) => theme.color.secondary };
+  background-color: ${({ theme }) => theme.color.secondary};
+  border: 2px solid ${({ theme }) => theme.color.secondary};
   padding: 14px 50px;
-  color: ${({ theme }) => theme.color.primary };
+  color: ${({ theme }) => theme.color.primary};
   border-radius: 30px;
   cursor: pointer;
   font-size: 15px;
-  transition: all .4s ease;
+  transition: all 0.4s ease;
   font-weight: 500;
   display: flex;
   align-items: center;
   justify-content: center;
   column-gap: 10px;
   &:hover {
-    color: ${({ theme }) => theme.color.secondary };
+    color: ${({ theme }) => theme.color.secondary};
     background-color: transparent;
-    border: 2px solid ${({ theme }) => theme.color.secondary };
+    border: 2px solid ${({ theme }) => theme.color.secondary};
   }
   &:active {
-    transform: scale(.8);
+    transform: scale(0.8);
   }
-`
+`;
