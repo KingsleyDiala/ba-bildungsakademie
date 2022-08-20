@@ -221,3 +221,45 @@ export const getCategories = async () => {
 
 
 
+
+
+// FETCH RELATED COURSES
+export const getRelatedCourse = async (slug) => {
+  const endpoint = process.env.ENDPOINT;
+  const graphQLClient = new GraphQLClient(endpoint, {
+    Header: {
+      authorization: process.env.GRAPH_CMS_TOKEN,
+    },
+  });
+
+  const query = gql`
+    query ($slug: String!) {
+      categories(locales: de_DE, where: { slug: $slug }, first: 1000) {
+        name
+        slug
+        featuredImage(locales: en) {
+          fileName
+          url
+        }
+        courses {
+          courseHeading
+          slug
+          excerpt
+          categories {
+            name
+          }
+          featuredImage(locales: en) {
+            fileName,
+            url
+          }
+        }
+      }
+    }
+  `;
+
+  const variables = { slug };
+
+  const data = await graphQLClient.request(query, variables);
+
+  return data;
+};

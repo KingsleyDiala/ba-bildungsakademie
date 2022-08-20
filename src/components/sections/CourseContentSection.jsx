@@ -138,7 +138,7 @@ const ImageContainer = styled.div`
   overflow: hidden;
   border-radius: 5px;
   height: 550px;
-  border: 5px solid rgba(40, 170, 225, 0.7);
+  border-bottom: 3px solid rgba(40, 170, 225, 1);
   & img {
     transition: all 3s ease;
   }

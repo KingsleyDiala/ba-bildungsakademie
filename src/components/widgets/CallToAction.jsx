@@ -46,11 +46,15 @@ const Container = styled.div`
     width: 100%;
   }
   @media ${device.tablet} {
+    width: 50%;
     &:hover {
       img {
         transform: none;
       }
     }
+  }
+  @media ${device.mobileL} {
+    width: 100%;
   }
 `;
 const Overlay = styled.div`

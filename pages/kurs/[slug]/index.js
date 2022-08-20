@@ -9,6 +9,7 @@ import {
   TopBanner,
   MobileHeader,
   CourseContentSection,
+  RelatedCourses,
 } from "../../../src/components/sections/index";
 import { gql, GraphQLClient } from "graphql-request";
 import { getCourses } from "../../api/services/index";
@@ -18,8 +19,16 @@ import {
   ScrollToTopButton,
 } from "../../../src/components/component/index";
 
-const Course = ({ courses }) => {
-  const course = courses[0];
+
+const Course = ({ courseDetails, courses }) => {
+  const course = courseDetails.courses[0];
+  const coursesArray = courses.courses;
+  // console.log(course.id);
+  // console.log(coursesArray[0].id);
+  const relatedCourses = coursesArray.filter((item) => {
+    return item.categories[0].name[0] === course.categories[0].name[0] && item.id !== course.id;
+  });
+
   return (
     <>
       <AnimatedOnScroll
@@ -43,6 +52,7 @@ const Course = ({ courses }) => {
           image={course.featuredImage.url}
           categories={course.categories}
         />
+        <RelatedCourses relatedCourses={relatedCourses} />
         <Newsletter />
         <TopFooter />
         <MiddleFooter />
@@ -53,6 +63,9 @@ const Course = ({ courses }) => {
 };
 
 export default Course;
+
+
+// FUNCTION TO FETCH COURSE DETAILS
 
 const getCourseDetails = async (slug) => {
   const endpoint = process.env.ENDPOINT;
@@ -101,10 +114,11 @@ const getCourseDetails = async (slug) => {
 
 export const getStaticProps = async ({ params }) => {
   const slug = params.slug;
-  const courses = (await getCourseDetails(slug)) || [];
+  const course = (await getCourseDetails(slug)) || [];
+  const courses = (await getCourses()) || [];
 
   return {
-    props: courses,
+    props: { courseDetails: course, courses: courses, }
   };
 };
 
@@ -118,3 +132,6 @@ export const getStaticPaths = async () => {
     fallback: false,
   };
 };
+
+
+// FUNCTION TO FETCH RELATED COURSES
