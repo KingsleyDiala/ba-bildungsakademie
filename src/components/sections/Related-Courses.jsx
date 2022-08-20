@@ -11,39 +11,15 @@ import "swiper/css/navigation";
 import "swiper/css";
 import "swiper/css/pagination";
 // import required modules
-import { Pagination, Navigation, FreeMode } from "swiper";
+import { Pagination, Navigation, FreeMode, Autoplay } from "swiper";
 import { getRelatedCourse } from "../../../pages/api/services";
 
 const RelatedCourses = ({ relatedCourses }) => {
 
-  const swiper = {
-    // Default parameters
-    slidesPerView: 1,
-    spaceBetween: 10,
-    // Responsive breakpoints
-    breakpoints: {
-      // when window width is >= 320px
-      320: {
-        slidesPerView: 2,
-        spaceBetween: 20,
-      },
-      // when window width is >= 480px
-      500: {
-        slidesPerView: 3,
-        spaceBetween: 30,
-      },
-      // when window width is >= 640px
-      640: {
-        slidesPerView: 4,
-        spaceBetween: 40,
-      },
-    },
-  };
-
   return (
     <Section>
       <Container>
-        <h4>Ähnliche Titel durchsuchen</h4>
+        <h4>Ähnliche Titel</h4>
         <Swiper
           breakpoints={{
             0: {
@@ -73,15 +49,19 @@ const RelatedCourses = ({ relatedCourses }) => {
             },
           }}
           freeMode={true}
+          autoplay={{
+            delay: 3000,
+            disableOnInteraction: true,
+          }}
           pagination={{
             clickable: true,
           }}
           navigation={true}
-          modules={[Pagination, Navigation, FreeMode]}
+          modules={[Pagination, Navigation, FreeMode, Autoplay]}
           className="mySwiper"
         >
           {relatedCourses.map((item, index) => (
-            <SwiperSlide>
+            <SwiperSlide key={index}>
               <CourseCard
                 key={index}
                 title={item.courseHeading}
@@ -116,9 +96,10 @@ const Section = styled.section`
 const Container = styled.div`
   width: 80%;
   max-width: 1232px;
-  padding: 0px 0 100px 0;
+  padding: 0px 0 60px 0;
   & h4 {
     margin: 0 0 3rem 0;
+    opacity: .9;
   }
   & .swiper {
     width: 100%;
@@ -126,6 +107,7 @@ const Container = styled.div`
     overflow-y: visible;
   }
   & .swiper-slide {
+    padding-bottom: 60px;
     text-align: center;
     font-size: 18px;
     background: #fff;
@@ -149,6 +131,12 @@ const Container = styled.div`
   }
   @media ${device.tablet} {
     width: 90%;
+  }
+  @media ${device.mobileL} {
+    & h4 {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+    }
   }
   @media ${device.mobileS} {
     width: 90%;
