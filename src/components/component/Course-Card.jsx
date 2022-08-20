@@ -73,8 +73,8 @@ const Item = styled.div`
   }
 `;
 const ImageContainer = styled.div`
-  width: 100%;
-  height: 250px;
+  width: 100% !important;
+  height: 250px !important;
   background-color: antiquewhite;
   overflow: hidden;
   position: relative;
@@ -137,9 +137,9 @@ const ImageContainer = styled.div`
   }
 `;
 const TextContainer = styled.div`
-  width: 100%;
-  height: 130px;
-  padding: 20px;
+  width: 100% !important;
+  height: 130px !important;
+  padding: 20px !important;
   text-align: left;
   & h6 {
     margin-top: 0.3rem;
