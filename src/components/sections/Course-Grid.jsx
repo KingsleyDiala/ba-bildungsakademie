@@ -21,7 +21,6 @@ import {
   Keyboard,
   Autoplay,
 } from "swiper";
-import { Mouse } from "@mui/icons-material";
 import { device } from "../../../public/breakpoints";
 
 const CourseGrid = ({ courses }) => {
@@ -37,15 +36,10 @@ const CourseGrid = ({ courses }) => {
           <Swiper
             autoplay={{
               delay: 3000,
-              disableOnInteraction: false,
+              disableOnInteraction: true,
             }}
             keyboard={true}
             navigation={true}
-            slidesPerView={4}
-            grid={{
-              rows: 2,
-            }}
-            spaceBetween={30}
             pagination={{
               clickable: true,
             }}
@@ -57,10 +51,31 @@ const CourseGrid = ({ courses }) => {
               Keyboard,
               Autoplay,
             ]}
+            slidesPerView={1}
+            spaceBetween={30}
+            grid={{ rows: 2 }}
+            slidesPerGroup={1}
+            breakpoints={{
+              1400: {
+                slidesPerView: 4,
+                navigation: true,
+              },
+              768: {
+                slidesPerView: 3,
+              },
+              300: {
+                slidesPerView: 1,
+                navigation: false,
+                spaceBetween: 10,
+              },
+            }}
             className="mySwiper"
           >
             {courses.map((item, index) => (
-              <SwiperSlide key={index}>
+              <SwiperSlide
+                style={{ width: "auto", height: "auto" }}
+                key={index}
+              >
                 <CourseCard
                   key={index}
                   title={item.courseHeading}
@@ -105,12 +120,12 @@ const Container = styled.div`
   padding: 100px 0;
   max-width: 1132px;
   width: 80%;
-  height: 80%;
+  height: fit-content;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  row-gap: 5rem;
+  row-gap: 4rem;
   overflow: hidden;
   @media ${device.laptop} {
     width: 90%;
@@ -118,6 +133,9 @@ const Container = styled.div`
   @media ${device.tablet} {
     width: 95%;
     padding: 80px 0;
+  }
+  @media ${device.mobileL} {
+    row-gap: 2rem;
   }
 `;
 const TopContainer = styled.div`
@@ -139,6 +157,13 @@ const TopContainer = styled.div`
       font-size: 2rem;
     }
   }
+  @media ${device.mobileL} {
+    & h3 {
+      font-size: 1.7rem;
+      width: 90%;
+      margin-bottom: 0.5rem;
+    }
+  }
 `;
 const MiddleContainer = styled.div`
   padding: 20px 10px;
@@ -156,7 +181,8 @@ const MiddleContainer = styled.div`
     font-size: 18px;
     background: #fff;
     height: calc((100% - 30px) / 2) !important;
-    width: 300px !important;
+    padding-bottom: 100px;
+    width: fit-content !important;
 
     /* Center slide text vertically */
     display: -webkit-box;
@@ -171,6 +197,12 @@ const MiddleContainer = styled.div`
     -ms-flex-align: center;
     -webkit-align-items: center;
     align-items: center;
+  }
+  @media ${device.mobileL} {
+    height: 900px;
+  }
+  & .swiper-slide {
+    padding-bottom: 30px;
   }
 `;
 

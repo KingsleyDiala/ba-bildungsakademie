@@ -1,7 +1,7 @@
 {
   "name": "ba-bildungsakademie",
   "version": "1.0.0",
-  "description": "The Official Website of Ba Bildungsakademie",
+  "description": "The Official Website of Ba Bildungsakademie GmbH",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -27,9 +27,7 @@
     "moment": "^2.29.4",
     "next": "12.1.6",
     "npm": "^8.12.2",
-    "onscroll-effect": "^1.3.1",
     "react": "^18.2.0",
-    "react-animated-css-onscroll": "^1.2.1",
     "react-dom": "18.2.0",
     "react-paginate": "^8.1.3",
     "react-scroll-up": "^1.3.7",

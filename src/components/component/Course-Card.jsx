@@ -65,11 +65,17 @@ const Item = styled.div`
     transition: all 0.4s ease;
   }
   @media ${device.mobileL} {
-    width: 100%;
+    min-width: 380px;
     height: 380px;
     &:hover {
       box-shadow: none;
     }
+  }
+  @media ${device.mobileM} {
+    min-width: 320px;
+  }
+  @media ${device.mobileS} {
+    min-width: 100%;
   }
 `;
 const ImageContainer = styled.div`

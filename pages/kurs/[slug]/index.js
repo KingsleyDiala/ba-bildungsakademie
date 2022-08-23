@@ -13,12 +13,11 @@ import {
 } from "../../../src/components/sections/index";
 import { gql, GraphQLClient } from "graphql-request";
 import { getCourses } from "../../api/services/index";
-import { AnimatedOnScroll } from "react-animated-css-onscroll";
+
 import {
   Tooltip,
   ScrollToTopButton,
 } from "../../../src/components/component/index";
-
 
 const Course = ({ courseDetails, courses }) => {
   const course = courseDetails.courses[0];
@@ -26,44 +25,40 @@ const Course = ({ courseDetails, courses }) => {
   // console.log(course.id);
   // console.log(coursesArray[0].id);
   const relatedCourses = coursesArray.filter((item) => {
-    return item.categories[0].name[0] === course.categories[0].name[0] && item.id !== course.id;
+    return (
+      item.categories[0].name[0] === course.categories[0].name[0] &&
+      item.id !== course.id
+    );
   });
 
   return (
     <>
-      <AnimatedOnScroll
-        animationIn="fadeIn"
-        animationInDuration="1000"
-        animationInDelay="100"
-      >
-        <Tooltip />
-        <ScrollToTopButton />
-        <TopHeader />
-        <BottomHeader />
-        <MobileHeader />
-        <TopBanner
-          alt={course.featuredImage.fileName}
-          image={course.featuredImage.url}
-          text={course.courseHeading}
-        />
-        <CourseContentSection
-          content={course}
-          alt={course.featuredImage.fileName}
-          image={course.featuredImage.url}
-          categories={course.categories}
-        />
-        <RelatedCourses relatedCourses={relatedCourses} />
-        <Newsletter />
-        <TopFooter />
-        <MiddleFooter />
-        <BottomFooter />
-      </AnimatedOnScroll>
+      <Tooltip />
+      <ScrollToTopButton />
+      <TopHeader />
+      <BottomHeader />
+      <MobileHeader />
+      <TopBanner
+        alt={course.featuredImage.fileName}
+        image={course.featuredImage.url}
+        text={course.courseHeading}
+      />
+      <CourseContentSection
+        content={course}
+        alt={course.featuredImage.fileName}
+        image={course.featuredImage.url}
+        categories={course.categories}
+      />
+      <RelatedCourses relatedCourses={relatedCourses} />
+      <Newsletter />
+      <TopFooter />
+      <MiddleFooter />
+      <BottomFooter />
     </>
   );
 };
 
 export default Course;
-
 
 // FUNCTION TO FETCH COURSE DETAILS
 
@@ -118,7 +113,7 @@ export const getStaticProps = async ({ params }) => {
   const courses = (await getCourses()) || [];
 
   return {
-    props: { courseDetails: course, courses: courses, }
+    props: { courseDetails: course, courses: courses },
   };
 };
 
@@ -132,6 +127,5 @@ export const getStaticPaths = async () => {
     fallback: false,
   };
 };
-
 
 // FUNCTION TO FETCH RELATED COURSES

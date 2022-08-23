@@ -18,17 +18,12 @@ import {
 } from "../src/components/sections/index";
 import { getTestimonials } from "./api/services/index";
 import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
-import { AnimatedOnScroll } from "react-animated-css-onscroll";
+
 
 const About = ({ testimonies }) => {
   return (
     <>
-      <AnimatedOnScroll
-                animationIn="fadeIn"
-                animationInDuration="1000"
-                animationInDelay="100"
-      >
-        <Tooltip />
+      <Tooltip />
       <ScrollToTopButton />
       <TopHeader />
       <BottomHeader />
@@ -48,8 +43,7 @@ const About = ({ testimonies }) => {
       <Newsletter />
       <TopFooter />
       <MiddleFooter />
-      <BottomFooter />
-              </AnimatedOnScroll>
+      <BottomFooter />    
       
     </>
   );

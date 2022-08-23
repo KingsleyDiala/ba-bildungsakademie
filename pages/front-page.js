@@ -5,7 +5,6 @@ import { device } from "../public/breakpoints";
 import Image from "next/image";
 import logo from "../public/assets/logo.png";
 import Link from "next/link";
-import { AnimatedOnScroll } from "react-animated-css-onscroll";
 
 // =================== STYLED COMPONENT ===================
 
@@ -15,8 +14,6 @@ const Hero = styled.div`
   justify-content: center;
   align-items: center;
   width: 100%;
-  & * {
-  }
 
   @media ${device.mobileL} {
     padding: 100px 0;
@@ -184,97 +181,91 @@ const ButtonContainer = styled.div`
 
 const FrontPage = () => {
   return (
-    <AnimatedOnScroll
-      animationIn="fadeIn"
-      animationInDuration="1000"
-      animationInDelay="100"
-    >
-      <Hero>
-        <Container>
-          <TextContainer>
-            <LogoContainer>
-              <Image src={logo} alt="logo" />
-            </LogoContainer>
-            <Title>
-              WILLKOMEN <br /> BEI DER <br /> BA BILDUNGSAKADEMIE
-            </Title>
-            <SubText>
-              Bitte wählen Sie eine Website, die Sie besuchen möchten.
-            </SubText>
-          </TextContainer>
-          <ItemContainer>
-            {/* =============  BA BILDUNGSAKADEMIE ============= */}
-            <Item>
+    <Hero>
+      <Container>
+        <TextContainer>
+          <LogoContainer>
+            <Image src={logo} alt="logo" />
+          </LogoContainer>
+          <Title>
+            WILLKOMEN <br /> BEI DER <br /> BA BILDUNGSAKADEMIE
+          </Title>
+          <SubText>
+            Bitte wählen Sie eine Website, die Sie besuchen möchten.
+          </SubText>
+        </TextContainer>
+        <ItemContainer>
+          {/* =============  BA BILDUNGSAKADEMIE ============= */}
+          <Item>
+            <Link href={"/startseite"}>
+              <ImageContainer>
+                <Image
+                  placeholder="blur"
+                  objectFit="cover"
+                  blurDataURL="/assets/website.png"
+                  layout="fill"
+                  src={"/assets/website.png"}
+                />
+              </ImageContainer>
+            </Link>
+            <ButtonContainer>
               <Link href={"/startseite"}>
-                <ImageContainer>
-                  <Image
-                    placeholder="blur"
-                    objectFit="cover"
-                    blurDataURL="/assets/website.png"
-                    layout="fill"
-                    src={"/assets/website.png"}
-                  />
-                </ImageContainer>
+                <Button
+                  sx={{
+                    width: "100%",
+                    height: "100%",
+                    color: "white",
+                    borderColor: "white",
+                    border: "2px solid",
+                  }}
+                  variant="outlined"
+                >
+                  Bildungsakademie
+                </Button>
               </Link>
-              <ButtonContainer>
-                <Link href={"/startseite"}>
-                  <Button
-                    sx={{
-                      width: "100%",
-                      height: "100%",
-                      color: "white",
-                      borderColor: "white",
-                      border: "2px solid",
-                    }}
-                    variant="outlined"
-                  >
-                    Bildungsakademie
-                  </Button>
-                </Link>
-              </ButtonContainer>
-            </Item>
+            </ButtonContainer>
+          </Item>
 
-            {/* =============  BA FAHRSCHULE ============= */}
-            <Item>
-              <ImageContainer></ImageContainer>
-              <ButtonContainer>
-                <Button
-                  sx={{
-                    width: "100%",
-                    height: "100%",
-                    color: "white",
-                    borderColor: "white",
-                    border: "2px solid",
-                  }}
-                  variant="outlined"
-                >
-                  FAHRSCHULE
-                </Button>
+          {/* =============  BA FAHRSCHULE ============= */}
+          <Item>
+            <ImageContainer></ImageContainer>
+            <ButtonContainer>
+              <ButtonContainer
+                sx={{
+                  width: "100%",
+                  height: "100%",
+                  color: "white",
+                  borderColor: "white",
+                  border: "2px solid",
+                }}
+                variant="outlined"
+              >
+                FAHRSCHULE
               </ButtonContainer>
-            </Item>
+            </ButtonContainer>
+          </Item>
 
-            {/* =============  BA PFLEGE ============= */}
-            <Item>
-              <ImageContainer></ImageContainer>
-              <ButtonContainer>
-                <Button
-                  sx={{
-                    width: "100%",
-                    height: "100%",
-                    color: "white",
-                    borderColor: "white",
-                    border: "2px solid",
-                  }}
-                  variant="outlined"
-                >
-                  PFLEGE
-                </Button>
-              </ButtonContainer>
-            </Item>
-          </ItemContainer>
-        </Container>
-      </Hero>
-    </AnimatedOnScroll>
+          {/* =============  BA PFLEGE ============= */}
+          <Item>
+            <ImageContainer></ImageContainer>
+            <ButtonContainer>
+              <Button
+                sx={{
+                  width: "100%",
+                  height: "100%",
+                  color: "white",
+                  borderColor: "white",
+                  border: "2px solid",
+                }}
+                variant="outlined"
+              >
+                PFLEGE
+              </Button>
+            </ButtonContainer>
+          </Item>
+        </ItemContainer>
+      </Container>
+    </Hero>
   );
 };
 

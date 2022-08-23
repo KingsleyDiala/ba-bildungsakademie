@@ -27,11 +27,11 @@ const TopFooter = () => {
         </QuickLinksContainer>
 
         <CourseContainer>
-          <h5> Neue Kurse </h5>
-          <a href="#"> Deutschkurs </a>
-          <a href="#"> Englischkurs </a>
-          <a href="#"> JobCoaching </a>
-          <a href="#"> Bewerbungstraining </a>
+          <h5> kategorien </h5>
+          <a href="/kategorie/coaching"> Maßnahmen </a>
+          <a href="/kategorie/deutsch">Deutsch</a>
+          <a href="/kategorie/englisch"> Englisch </a>
+          <a href="/kategorie/geschaftlich"> Geschäftlich </a>
         </CourseContainer>
 
         <UsefulLinks>

@@ -31,9 +31,35 @@ const Testimonial = ({ testimonies }) => {
               disableOnInteraction: true,
             }}
             slidesPerView={3}
-            centeredSlides={true}
             spaceBetween={30}
             grabCursor={true}
+            breakpoints={{
+              0: {
+                slidesPerView: 1,
+                spaceBetween: 10,
+                slidesPerGroup: 1,
+              },
+              425: {
+                slidesPerView: 1,
+                spaceBetween: 10,
+                slidesPerGroup: 1,
+              },
+              550: {
+                slidesPerView: 1,
+                spaceBetween: 20,
+                slidesPerGroup: 1,
+              },
+              1000: {
+                slidesPerView: 2,
+                spaceBetween: 2,
+                slidesPerGroup: 2,
+              },
+              1300: {
+                slidesPerView: 3,
+                spaceBetween: 30,
+                slidesPerGroup: 2,
+              },
+            }}
             pagination={{
               clickable: true,
             }}

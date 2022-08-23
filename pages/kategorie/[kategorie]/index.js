@@ -1,5 +1,5 @@
 import React from "react";
-import { AnimatedOnScroll } from "react-animated-css-onscroll";
+
 import {
   TopHeader,
   BottomHeader,
@@ -22,27 +22,21 @@ const Kategorie = ({ categories }) => {
   const courses = categories[0].courses;
   return (
     <>
-      <AnimatedOnScroll
-        animationIn="fadeIn"
-        animationInDuration="1000"
-        animationInDelay="100"
-      >
-        <Tooltip />
-        <ScrollToTopButton />
-        <TopHeader />
-        <BottomHeader />
-        <MobileHeader />
-        <TopBanner
-          image={category.featuredImage.url}
-          text={category.name}
-          alt={category.featuredImage.fileName}
-        />
-        <CourseCatalogue courses={courses} />
-        <Newsletter />
-        <TopFooter />
-        <MiddleFooter />
-        <BottomFooter />
-      </AnimatedOnScroll>
+      <Tooltip />
+      <ScrollToTopButton />
+      <TopHeader />
+      <BottomHeader />
+      <MobileHeader />
+      <TopBanner
+        image={category.featuredImage.url}
+        text={category.name}
+        alt={category.featuredImage.fileName}
+      />
+      <CourseCatalogue courses={courses} />
+      <Newsletter />
+      <TopFooter />
+      <MiddleFooter />
+      <BottomFooter />
     </>
   );
 };

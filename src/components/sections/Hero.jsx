@@ -3,7 +3,7 @@ import styled from "styled-components";
 import Image from "next/image";
 import BtnOutlined from "./Btn_Outlined";
 import { device } from "../../../public/breakpoints";
-import { AnimatedOnScroll } from "react-animated-css-onscroll";
+
 // import swiper React components
 import { Swiper, SwiperSlide } from "swiper/react";
 
@@ -44,39 +44,19 @@ const Hero = () => {
               blurDataURL={"/assets/slider-2.jpg"}
             />
             <TextBox>
-              <AnimatedOnScroll
-                animationIn="fadeInDown"
-                animationInDuration="1000"
-                animationInDelay="100"
-              >
                 <h1>
                   WEITERBILDUNG <br /> <span>BEGINNT HIER</span>
                 </h1>
-              </AnimatedOnScroll>
-
-              <AnimatedOnScroll
-                animationIn="fadeInDown"
-                animationInDuration="1000"
-                animationInDelay="100"
-              >
                 <p>
                   Die BA Bildungsakademie GmbH ist eine Einrichtung, die sich um
                   die fachlichen und kommunikativen Belange von Privat- und
                   Geschäftsleuten kümmert.
                 </p>
-              </AnimatedOnScroll>
-
-              <AnimatedOnScroll
-                animationIn="bounceInUp"
-                animationInDuration="1000"
-                animationInDelay="100"
-              >
                 <BtnOutlined
                   link={"/weiterbildung"}
                   color={"primary"}
                   text={"Mehr Erfahren"}
                 />
-              </AnimatedOnScroll>
             </TextBox>
           </Slide>
         </SwiperSlide>

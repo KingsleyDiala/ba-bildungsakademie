@@ -5,7 +5,6 @@ import "slick-carousel/slick/slick-theme.css";
 // eslint-disable-next-line
 import "swiper/css/bundle";
 import CssBaseline from '@mui/material/CssBaseline';
-import Head from 'next/head';
 
 
 
@@ -27,12 +26,6 @@ function MyApp({ Component, pageProps }) {
   return (
     <ThemeProvider theme={theme}>
       <CssBaseline>
-        <Head>
-          <link
-            rel="stylesheet"
-            href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.5.2/animate.min.css"
-          />
-        </Head>
           <Component {...pageProps} />
         
       </CssBaseline>
