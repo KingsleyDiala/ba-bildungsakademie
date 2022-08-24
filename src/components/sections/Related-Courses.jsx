@@ -57,7 +57,7 @@ const RelatedCourses = ({ relatedCourses }) => {
           pagination={{
             clickable: true,
           }}
-          navigation={true}
+          navigation={false}
           modules={[Pagination, Navigation, FreeMode, Autoplay]}
           className="mySwiper"
         >
