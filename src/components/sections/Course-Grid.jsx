@@ -86,6 +86,7 @@ const CourseGrid = ({ courses }) => {
                   slug={item.slug}
                   id={item.id}
                   categorySlug={item.categories[0].slug}
+                  excerpt={item.excerpt}
                 />
               </SwiperSlide>
             ))}
@@ -118,7 +119,7 @@ const CoursesContainer = styled.section`
 `;
 const Container = styled.div`
   padding: 100px 0;
-  max-width: 1132px;
+  max-width: 1232px;
   width: 80%;
   height: fit-content;
   display: flex;
@@ -168,7 +169,7 @@ const TopContainer = styled.div`
 const MiddleContainer = styled.div`
   padding: 20px 10px;
   width: 100%;
-  height: 700px;
+  height: 780px;
   & .swiper {
     width: 100%;
     height: 100%;

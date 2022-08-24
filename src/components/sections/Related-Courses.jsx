@@ -13,6 +13,7 @@ import "swiper/css/pagination";
 // import required modules
 import { Pagination, Navigation, FreeMode, Autoplay } from "swiper";
 import { getRelatedCourse } from "../../../pages/api/services";
+import { isTypeSystemExtensionNode } from "graphql";
 
 const RelatedCourses = ({ relatedCourses }) => {
 
@@ -72,6 +73,7 @@ const RelatedCourses = ({ relatedCourses }) => {
                 slug={item.slug}
                 id={item.id}
                 categorySlug={item.categories[0].slug}
+                excerpt={item.excerpt}
               />
             </SwiperSlide>
           ))}

@@ -26,7 +26,8 @@ export const getCourses = async () => {
     categories {
       name,
       slug,
-    }
+    },
+    excerpt,
   }
 }
   `
@@ -173,8 +174,9 @@ export const getCategory = async (slug) => {
           url
         }
         courses {
-          courseHeading
-          slug
+          courseHeading,
+          slug,
+          excerpt,
           categories {
             name,
             slug,

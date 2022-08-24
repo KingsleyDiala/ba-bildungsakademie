@@ -13,7 +13,7 @@ const CourseCard = ({
   slug,
   id,
   categorySlug,
-  assert,
+  excerpt,
 }) => {
   return (
     <Item key={index}>
@@ -41,6 +41,9 @@ const CourseCard = ({
             <h6>{title}</h6>
           </a>
         </Link>
+        <Excerpt>
+          <p>{excerpt.slice(0, 50)}...</p>
+        </Excerpt>
       </TextContainer>
     </Item>
   );
@@ -50,7 +53,7 @@ export default CourseCard;
 
 // ==================== STYLED COMPONENTS ====================
 const Item = styled.div`
-  height: 320px;
+  height: 360px;
   width: 270px;
   border-radius: 0.6rem;
   display: flex;
@@ -80,7 +83,7 @@ const Item = styled.div`
 `;
 const ImageContainer = styled.div`
   width: 100% !important;
-  height: 250px !important;
+  height: 50% !important;
   background-color: antiquewhite;
   overflow: hidden;
   position: relative;
@@ -144,16 +147,18 @@ const ImageContainer = styled.div`
 `;
 const TextContainer = styled.div`
   width: 100% !important;
-  height: 130px !important;
-  padding: 20px !important;
+  height: 50% !important;
+  padding: 20px 20px 20px 20px !important;
   text-align: left;
   & h6 {
     margin-top: 0.3rem;
+    margin-bottom: 0.5rem;
     font-weight: 500;
     font-size: 1.1rem;
-    opacity: 0.7;
+    opacity: 0.9;
     cursor: pointer;
     transition: all 0.2s ease-in-out;
+    color: ${({ theme }) => theme.color.secondary2};
     &:active {
       transform: scale(0.8);
     }
@@ -164,8 +169,8 @@ const TextContainer = styled.div`
   & p {
     font-size: 0.9rem;
     font-weight: 400;
-    opacity: 0.7;
-    color: ${({ theme }) => theme.color.secondary2};
+    opacity: 0.6;
+    color: ${({ theme }) => theme.color.secondary};
     cursor: pointer;
     transition: all 0.2s ease-in-out;
     &:active {
@@ -173,6 +178,20 @@ const TextContainer = styled.div`
     }
     &:hover {
       color: ${({ theme }) => theme.color.secondary2};
+    }
+  }
+`;
+const Excerpt = styled.div`
+  & p {
+    color: ${({ theme }) => theme.color.secondary};
+    font-size: .9rem;
+    font-weight: 500;
+    opacity: .6;
+    &:hover {
+      color: ${({ theme }) => theme.color.secondary};
+    }
+    &:active {
+      transform: none;
     }
   }
 `;

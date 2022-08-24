@@ -35,15 +35,16 @@ const CourseCatalogue = ({ courses, itemsPerPage = 12 }) => {
         {currentItems &&
           currentItems.map((item, index) => (
             <CourseCard
-                key={index}
-                title={item.courseHeading}
-                image={item.featuredImage.url}
-                category={item.categories[0].name}
-                alt={item.featuredImage.fileName}
-                index={index}
+              key={index}
+              title={item.courseHeading}
+              image={item.featuredImage.url}
+              category={item.categories[0].name}
+              alt={item.featuredImage.fileName}
+              index={index}
               slug={item.slug}
               id={item.id}
               categorySlug={item.categories[0].slug}
+              excerpt={item.excerpt}
               />
           ))}
       </>

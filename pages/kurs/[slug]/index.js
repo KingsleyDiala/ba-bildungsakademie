@@ -85,7 +85,8 @@ const getCourseDetails = async (slug) => {
         featuredImage(locales: en) {
           fileName
           url
-        }
+        },
+        excerpt
       }
     }
   `;
