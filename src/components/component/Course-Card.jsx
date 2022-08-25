@@ -3,6 +3,7 @@ import styled from "styled-components";
 import Image from "next/image";
 import Link from "next/link";
 import { device } from "../../../public/breakpoints";
+import Rating from "@mui/material/Rating";
 
 const CourseCard = ({
   index,
@@ -41,9 +42,7 @@ const CourseCard = ({
             <h6>{title}</h6>
           </a>
         </Link>
-        <Excerpt>
-          <p>{excerpt.slice(0, 50)}...</p>
-        </Excerpt>
+        <Rating sx={{opacity: .5}} size="small" name="read-only" value={5} readOnly />
       </TextContainer>
     </Item>
   );
@@ -53,7 +52,7 @@ export default CourseCard;
 
 // ==================== STYLED COMPONENTS ====================
 const Item = styled.div`
-  height: 360px;
+  height: 320px;
   width: 270px;
   border-radius: 0.6rem;
   display: flex;
@@ -69,7 +68,7 @@ const Item = styled.div`
   }
   @media ${device.mobileL} {
     min-width: 380px;
-    height: 380px;
+    height: 330px;
     &:hover {
       box-shadow: none;
     }
@@ -83,7 +82,7 @@ const Item = styled.div`
 `;
 const ImageContainer = styled.div`
   width: 100% !important;
-  height: 50% !important;
+  height: 230px !important;
   background-color: antiquewhite;
   overflow: hidden;
   position: relative;
