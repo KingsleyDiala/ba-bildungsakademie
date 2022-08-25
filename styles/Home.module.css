@@ -11,14 +11,11 @@
 }
 
 .body {
-  display: flex;
-  justify-content: center;
-  align-items: center;
   width: 100%;
-  height: 100vh;
-  background: linear-gradient(0deg, #141f5f, #296a88, #74c0bf);
-    background-size: 180% 180%;
-    animation: gradient-animation 20s ease infinite;
+  height: fit-content;
+  margin: 0;
+  box-sizing: border-box;
+  padding: 0;
 }
 
 @media (max-width: 500px) {
