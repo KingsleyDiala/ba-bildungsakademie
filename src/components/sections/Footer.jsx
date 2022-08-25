@@ -9,7 +9,7 @@ import FacebookIcon from "@mui/icons-material/Facebook";
 
 
 const Footer = () => {
-  const year = new Date().getFullYear();
+  let year = new Date().getFullYear();
   return (
     <Section>
       <TopFooter>

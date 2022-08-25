@@ -195,14 +195,17 @@ const Item = styled.div`
   display: flex;
   flex-direction: column;
   row-gap: 1rem;
+  @media ${device.mobileL} {
+    height: 350px;
+  }
 `;
 const ItemContainer = styled.div`
   width: 370px;
   height: 230px;
   border-radius: 10px;
   overflow: hidden;
-  @media ${device.mobileM} {
-    height: 250px;
+  @media ${device.mobileL} {
+    height: 280px;
   }
 `;
 const OverLay = styled.div`
