@@ -1,6 +1,7 @@
 import React from "react";
 import styled from "styled-components";
 import { device } from "../../../public/breakpoints";
+import { Formik, Form, Field, ErrorMessage } from 'formik';
 
 const Newsletter = () => {
   return (
@@ -14,14 +15,40 @@ const Newsletter = () => {
           </p>
         </ContainerLeft>
         <ContainerRight>
-          <form>
-            <input
-              required
-              placeholder="jemandem@beispiel.com"
-              type={"email"}
-            />
-            <Button> Abonnieren </Button>
-          </form>
+          <Formik
+            initialValues={{ email: "" }}
+            validate={(values) => {
+              const errors = {};
+              if (!values) {
+                errors.email = "Required";
+              } else if (
+                !/^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}$/i.test(values.email)
+              ) {
+                errors.email = "Ungültige E-Mail Adresse";
+              }
+              return errors;
+            }}
+            onSubmit={(values, { setSubmitting }) => {
+              // post data to server
+              alert(JSON.stringify(values, null, 2));
+              setSubmitting(false);
+            }}
+          >
+            {({ isSubmitting, dirty, handleReset }) => (
+              <form>
+                <div>
+                  <Field
+                  required
+                  placeholder="jemandem@beispiel.com"
+                  type="email"
+                  name="email"
+                />
+                <ErrorMessage className="error" name="email" component="span" />
+                </div>
+                <Button> Abonnieren </Button>
+              </form>
+            )}
+          </Formik>
         </ContainerRight>
       </Container>
     </Section>
@@ -90,13 +117,26 @@ const ContainerRight = styled.div`
   justify-content: center;
   & form {
     display: flex;
-    column-gap: 1rem;
-    position: relative;
     width: 100%;
     height: fit-content;
+    column-gap: 1rem;
+    align-items: flex-end;
+    & div {
+      display: flex;
+      flex-direction: column-reverse;
+      row-gap: .5rem;
+      position: relative;
+      width: 100%;
+      height: fit-content;
+      & .error {
+        padding-left: 20px;
+        color: red;
+        opacity: 0.7;
+      }
+    }
   }
   & input {
-    width: 80%;
+    width: 100%;
     height: 50px;
     padding: 10px 30px;
     font-size: 1rem;
@@ -116,6 +156,12 @@ const ContainerRight = styled.div`
       outline: none;
     }
   }
+  @media screen and (max-width: 1118px) {
+    & form {
+      flex-direction: column;
+      row-gap: 1rem;
+    }
+  }
   @media ${device.laptop} {
     width: 58%;
   }
@@ -133,6 +179,7 @@ const ContainerRight = styled.div`
   }
 `;
 const Button = styled.button`
+  height: 50px;
   outline: none;
   background-color: ${({ theme }) => theme.color.secondary};
   border: 2px solid ${({ theme }) => theme.color.secondary};
@@ -154,5 +201,11 @@ const Button = styled.button`
   }
   &:active {
     transform: scale(0.8);
+  }
+  @media screen and (max-width: 1118px) {
+    width: 100%;
+  }
+  @media ${device.mobileL} {
+    width: 100%;
   }
 `;

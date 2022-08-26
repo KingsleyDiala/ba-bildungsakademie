@@ -3,32 +3,32 @@ import styled from 'styled-components'
 import { device } from '../../../public/breakpoints'
 import { Divider } from '@mui/material'
 
-const CourseFeatures = () => {
+const CourseFeatures = ({ content }) => {
   return (
     <Container>
       <h6> Kurs-Merkmale </h6>
       <Item>
-        <p> Module </p> <p>3</p>
+        <p> Module </p> <p>{content.module }</p>
       </Item>
       <Divider />
       <Item>
-        <p> UE </p> <p>320</p>
+        <p> UE </p> <p>{ content.ue}</p>
       </Item>
       <Divider />
       <Item>
-        <p> Dauer </p> <p>3 Monate</p>
+        <p> Dauer </p> <p>{content.duration} Wochen</p>
       </Item>
       <Divider />
       <Item>
-        <p> Qualifikationsstufe </p> <p>Keine</p>
+        <p> Qualifikationsstufe </p> <p>{content.qualification}</p>
       </Item>
       <Divider />
       <Item>
-        <p> Sprache </p> <p>Deutsch</p>
+        <p> Sprache </p> <p>{content.language}</p>
       </Item>
       <Divider />
       <Item>
-        <p> Einschätzungen </p> <p>Ja</p>
+        <p> Einschätzungen </p> <p>{content.assessment}</p>
       </Item>
     </Container>
   );

@@ -18,7 +18,9 @@ import { isTypeSystemExtensionNode } from "graphql";
 const RelatedCourses = ({ relatedCourses }) => {
 
   return (
-    <Section>
+    <>
+      {relatedCourses.length === 0 ? null : 
+        <Section>
       <Container>
         <h4>Ähnliche Titel</h4>
         <Swiper
@@ -80,6 +82,10 @@ const RelatedCourses = ({ relatedCourses }) => {
         </Swiper>
       </Container>
     </Section>
+      }
+      
+    </>
+    
   );
 };
 

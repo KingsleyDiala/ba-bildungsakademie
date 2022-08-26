@@ -62,8 +62,9 @@ const Item = styled.div`
   overflow: hidden;
   border: 1px solid rgba(0, 0, 0, 0.1);
   transition: all 0.5s ease-in-out;
+  background-color: rgba(242, 244, 247, .4);
   &:hover {
-    box-shadow: 5px 9px 10px 2px rgba(0, 0, 0, 0.2);
+    box-shadow: 5px 9px 10px 2px rgba(0, 0, 0, 0.1);
     transition: all 0.4s ease;
   }
   @media ${device.mobileL} {
@@ -179,18 +180,7 @@ const TextContainer = styled.div`
       color: ${({ theme }) => theme.color.secondary2};
     }
   }
-`;
-const Excerpt = styled.div`
-  & p {
+  & .css-1rw32go-MuiRating-root {
     color: ${({ theme }) => theme.color.secondary};
-    font-size: .9rem;
-    font-weight: 500;
-    opacity: .6;
-    &:hover {
-      color: ${({ theme }) => theme.color.secondary};
-    }
-    &:active {
-      transform: none;
-    }
   }
 `;

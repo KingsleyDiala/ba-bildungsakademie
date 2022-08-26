@@ -86,7 +86,13 @@ const getCourseDetails = async (slug) => {
           fileName
           url
         },
-        excerpt
+        excerpt,
+        module,
+        ue,
+        duration,
+        language,
+        assessment,
+        qualification,
       }
     }
   `;

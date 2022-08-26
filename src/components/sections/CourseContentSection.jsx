@@ -40,7 +40,7 @@ const CourseContentSection = ({ content }) => {
           </TextContainer>
         </ContentContainer>
         <WidgetContainer>
-          <CourseFeatures />
+          <CourseFeatures content={content} />
           <CallToAction />
         </WidgetContainer>
       </Container>
