@@ -90,7 +90,7 @@ const Container = styled.div`
     
   }
   @media ${device.mobileL} {
-    width: 90%;
+    width: 93%;
   }
 `;
 const Box = styled.div`

@@ -137,7 +137,7 @@ const Container = styled.div`
     padding-top: 50px;
   }
   @media ${device.mobileL} {
-    width: 90%;
+    width: 93%;
   }
 `;
 const Box = styled.div`

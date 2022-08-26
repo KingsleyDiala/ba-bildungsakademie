@@ -24,6 +24,7 @@ const Section = styled.section`
   display: flex;
   justify-content: center;
   align-items: center;
+  overflow: hidden;
 `;
 const Container = styled.div`
   width: 65%;
@@ -65,6 +66,6 @@ const Container = styled.div`
     padding-top: 50px;
   }
   @media ${device.mobileL} {
-    width: 90%;
+    width: 93%;
   }
 `;
