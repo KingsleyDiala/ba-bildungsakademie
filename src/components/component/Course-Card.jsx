@@ -74,6 +74,9 @@ const Item = styled.div`
       box-shadow: none;
     }
   }
+  @media ${device.mobileL} {
+    min-width: 95%;
+  }
   @media ${device.mobileM} {
     min-width: 320px;
   }
@@ -144,6 +147,9 @@ const ImageContainer = styled.div`
       transition: all 0.5s ease-in-out;
     }
   }
+  @media ${device.mobileL} {
+    height: 260px !important;
+  }
 `;
 const TextContainer = styled.div`
   width: 100% !important;
@@ -182,5 +188,8 @@ const TextContainer = styled.div`
   }
   & .css-1rw32go-MuiRating-root {
     color: ${({ theme }) => theme.color.secondary};
+  }
+  @media ${device.mobileL} {
+    height: auto !important;
   }
 `;
