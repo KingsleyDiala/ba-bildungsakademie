@@ -249,7 +249,12 @@ const Header = styled.section`
   background-color: ${({ theme }) => theme.color.primary};
   margin-top: 40px;
   z-index: 10;
+  box-shadow: 0px 5px 20px 10px rgba(0, 0, 0, .2);
 
+  @media screen and (max-width: 1261px) {
+    height: fit-content;
+    padding: 10px 0;
+  }
   @media ${device.tablet} {
     display: none;
   }
@@ -261,6 +266,9 @@ const Container = styled.section`
   display: flex;
   align-items: center;
   justify-content: space-between;
+  @media screen and (max-width: 1261px) {
+    width: 90%;
+  }
 `;
 const LogoContainer = styled.section`
   display: flex;
@@ -300,6 +308,8 @@ const NavContainer = styled.section`
     justify-content: center;
     column-gap: 2rem;
     list-style: none;
+    flex-wrap: wrap;
+    row-gap: 1rem;
   }
   & .megaMenu {
     display: none;

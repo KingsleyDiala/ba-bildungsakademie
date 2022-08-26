@@ -61,7 +61,8 @@ const Section = styled.header`
   height: 80px;
   position: fixed;
   z-index: 10;
-  background-color: ${({theme}) => theme.color.primary };
+  background-color: ${({ theme }) => theme.color.primary};
+  box-shadow: 0px 5px 20px 10px rgba(0, 0, 0, 0.2);
   @media screen and (max-width: 424px) {
     height: fit-content;
   }

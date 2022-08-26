@@ -24,6 +24,7 @@ const Header = styled.section`
   background-color: ${({ theme }) => theme.color.secondary};
   z-index: 10;
   position: fixed;
+  box-shadow: 0px 5px 20px 10px rgba(0, 0, 0, 0.4);
   @media ${device.tablet} {
     display: block;
   }
