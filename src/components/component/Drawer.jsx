@@ -6,6 +6,14 @@ import Divider from "@mui/material/Divider";
 import styled from "styled-components";
 import { UilBars, UilAngleDown } from "@iconscout/react-unicons";
 import Link from "next/link";
+import PhoneIcon from "@mui/icons-material/Phone";
+import LocationOnIcon from "@mui/icons-material/LocationOn";
+import MailIcon from "@mui/icons-material/Mail";
+import WhatsAppIcon from "@mui/icons-material/WhatsApp";
+import InstagramIcon from "@mui/icons-material/Instagram";
+import LinkedInIcon from "@mui/icons-material/LinkedIn";
+import FacebookIcon from "@mui/icons-material/Facebook";
+
 import {
   UilEstate,
   UilCell,
@@ -74,7 +82,9 @@ export default function Drawer() {
       <LinkContainer className="linkContainer">
         <UilBookAlt className="icon" />
         <Link href={"/kurse"}>
-          <div><p>KURS</p> <UilAngleDown className='arrowDown' /></div>
+          <div>
+            <p>KURS</p> <UilAngleDown className="arrowDown" />
+          </div>
         </Link>
       </LinkContainer>
 
@@ -90,10 +100,38 @@ export default function Drawer() {
 
       <LinkContainer className="linkContainer">
         <UilEllipsisH className="icon" />
-        <Link href={"/startseite"}><div>
-          <p>MEHR</p> <UilAngleDown className='arrowDown' />
-        </div></Link>
+        <Link href={"/startseite"}>
+          <div>
+            <p>MEHR</p> <UilAngleDown className="arrowDown" />
+          </div>
+        </Link>
       </LinkContainer>
+      <Contact>
+        <a href="tel:0361/78988101">
+          <PhoneIcon className="icon" /> <p>0361/78988101</p>
+        </a>
+        <a href="mailto:service@ba-bildungsakademie.de">
+          <MailIcon className="icon" /> <p>service@ba-bildungsakademie.de</p>
+        </a>
+        <a>
+          <LocationOnIcon className="icon" />{" "}
+          <p>Stotternheimer str. 7, 99086 Erfurt</p>
+        </a>
+        <Social>
+          <Link href={"#"}>
+            <WhatsAppIcon />
+          </Link>
+          <Link href={"#"}>
+            <InstagramIcon />
+          </Link>
+          <Link href={"#"}>
+            <LinkedInIcon />
+          </Link>
+          <Link href={"#"}>
+            <FacebookIcon />
+          </Link>
+        </Social>
+      </Contact>
     </Box>
   );
 
@@ -141,7 +179,7 @@ const LinkContainer = styled.div`
     transform: scale(0.7);
   }
   & .icon {
-    width: 30px;
+    width: 33px;
     height: 30px;
     background-color: ${({ theme }) => theme.color.secondary};
     border-radius: 50%;
@@ -167,5 +205,40 @@ const LinkContainer = styled.div`
     & .arrowDown {
       position: relative;
     }
+  }
+`;
+const Contact = styled.div`
+  margin-top: 30%;
+  font-size: 0.9;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  row-gap: .5rem;
+  & a {
+    display: flex;
+    column-gap: 0.8rem;
+    align-items: center;
+  }
+  & .icon {
+    width: 30px;
+    height: 30px;
+    color: white;
+    background-color: ${({ theme }) => theme.color.secondary};
+    padding: 5px;
+    border-radius: 5px;
+  }
+`;
+const Social = styled.div`
+  margin-top: 1rem;
+  display: flex;
+  align-items: center;
+  column-gap: 1.5rem;
+  & * {
+    color: white;
+    background-color: ${({ theme }) => theme.color.secondary };
+    padding: 5px;
+    border-radius: 5px;
+    width: 30px;
+    height: 30px;
   }
 `;
