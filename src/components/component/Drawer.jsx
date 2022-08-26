@@ -65,7 +65,7 @@ export default function Drawer() {
         <Image
           width={150}
           height={150}
-          src={"/assets/logo2.png"}
+          src={"/assets/Logo2.jpg"}
           objectFit="cover"
         />
       </div>
