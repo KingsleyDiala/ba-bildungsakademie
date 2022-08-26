@@ -8,7 +8,7 @@ const MobileHeader = () => {
   return (
     <Header>
       <Container>
-        <Image src={"/assets/logo1.jpg"} height={45} width={160} />
+        <Image placeholder="blur" blurDataURL="/assets/logo1.jpg" src={"/assets/logo1.jpg"} height={45} width={140} />
         <Drawer />
       </Container>
     </Header>

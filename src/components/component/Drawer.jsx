@@ -63,10 +63,12 @@ export default function Drawer() {
         className="img"
       >
         <Image
-          width={150}
-          height={150}
+          width={180}
+          height={160}
           src={"/assets/Logo2.jpg"}
           objectFit="cover"
+          blurDataURL="/assets/Logo2.jpg"
+          placeholder="blur"
         />
       </div>
       <LinkContainer className="linkContainer">
@@ -216,12 +218,12 @@ const Contact = styled.div`
   row-gap: .5rem;
   & a {
     display: flex;
-    column-gap: 0.8rem;
+    column-gap: 0.5rem;
     align-items: center;
   }
   & .icon {
-    width: 30px;
-    height: 30px;
+    width: 35px;
+    height: 35px;
     color: white;
     background-color: ${({ theme }) => theme.color.secondary};
     padding: 5px;
@@ -238,7 +240,7 @@ const Social = styled.div`
     background-color: ${({ theme }) => theme.color.secondary };
     padding: 5px;
     border-radius: 5px;
-    width: 30px;
-    height: 30px;
+    width: 35px;
+    height: 35px;
   }
 `;

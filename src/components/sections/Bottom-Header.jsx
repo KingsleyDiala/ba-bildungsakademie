@@ -28,7 +28,7 @@ const BottomHeader = () => {
       <Container>
         <LogoContainer>
           <Link href={"/startseite"}>
-            <img src="/assets/logo1.jpg" alt="logo" />
+            <Image width='200' height={'60'} src="/assets/logo1.jpg" alt="logo" />
           </Link>
         </LogoContainer>
 
