@@ -10,7 +10,9 @@ const TopFooter = () => {
         <ContactContainer>
           <h5> KONTAKT </h5>
           <p>
-            Stotternheimer str. 7, 99086 <br /> Erfurt Thüringen Germany
+            <a target={'_blank'} href="https://www.google.co.uk/maps/dir/50.8443316,10.9417014/ba+bildungsakademie+gmbh/@50.9398643,10.8294348,11z/data=!3m1!4b1!4m9!4m8!1m1!4e1!1m5!1m1!1s0x47a46d6350e2b001:0x2088472a8c05365c!2m2!1d11.0326089!2d51.0076065">
+              Stotternheimer str. 7, 99086 <br /> Erfurt Thüringen Germany
+            </a>
           </p>
           <a href="tel:+(+49-160%20944%20820%2049"> 0361/78988101 </a>
           <a href="mailto:service@ba-bildungsakademie.de">
