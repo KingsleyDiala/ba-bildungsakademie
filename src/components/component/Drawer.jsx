@@ -82,12 +82,12 @@ export default function Drawer() {
       </LinkContainer>
 
       <LinkContainer className="linkContainer">
-        <UilBookAlt className="icon" />
-        <Link href={"/kurse"}>
-          <div>
+        <Content>
+          <UilBookAlt className="icon" />
+          <div className="flex">
             <p>KURS</p> <UilAngleDown className="arrowDown" />
           </div>
-        </Link>
+        </Content>
       </LinkContainer>
 
       <LinkContainer className="linkContainer">
@@ -116,8 +116,10 @@ export default function Drawer() {
           <MailIcon className="icon" /> <p>service@ba-bildungsakademie.de</p>
         </a>
         <a
-          rel="noopener"
-          target={'_blank'} href="https://www.google.co.uk/maps/dir/50.8443316,10.9417014/ba+bildungsakademie+gmbh/@50.9398643,10.8294348,11z/data=!3m1!4b1!4m9!4m8!1m1!4e1!1m5!1m1!1s0x47a46d6350e2b001:0x2088472a8c05365c!2m2!1d11.0326089!2d51.0076065">
+          rel=""
+          target={"_blank"}
+          href="https://www.google.co.uk/maps/dir/50.8443316,10.9417014/ba+bildungsakademie+gmbh/@50.9398643,10.8294348,11z/data=!3m1!4b1!4m9!4m8!1m1!4e1!1m5!1m1!1s0x47a46d6350e2b001:0x2088472a8c05365c!2m2!1d11.0326089!2d51.0076065"
+        >
           <LocationOnIcon className="icon" />
           <p>Stotternheimer str. 7, 99086 Erfurt</p>
         </a>
@@ -210,6 +212,29 @@ const LinkContainer = styled.div`
       position: relative;
     }
   }
+  & .dropdownContainer {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    & .dropdown {
+      position: relative;
+      background-color: ${({ theme }) => theme.color.accent2};
+    }
+    & .dropdown li {
+      list-style: none;
+    }
+  }
+`;
+const Content = styled.div`
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  &.flex {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: relative;
+  }
 `;
 const Contact = styled.div`
   margin-top: 30%;
@@ -217,7 +242,7 @@ const Contact = styled.div`
   position: relative;
   display: flex;
   flex-direction: column;
-  row-gap: .5rem;
+  row-gap: 0.5rem;
   & a {
     display: flex;
     column-gap: 0.5rem;
@@ -239,7 +264,7 @@ const Social = styled.div`
   column-gap: 1.5rem;
   & * {
     color: white;
-    background-color: ${({ theme }) => theme.color.secondary };
+    background-color: ${({ theme }) => theme.color.secondary};
     padding: 5px;
     border-radius: 5px;
     width: 35px;
