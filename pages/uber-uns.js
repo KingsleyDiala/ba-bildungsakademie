@@ -13,7 +13,7 @@ import {
   Details,
   DetailBoxes,
   CallToAction2,
-  Testimonial,
+  Testimonial2,
   TopBanner,
 } from "../src/components/sections/index";
 import { getTestimonials } from "./api/services/index";
@@ -39,7 +39,7 @@ const About = ({ testimonies }) => {
       <CallToAction2 />
       <Benefits />
       <OurMethod />
-      <Testimonial testimonies={testimonies.testimonies} />
+      <Testimonial2 testimonies={testimonies.testimonies} />
       <Newsletter />
       <TopFooter />
       <MiddleFooter />

@@ -30,7 +30,7 @@ const Testimonial2 = ({ testimonies }) => {
               slideGap="xl"
               breakpoints={[
                 { maxWidth: "md", slideSize: "50%", slideGap:'xs' },
-                { maxWidth: "xs", slideSize: "90%", slideGap: 0 },
+                { maxWidth: "xs", slideSize: "92%", slideGap: 0 },
               ]}
               withControls={false}
               loop
