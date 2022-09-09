@@ -4,10 +4,12 @@ import {
   BottomHeader,
   Hero,
   CourseGrid,
+  CourseGrid2,
   AboutSection,
   OurMethod,
   Benefits,
   Testimonial,
+  Testimonial2,
   ContactSection,
   CallToAction,
   CallToAction2,
@@ -23,13 +25,27 @@ import {
   Tooltip,
   ScrollToTopButton,
 } from "../src/components/component/index";
-
+import Head from "next/head";
 import { useRouter } from "next/router";
 
 const Home = ({ courses, testimonies }) => {
   const router = useRouter();
   return (
     <>
+      <Head>
+        <title>Startseite || BA Bildungsakademie</title>
+        <link
+          rel="stylesheet"
+          type="text/css"
+          charset="UTF-8"
+          href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick.min.css"
+        />
+        <link
+          rel="stylesheet"
+          type="text/css"
+          href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick-theme.min.css"
+        />
+      </Head>
       <Tooltip />
       <ScrollToTopButton />
       <MobileHeader />
@@ -37,12 +53,12 @@ const Home = ({ courses, testimonies }) => {
       <BottomHeader />
       <HeroMobile />
       <Hero />
-      <CourseGrid courses={courses.courses} />
+      <CourseGrid2 courses={courses.courses} />
       <AboutSection />
       <OurMethod />
       <Benefits />
       <CallToAction2 />
-      <Testimonial testimonies={testimonies.testimonies} />
+      <Testimonial2 testimonies={testimonies.testimonies} />
       <ContactSection />
       {/* <CallToAction /> */}
       <Newsletter />

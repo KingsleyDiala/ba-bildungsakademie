@@ -17,9 +17,9 @@ const CourseCard = ({
   excerpt,
 }) => {
   return (
-    <Item key={index}>
+    <Item className="CourseCardContainer" key={index}>
       <Link href={"/kurs/[slug]"} as={`/kurs/${slug}`}>
-        <ImageContainer className="item">
+        <ImageContainer className="item ImageContainer">
           <div className="overlay"></div>
           <Image
             priority="true"
@@ -33,7 +33,7 @@ const CourseCard = ({
           />
         </ImageContainer>
       </Link>
-      <TextContainer>
+      <TextContainer className="CourseCardTextContainer">
         <Link href={"/kategorie/[kategorie]"} as={`/kategorie/${categorySlug}`}>
           <p>{category}</p>
         </Link>

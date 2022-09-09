@@ -17,7 +17,6 @@ const FrontPage = () => {
   return (
     <>
       <Header />
-      <NestedHero />
       <Websites />
       <Footer />
     </>

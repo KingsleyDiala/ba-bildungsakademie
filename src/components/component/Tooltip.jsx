@@ -9,9 +9,54 @@ import Link from 'next/link';
 
 
 const actions = [
-  { icon: <Link href={'/startseite'}><SchoolOutlinedIcon sx={{ opacity: '.8', color: '#00062D', padding: '5px', height: '35px', width: '35px' }} /></Link>, name: 'Bildungsakademie' },
-  { icon: <DirectionsCarFilledOutlinedIcon sx={{ opacity: '.8', color: '#00062D', padding: '5px', height: '35px', width: '35px' }} />, name: 'Fahrschule' },
-  { icon: <BloodtypeOutlinedIcon sx={{ opacity: '.8', color: '#00062D', padding: '5px', height: '35px', width: '35px' }} />, name: 'Pflege' },
+  {
+    icon: (
+      <Link href={"/startseite"}>
+        <SchoolOutlinedIcon
+          sx={{
+            opacity: ".8",
+            color: "#00062D",
+            padding: "5px",
+            height: "35px",
+            width: "35px",
+          }}
+        />
+      </Link>
+    ),
+    name: "Bildungsakademie",
+  },
+  {
+    icon: (
+      <Link href={"https://www.ba-fahrschule.de"}>
+        <DirectionsCarFilledOutlinedIcon
+          sx={{
+            opacity: ".8",
+            color: "#00062D",
+            padding: "5px",
+            height: "35px",
+            width: "35px",
+          }}
+        />
+      </Link>
+    ),
+    name: "Fahrschule",
+  },
+  {
+    icon: (
+      <Link href={'https://www.ba-pflege.de'}>
+        <BloodtypeOutlinedIcon
+          sx={{
+            opacity: ".8",
+            color: "#00062D",
+            padding: "5px",
+            height: "35px",
+            width: "35px",
+          }}
+        />
+      </Link>
+    ),
+    name: "Pflege",
+  },
 ];
 
 export default function Tooltip() {
