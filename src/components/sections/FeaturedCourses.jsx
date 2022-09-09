@@ -4,6 +4,8 @@ import styled from 'styled-components';
 import FeaturedCard from '../component/Featured_Card';
 import Autoplay from "embla-carousel-autoplay";
 import { Carousel } from "@mantine/carousel";
+import ArrowBackIcon from "@mui/icons-material/ArrowBack";
+import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
 
 const FeaturedCourses = ({ courses }) => {
   const autoplay = useRef(Autoplay({ delay: 3000 }));
@@ -28,6 +30,8 @@ const FeaturedCourses = ({ courses }) => {
           ]}
           loop
           align="start"
+          nextControlIcon={<ArrowForwardIcon size={16} />}
+          previousControlIcon={<ArrowBackIcon size={16} />}
         >
           {courses.map((item, index) => (
             <Carousel.Slide key={index}>
