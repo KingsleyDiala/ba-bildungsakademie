@@ -30,8 +30,8 @@ const FeaturedCourses = ({ courses }) => {
           align="start"
         >
           {courses.map((item, index) => (
-            <Carousel.Slide>
-              <FeaturedCard course={item} key={index} />
+            <Carousel.Slide key={index}>
+              <FeaturedCard course={item} />
             </Carousel.Slide>
           ))}
         </Carousel>
