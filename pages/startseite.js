@@ -13,6 +13,7 @@ import {
   ContactSection,
   CallToAction,
   CallToAction2,
+  FeaturedCourses,
   Newsletter,
   TopFooter,
   MiddleFooter,
@@ -20,7 +21,7 @@ import {
   MobileHeader,
   HeroMobile,
 } from "../src/components/sections/index";
-import { getCourses, getTestimonials } from "./api/services/index";
+import { getCourses, getFeaturedCourses, getTestimonials } from "./api/services/index";
 import {
   Tooltip,
   ScrollToTopButton,
@@ -28,7 +29,7 @@ import {
 import Head from "next/head";
 import { useRouter } from "next/router";
 
-const Home = ({ courses, testimonies }) => {
+const Home = ({ courses, testimonies, featuredCourses }) => {
   const router = useRouter();
   return (
     <>
@@ -53,6 +54,7 @@ const Home = ({ courses, testimonies }) => {
       <BottomHeader />
       <HeroMobile />
       <Hero />
+      <FeaturedCourses courses={featuredCourses.courses} />
       <CourseGrid2 courses={courses.courses} />
       <AboutSection />
       <OurMethod />
@@ -74,11 +76,13 @@ export default Home;
 export async function getStaticProps() {
   const courses = (await getCourses()) || [];
   const testimonies = (await getTestimonials()) || [];
+  const featuredCourses = (await getFeaturedCourses()) || [];
 
   return {
     props: {
       courses: courses,
       testimonies: testimonies,
+      featuredCourses: featuredCourses,
     },
     revalidate: 1,
   };

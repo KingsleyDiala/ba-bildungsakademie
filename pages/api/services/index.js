@@ -35,6 +35,40 @@ export const getCourses = async () => {
   const data = await graphQLClient.request(query);
   
   return data;
+
+
+}
+// ============ FETCHING FEATURED COURSES ==============
+export const getFeaturedCourses = async () => {
+  const endpoint = process.env.ENDPOINT;
+  const graphQLClient = new GraphQLClient(endpoint, {
+    Header: {
+      authorization : process.env.GRAPH_CMS_TOKEN,
+    },
+  })
+
+
+  const query = gql`
+    query {
+      courses(locales: de_DE, where: { featured: true }) {
+        courseHeading
+        slug
+        excerpt
+        categories {
+          id
+          name
+        }
+        featuredImage(locales: en) {
+          url
+          fileName
+        }
+      }
+    }
+  `;
+
+  const data = await graphQLClient.request(query);
+  
+  return data;
 }
 
 

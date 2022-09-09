@@ -249,7 +249,7 @@ const Header = styled.section`
   background-color: ${({ theme }) => theme.color.primary};
   margin-top: 40px;
   z-index: 10;
-  box-shadow: 0px 5px 20px 10px rgba(0, 0, 0, .2);
+  box-shadow: 0px 5px 20px 5px rgba(0, 0, 0, .2);
 
   @media screen and (max-width: 1261px) {
     height: fit-content;

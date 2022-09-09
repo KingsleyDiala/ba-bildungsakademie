@@ -1,0 +1,81 @@
+import React, { useRef } from 'react'
+import { device } from '../../../public/breakpoints';
+import styled from 'styled-components';
+import FeaturedCard from '../component/Featured_Card';
+import Autoplay from "embla-carousel-autoplay";
+import { Carousel } from "@mantine/carousel";
+
+const FeaturedCourses = ({ courses }) => {
+  const autoplay = useRef(Autoplay({ delay: 3000 }));
+  return (
+    <Section>
+      <h3> Unsere Trendkurse</h3>
+      <Container>
+        <Carousel
+          style={{ padding: 20, paddingBottom: 40 }}
+          withIndicators
+          height={"auto"}
+          slideSize="33.333333%"
+          controlSize={45}
+          slideGap="md"
+          controlsOffset={30}
+          plugins={[autoplay.current]}
+          onMouseEnter={autoplay.current.stop}
+          onMouseLeave={autoplay.current.reset}
+          breakpoints={[
+            { maxWidth: "md", slideSize: "50%" },
+            { maxWidth: "sm", slideSize: "100%", slideGap: "md" },
+          ]}
+          loop
+          align="start"
+        >
+          {courses.map((item, index) => (
+            <Carousel.Slide>
+              <FeaturedCard course={item} key={index} />
+            </Carousel.Slide>
+          ))}
+        </Carousel>
+      </Container>
+    </Section>
+  );
+}
+
+export default FeaturedCourses;
+
+
+
+
+
+// ======================== STYLED COMPONENTS =================
+const Section = styled.section`
+  width: 100%;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  top: 130px;
+  & h3 {
+    margin: 0;
+    margin-top: 100px;
+    margin-bottom: 20px;
+    opacity: 0.8;
+  }
+`;
+const Container = styled.div`
+  max-width: 1232px;
+  height: fit-content;
+  width: 80%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  column-gap: 2rem;
+  transition: all .4s ease;
+  @media ${device.laptop} {
+    width: 90%;
+  }
+  @media ${device.mobileL} {
+    width: 95%;
+  }
+`;
