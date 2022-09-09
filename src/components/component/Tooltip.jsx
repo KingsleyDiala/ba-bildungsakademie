@@ -27,7 +27,7 @@ const actions = [
   },
   {
     icon: (
-      <Link href={"https://www.ba-fahrschule.de"}>
+      <Link target={'_blank'} href={"https://www.ba-fahrschule.de"}>
         <DirectionsCarFilledOutlinedIcon
           sx={{
             opacity: ".8",
@@ -43,7 +43,7 @@ const actions = [
   },
   {
     icon: (
-      <Link href={'https://www.ba-pflege.de'}>
+      <Link target={"_blank"} href={'https://www.ba-pflege.de'}>
         <BloodtypeOutlinedIcon
           sx={{
             opacity: ".8",
