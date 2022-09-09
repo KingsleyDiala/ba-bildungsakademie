@@ -75,6 +75,9 @@ const CoursesContainer = styled.section`
   @media ${device.tablet} {
     top: 97px !important;
   }
+  @media ${device.mobileL} {
+    top: 0px !important;
+  }
 `;
 const Container = styled.div`
   padding: 100px 0;
@@ -96,6 +99,7 @@ const Container = styled.div`
   }
   @media ${device.mobileL} {
     row-gap: 2rem;
+    padding-bottom: 20px;
   }
 `;
 const TopContainer = styled.div`
@@ -134,41 +138,6 @@ const MiddleContainer = styled.div`
   padding: 10px 0;
   width: 100%;
   height: fit-content;
-  & .swiper {
-    width: 100%;
-    height: 100%;
-    margin-left: auto;
-    margin-right: auto;
-    overflow: visible !important;
-  }
-  & .swiper-slide {
-    text-align: center;
-    font-size: 18px;
-    background: #fff;
-    height: calc((100% - 30px) / 2) !important;
-    padding-bottom: 100px;
-    width: fit-content !important;
-
-    /* Center slide text vertically */
-    display: -webkit-box;
-    display: -ms-flexbox;
-    display: -webkit-flex;
-    display: flex;
-    -webkit-box-pack: center;
-    -ms-flex-pack: center;
-    -webkit-justify-content: center;
-    justify-content: center;
-    -webkit-box-align: center;
-    -ms-flex-align: center;
-    -webkit-align-items: center;
-    align-items: center;
-  }
-  @media ${device.mobileL} {
-    height: 900px;
-  }
-  & .swiper-slide {
-    padding-bottom: 30px;
-  }
 `;
 
 const BottomContainer = styled.div``;

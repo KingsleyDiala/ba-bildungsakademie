@@ -15,12 +15,13 @@ import {
   CallToAction2,
   Testimonial2,
   TopBanner,
+  FeaturedCourses,
 } from "../src/components/sections/index";
-import { getTestimonials } from "./api/services/index";
+import { getFeaturedCourses, getTestimonials } from "./api/services/index";
 import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
 
 
-const About = ({ testimonies }) => {
+const About = ({ testimonies, courses }) => {
   return (
     <>
       <Tooltip />
@@ -37,6 +38,7 @@ const About = ({ testimonies }) => {
       <AboutSection />
       <DetailBoxes />
       <CallToAction2 />
+      <FeaturedCourses courses={courses.courses} />
       <Benefits />
       <OurMethod />
       <Testimonial2 testimonies={testimonies.testimonies} />
@@ -55,8 +57,12 @@ export default About;
 
 export const getStaticProps = async () => {
   const testimonies = (await getTestimonials()) || [];
+  const featuredCourses = (await getFeaturedCourses()) || [];
 
   return {
-    props: { testimonies },
+    props: {
+      testimonies: testimonies,
+      courses: featuredCourses,
+    },
   };
 };

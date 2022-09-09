@@ -66,6 +66,18 @@ const Section = styled.section`
     margin-bottom: 20px;
     opacity: 0.8;
   }
+  @media ${device.tablet} {
+    top: 0;
+    & h3 {
+      margin-top: 100px;
+    }
+  }
+  @media ${device.mobileL} {
+    & h3 {
+      margin-top: 50px;
+      font-size: 1.7rem;
+    }
+  }
 `;
 const Container = styled.div`
   max-width: 1232px;
