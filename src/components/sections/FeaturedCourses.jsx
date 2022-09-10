@@ -9,6 +9,7 @@ import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
 
 const FeaturedCourses = ({ courses }) => {
   const autoplay = useRef(Autoplay({ delay: 3000 }));
+  
   return (
     <Section>
       <h3> Unsere Trendkurse</h3>

@@ -23,7 +23,8 @@ const RelatedCourses = ({ relatedCourses }) => {
         <Section>
       <Container>
         <h4>Ähnliche Titel</h4>
-        <Swiper
+            <Swiper
+              style={{ paddingLeft: 20, paddingRight: 20}}
           breakpoints={{
             0: {
               slidesPerView: 1,
