@@ -1,48 +1,78 @@
-import React from 'react'
-import styled from 'styled-components';
-import { device } from '../../../public/breakpoints';
-import Accordion from '@mui/material/Accordion';
-import AccordionSummary from '@mui/material/AccordionSummary';
-import AccordionDetails from '@mui/material/AccordionDetails';
-import Typography from '@mui/material/Typography';
-import { UilAngleDown } from '@iconscout/react-unicons'
+import React from "react";
+import styled from "styled-components";
+import { device } from "../../../public/breakpoints";
+import { UilAngleDown } from "@iconscout/react-unicons";
+import { Accordion, createStyles } from "@mantine/core";
 
 const FAQSection = ({ faqs }) => {
+  const useStyles = createStyles((theme) => ({
+    root: {
+      backgroundColor:
+        theme.colorScheme === "dark"
+          ? theme.colors.dark[6]
+          : theme.colors.gray[0],
+      borderRadius: theme.radius.sm,
+    },
+
+    item: {
+      backgroundColor:
+        theme.colorScheme === "dark"
+          ? theme.colors.dark[6]
+          : theme.colors.gray[0],
+      border: "1px solid transparent",
+      position: "relative",
+      zIndex: 0,
+      transition: "transform 150ms ease",
+
+      "&[data-active]": {
+        transform: "scale(1.03)",
+        backgroundColor:
+          theme.colorScheme === "dark" ? theme.colors.dark[7] : theme.white,
+        boxShadow: theme.shadows.md,
+        borderColor:
+          theme.colorScheme === "dark"
+            ? theme.colors.dark[4]
+            : theme.colors.gray[2],
+        borderRadius: theme.radius.md,
+        zIndex: 1,
+      },
+    },
+
+    chevron: {
+      "&[data-rotate]": {
+        transform: "rotate(-90deg)",
+      },
+    },
+  }));
+
+  const { classes } = useStyles();
+
   return (
     <Section>
       <Container>
         <h4> Einige der am häufigsten gestellten Fragen </h4>
-        {
-          faqs.map((item, index) => (
-            <Accordion
-              className='box'
-              key={index}
-            >
-              
-              <AccordionSummary
-                className='question'
-          expandIcon={<UilAngleDown className='angleDown' />}
-          aria-controls="panel1a-content"
-          id="panel1a-header"
+        <Accordion
+          sx={{ maxWidth: 1232, paddingLeft: 20, paddingRight: 20 }}
+          variant="filled"
+          defaultValue="customization"
+          classNames={classes}
+          className={classes.root}
         >
-                <Typography > {item.question} </Typography>
-        </AccordionSummary>
-        <AccordionDetails>
-          <Typography>
-                  {item.answer.text === null ? 'nothing yet' : item.answer.text }
-          </Typography>
-        </AccordionDetails>
-      </Accordion>
-          ))
-        }
+          {faqs.map((item, index) => (
+            <Accordion.Item key={index} sx={{ borderTop: '1px solid rgba(0, 0, 0, .1)'}} value={`${index}`}>
+              <Accordion.Control>{ item.question }</Accordion.Control>
+              <Accordion.Panel>
+                {item.answer.text}
+              </Accordion.Panel>
+            </Accordion.Item>
+          ))}
+        </Accordion>
       </Container>
     </Section>
-  )
-}
+  );
+};
 
 export default FAQSection;
-
-
 
 // ====================  STYLED COMPONENTS ===================
 const Section = styled.section`
