@@ -42,11 +42,11 @@ const Container = styled.div`
       transform: scale(1.1);
     }
   }
-  @media ${device.laptopM} {
-    width: 100%;
+  @media screen and (max-width: 980px) {
+    width: 45%;
   }
   @media ${device.tablet} {
-    width: 50%;
+    width: 45%;
     &:hover {
       img {
         transform: none;

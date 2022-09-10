@@ -62,7 +62,7 @@ const Home = ({ courses, testimonies, featuredCourses }) => {
       <CallToAction2 />
       <Testimonial2 testimonies={testimonies.testimonies} />
       <ContactSection />
-      <CallToAction />
+      {/* <CallToAction /> */}
       <Newsletter />
       <TopFooter />
       <MiddleFooter />

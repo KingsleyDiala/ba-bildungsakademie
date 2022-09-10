@@ -4,7 +4,7 @@ import { device } from "../../../public/breakpoints";
 import Image from "next/image";
 import ClassIcon from "@mui/icons-material/Class";
 import { RichText } from "@graphcms/rich-text-react-renderer";
-import { CallToAction, CourseFeatures } from "../widgets";
+import { CallToAction, CourseFeatures, RegisterCTA } from "../widgets";
 import Link from "next/link";
 
 const CourseContentSection = ({ content }) => {
@@ -41,6 +41,7 @@ const CourseContentSection = ({ content }) => {
         </ContentContainer>
         <WidgetContainer>
           <CourseFeatures content={content} />
+          <RegisterCTA />
           <CallToAction />
         </WidgetContainer>
       </Container>
@@ -71,11 +72,11 @@ const Container = styled.div`
   display: flex;
   column-gap: 3rem;
   justify-content: center;
-  @media ${device.laptop} {
+  @media ${device.laptopM} {
     width: 90%;
     column-gap: 1rem;
   }
-  @media ${device.tablet} {
+  @media screen and (max-width: 980px) {
     flex-direction: column;
     padding: 80px 0;
     row-gap: 2rem;
@@ -91,6 +92,9 @@ const ContentContainer = styled.div`
   display: flex;
   flex-direction: column;
   row-gap: 2rem;
+  @media screen and (max-width: 980px) {
+    width: 100%;
+  }
   @media ${device.tablet} {
     width: 100%;
   }
@@ -210,9 +214,10 @@ const WidgetContainer = styled.div`
   display: flex;
   align-items: center;
   justify-content: center;
-  flex-direction: column;
+  flex-wrap: wrap;
+  column-gap: 2rem;
   row-gap: 2rem;
-  @media ${device.tablet} {
+  @media screen and (max-width: 980px) {
     width: 100%;
   }
 `;

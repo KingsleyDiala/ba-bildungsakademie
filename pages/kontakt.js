@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import {
   TopHeader,
   BottomHeader,
@@ -11,12 +11,16 @@ import {
   MobileHeader,
   MapSection,
 } from "../src/components/sections/index";
-
-import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
+import {
+  Tooltip,
+  ScrollToTopButton,
+} from "../src/components/component/index";
 
 const Contact = () => {
+
   return (
     <>
+      
       <Tooltip />
       <ScrollToTopButton />
       <TopHeader />

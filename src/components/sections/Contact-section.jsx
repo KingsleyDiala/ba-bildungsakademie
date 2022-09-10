@@ -7,7 +7,11 @@ import {
 } from "@iconscout/react-unicons";
 import { device } from "../../../public/breakpoints";
 
+
+
+
 const ContactSection = () => {
+
   return (
     <ContactContainer>
       <Container>
@@ -28,7 +32,6 @@ const ContactSection = () => {
               Stotternheimer str. 7, 99086 Erfurt
             </a>
           </LocationContainer>
-
           <PhoneContainer>
             <UilPhoneVolume className="icon" />
             <h4> Kontakt </h4>
