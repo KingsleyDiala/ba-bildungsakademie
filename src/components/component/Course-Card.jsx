@@ -1,9 +1,11 @@
 import React from "react";
 import styled from "styled-components";
+import { styled as styledMaterial } from "@mui/material/styles";
 import Image from "next/image";
 import Link from "next/link";
 import { device } from "../../../public/breakpoints";
 import Rating from "@mui/material/Rating";
+import StarIcon from "@mui/icons-material/Star";
 
 const CourseCard = ({
   index,
@@ -16,6 +18,13 @@ const CourseCard = ({
   categorySlug,
   excerpt,
 }) => {
+
+  const StyledRating = styled(Rating)({
+    "& .MuiRating-iconFilled": {
+      color: "#9093a0",
+    },
+  });
+
   return (
     <Item className="CourseCardContainer" key={index}>
       <Link href={"/kurs/[slug]"} as={`/kurs/${slug}`}>
@@ -42,7 +51,12 @@ const CourseCard = ({
             <h6>{title}</h6>
           </a>
         </Link>
-        <Rating sx={{opacity: .5}} size="small" name="read-only" value={5} readOnly />
+        <StyledRating
+          readOnly
+          name="customized-color"
+          defaultValue={5}
+          icon={<StarIcon fontSize="inherit" />}
+        />
       </TextContainer>
     </Item>
   );
@@ -62,7 +76,7 @@ const Item = styled.div`
   overflow: hidden;
   border: 1px solid rgba(0, 0, 0, 0.1);
   transition: all 0.5s ease-in-out;
-  background-color: rgba(242, 244, 247, .4);
+  background-color: rgba(242, 244, 247, 0.4);
   &:hover {
     box-shadow: 5px 9px 10px 2px rgba(0, 0, 0, 0.1);
     transition: all 0.4s ease;
