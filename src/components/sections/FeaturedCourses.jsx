@@ -61,12 +61,12 @@ const Section = styled.section`
   align-items: center;
   position: relative;
   top: 130px;
-  background-color: rgba(144, 147, 160, .2);
+  background-color: rgba(144, 147, 160, .3);
   & h3 {
     margin: 0;
     margin-top: 100px;
     margin-bottom: 20px;
-    opacity: 0.8;
+    opacity: 0.9;
   }
   @media ${device.tablet} {
     top: 0;

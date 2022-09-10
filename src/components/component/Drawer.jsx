@@ -65,9 +65,10 @@ export default function Drawer() {
         <Image
           width={180}
           height={160}
-          src={"/assets/Logo2.jpg"}
+          src={"/Logo2.jpg"}
           objectFit="cover"
-          blurDataURL="/assets/Logo2.jpg"
+          blurDataURL="/Logo2.jpg"
+          alt="Logo"
           placeholder="blur"
         />
       </div>

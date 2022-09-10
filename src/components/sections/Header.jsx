@@ -11,7 +11,7 @@ const Header = () => {
     <Section>
       <Container>
         <LogoContainer>
-          <img src='/assets/logo1.jpg' alt='Logo' />
+          <img src='/logo1.jpg' alt='Logo' />
         </LogoContainer>
         
         <Nav>
