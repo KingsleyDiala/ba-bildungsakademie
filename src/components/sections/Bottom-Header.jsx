@@ -28,7 +28,7 @@ const BottomHeader = () => {
       <Container>
         <LogoContainer>
           <Link href={"/startseite"}>
-            <Image width='200' height={'60'} src="/assets/logo1.jpg" alt="logo" />
+            <Image objectFit="cover" placeholder="blur" blurDataURL={'/assets/logo1.jpg'} layout="fill" src="/assets/logo1.jpg" alt="logo" />
           </Link>
         </LogoContainer>
 
@@ -274,15 +274,13 @@ const Container = styled.section`
 const LogoContainer = styled.section`
   display: flex;
   justify-content: center;
+  position: relative;
   align-items: center;
-  width: 180px;
+  width: 170px;
+  height: 60px;
   min-width: 180px;
-  height: 90px;
   transition: all 0.4s ease;
-  &:hover {
-    transform: scale(1.04);
-    cursor: pointer;
-  }
+  cursor: pointer;
   &:active {
     transform: scale(0.8);
   }
