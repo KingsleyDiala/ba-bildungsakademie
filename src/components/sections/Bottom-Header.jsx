@@ -254,6 +254,7 @@ const Header = styled.section`
   @media screen and (max-width: 1261px) {
     height: fit-content;
     padding: 10px 0;
+    max-height: 110px;
   }
   @media ${device.tablet} {
     display: none;
