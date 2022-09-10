@@ -2,7 +2,6 @@ import * as React from "react";
 import Box from "@mui/material/Box";
 import SwipeableDrawer from "@mui/material/SwipeableDrawer";
 import Button from "@mui/material/Button";
-import Divider from "@mui/material/Divider";
 import styled from "styled-components";
 import { UilBars, UilAngleDown } from "@iconscout/react-unicons";
 import Link from "next/link";
