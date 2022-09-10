@@ -52,6 +52,7 @@ const CourseCard = ({
           </a>
         </Link>
         <StyledRating
+          size="small"
           readOnly
           name="customized-color"
           defaultValue={5}
