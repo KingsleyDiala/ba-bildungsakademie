@@ -1,6 +1,6 @@
 import { device } from "../../../public/breakpoints";
 import styled from "styled-components";
-import { BtnBlockWhite, ContactDrawer } from "../component";
+import { BtnBlockWhite, ContactModal } from "../component";
 import Image from "next/image";
 
 const RegisterCTA = () => {
@@ -16,7 +16,7 @@ const RegisterCTA = () => {
       />
       <div className="overlay"></div>
       <h5>Möchten Sie an dem Kurs teilnehmen?</h5>
-      <ContactDrawer />
+      <ContactModal />
     </Container>
   );
 };

@@ -1,17 +1,23 @@
 import { useState } from "react";
-import { Drawer, useMantineTheme } from "@mantine/core";
+import { Modal, useMantineTheme } from "@mantine/core";
 import styled from "styled-components";
 import { device } from "../../../public/breakpoints";
 import { ContactFormDrawer } from "./index";
 import Link from "next/link";
 
-const ContactDrawer = () => {
+const ContactModal = () => {
   const [opened, setOpened] = useState(false);
   const theme = useMantineTheme();
 
   return (
     <>
-      <Drawer
+      <Modal
+        transition="scale-y"
+        transitionDuration={600}
+        transitionTimingFunction="ease"
+        opened={opened}
+        onClose={() => setOpened(false)}
+        size="xl"
         overlayColor={
           theme.colorScheme === "dark"
             ? theme.colors.dark[9]
@@ -19,29 +25,29 @@ const ContactDrawer = () => {
         }
         overlayOpacity={0.55}
         overlayBlur={3}
-        opened={opened}
-        onClose={() => setOpened(false)}
-        title=""
-        padding="xl"
-        size="xl"
+        style={{ paddingTop: 50, paddingBottom: 50 }}
+        title="Introduce yourself!"
       >
         <h4 style={{ margin: 0 }}>Anmeldung Fomular</h4>
         <p style={{ marginBottom: 30, fontSize: "0.9rem" }}>
           Hinweis: Sie können Ihre Einwilligung jederzeit für die Zukunft per
           E-Mail an service@ba-bildungsakademie.de widerrufen. Detaillierte
           Informationen zum Umgang mit Nutzerdaten finden Sie in unserer
-          <Link style={{color: "green" }} href={"/datenschutzerklarung"}> Datenschutzerklärung.</Link>
+          <Link style={{ color: "green" }} href={"/datenschutzerklarung"}>
+            Datenschutzerklärung.
+          </Link>
         </p>
         <ContactFormDrawer />
-      </Drawer>
+      </Modal>
       <Button onClick={() => setOpened(true)}>Jetzt anmelden!</Button>
     </>
   );
 };
 
-export default ContactDrawer;
+export default ContactModal;
 
 // =================== STYLED COMPONENTS =======================
+
 const Button = styled.button`
   padding: 10px 25px;
   border-radius: 25px;
