@@ -60,8 +60,7 @@ const Section = styled.section`
   justify-content: center;
   align-items: center;
   position: relative;
-  top: 130px;
-  background-color: rgba(144, 147, 160, .3);
+  background-color: "fff";
   & h3 {
     margin: 0;
     margin-top: 100px;
@@ -90,7 +89,6 @@ const Container = styled.div`
   align-items: center;
   column-gap: 2rem;
   transition: all .4s ease;
-  padding-bottom: 100px;
   @media ${device.laptop} {
     width: 90%;
   }

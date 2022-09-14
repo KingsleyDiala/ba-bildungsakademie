@@ -44,19 +44,19 @@ const Hero = () => {
               blurDataURL={"/assets/slider-2.jpg"}
             />
             <TextBox>
-                <h1>
-                  WEITERBILDUNG <br /> <span>BEGINNT HIER</span>
-                </h1>
-                <p>
-                  Die BA Bildungsakademie GmbH ist eine Einrichtung, die sich um
-                  die fachlichen und kommunikativen Belange von Privat- und
-                  Geschäftsleuten kümmert.
-                </p>
-                <BtnOutlined
-                  link={"/weiterbildung"}
-                  color={"primary"}
-                  text={"Mehr Erfahren"}
-                />
+              <h1>
+                WEITERBILDUNG <br /> <span>BEGINNT HIER</span>
+              </h1>
+              <p>
+                Die BA Bildungsakademie GmbH ist eine Einrichtung, die sich um
+                die fachlichen und kommunikativen Belange von Privat- und
+                Geschäftsleuten kümmert.
+              </p>
+              <BtnOutlined
+                link={"/weiterbildung"}
+                color={"primary"}
+                text={"Mehr Erfahren"}
+              />
             </TextBox>
           </Slide>
         </SwiperSlide>

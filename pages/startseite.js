@@ -3,6 +3,7 @@ import {
   TopHeader,
   BottomHeader,
   Hero,
+  BigHero,
   CourseGrid,
   CourseGrid2,
   AboutSection,
@@ -50,10 +51,10 @@ const Home = ({ courses, testimonies, featuredCourses }) => {
       <Tooltip />
       <ScrollToTopButton />
       <MobileHeader />
-      <TopHeader />
-      <BottomHeader />
+      {/* <TopHeader />
+      <BottomHeader /> */}
       <HeroMobile />
-      <Hero />
+      <BigHero />
       <FeaturedCourses courses={featuredCourses.courses} />
       <CourseGrid2 courses={courses.courses} />
       <AboutSection />

@@ -38,15 +38,13 @@ const About = ({ testimonies, courses }) => {
       <AboutSection />
       <DetailBoxes />
       <CallToAction2 />
-      <FeaturedCourses courses={courses.courses} />
       <Benefits />
       <OurMethod />
       <Testimonial2 testimonies={testimonies.testimonies} />
       <Newsletter />
       <TopFooter />
       <MiddleFooter />
-      <BottomFooter />    
-      
+      <BottomFooter />
     </>
   );
 };

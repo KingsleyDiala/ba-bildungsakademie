@@ -80,7 +80,7 @@ const CoursesContainer = styled.section`
   }
 `;
 const Container = styled.div`
-  padding: 100px 0;
+  padding-bottom: 100px;
   max-width: 1232px;
   width: 85%;
   height: fit-content;
