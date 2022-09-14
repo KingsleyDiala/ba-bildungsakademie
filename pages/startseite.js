@@ -1,15 +1,10 @@
 import React from "react";
 import {
-  TopHeader,
-  BottomHeader,
-  Hero,
   BigHero,
-  CourseGrid,
   CourseGrid2,
   AboutSection,
   OurMethod,
   Benefits,
-  Testimonial,
   Testimonial2,
   ContactSection,
   CallToAction,
@@ -22,11 +17,12 @@ import {
   MobileHeader,
   HeroMobile,
 } from "../src/components/sections/index";
-import { getCourses, getFeaturedCourses, getTestimonials } from "./api/services/index";
 import {
-  Tooltip,
-  ScrollToTopButton,
-} from "../src/components/component/index";
+  getCourses,
+  getFeaturedCourses,
+  getTestimonials,
+} from "./api/services/index";
+import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
 import Head from "next/head";
 import { useRouter } from "next/router";
 
@@ -51,8 +47,6 @@ const Home = ({ courses, testimonies, featuredCourses }) => {
       <Tooltip />
       <ScrollToTopButton />
       <MobileHeader />
-      {/* <TopHeader />
-      <BottomHeader /> */}
       <HeroMobile />
       <BigHero />
       <FeaturedCourses courses={featuredCourses.courses} />
@@ -63,7 +57,7 @@ const Home = ({ courses, testimonies, featuredCourses }) => {
       <CallToAction2 />
       <Testimonial2 testimonies={testimonies.testimonies} />
       <ContactSection />
-      {/* <CallToAction /> */}
+      <CallToAction />
       <Newsletter />
       <TopFooter />
       <MiddleFooter />

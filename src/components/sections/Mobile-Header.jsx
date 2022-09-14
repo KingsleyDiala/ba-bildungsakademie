@@ -3,13 +3,14 @@ import styled from "styled-components";
 import Image from "next/image";
 import { device } from "../../../public/breakpoints";
 import Drawer from "../component/Drawer";
+import { MobileDrawer } from "../component";
 
 const MobileHeader = () => {
   return (
     <Header>
       <Container>
         <Image placeholder="blur" blurDataURL="/assets/logo1.jpg" src={"/assets/logo1.jpg"} height={45} width={140} />
-        <Drawer />
+        <MobileDrawer />
       </Container>
     </Header>
   );
@@ -30,7 +31,7 @@ const Header = styled.section`
   }
 `;
 const Container = styled.div`
-  padding: 25px 8%;
+  padding: 15px 8%;
   display: flex;
   justify-content: space-between;
   align-items: center;
