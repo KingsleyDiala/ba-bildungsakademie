@@ -59,11 +59,13 @@ const FAQSection = ({ faqs }) => {
           className={classes.root}
         >
           {faqs.map((item, index) => (
-            <Accordion.Item key={index} sx={{ borderTop: '1px solid rgba(0, 0, 0, .1)'}} value={`${index}`}>
-              <Accordion.Control>{ item.question }</Accordion.Control>
-              <Accordion.Panel>
-                {item.answer.text}
-              </Accordion.Panel>
+            <Accordion.Item
+              key={index}
+              sx={{ borderTop: "1px solid rgba(0, 0, 0, .1)" }}
+              value={`${index}`}
+            >
+              <Accordion.Control>{item.question}</Accordion.Control>
+              <Accordion.Panel>{item.answer.text}</Accordion.Panel>
             </Accordion.Item>
           ))}
         </Accordion>
@@ -77,7 +79,7 @@ export default FAQSection;
 // ====================  STYLED COMPONENTS ===================
 const Section = styled.section`
   position: relative;
-  top: 130px;
+  top: 120px;
   display: flex;
   justify-content: center;
   align-items: center;

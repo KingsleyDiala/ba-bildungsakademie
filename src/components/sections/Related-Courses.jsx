@@ -16,77 +16,74 @@ import { getRelatedCourse } from "../../../pages/api/services";
 import { isTypeSystemExtensionNode } from "graphql";
 
 const RelatedCourses = ({ relatedCourses }) => {
-
   return (
     <>
-      {relatedCourses.length === 0 ? null : 
+      {relatedCourses.length === 0 ? null : (
         <Section>
-      <Container>
-        <h4>Ähnliche Titel</h4>
+          <Container>
+            <h4>Ähnliche Titel</h4>
             <Swiper
-              style={{ paddingLeft: 20, paddingRight: 20}}
-          breakpoints={{
-            0: {
-              slidesPerView: 1,
-              spaceBetween: 10,
-              slidesPerGroup: 1,
-            },
-            425: {
-              slidesPerView: 1,
-              spaceBetween: 10,
-              slidesPerGroup: 1,
-            },
-            550: {
-              slidesPerView: 2,
-              spaceBetween: 20,
-              slidesPerGroup: 1,
-            },
-            1000: {
-              slidesPerView: 3,
-              spaceBetween: 30,
-              slidesPerGroup: 2,
-            },
-            1300: {
-              slidesPerView: 4,
-              spaceBetween: 40,
-              slidesPerGroup: 2,
-            },
-          }}
-          freeMode={true}
-          autoplay={{
-            delay: 3000,
-            disableOnInteraction: true,
-          }}
-          pagination={{
-            clickable: true,
-          }}
-          navigation={false}
-          modules={[Pagination, Navigation, FreeMode, Autoplay]}
-          className="mySwiper"
-        >
-          {relatedCourses.map((item, index) => (
-            <SwiperSlide key={index}>
-              <CourseCard
-                key={index}
-                title={item.courseHeading}
-                image={item.featuredImage.url}
-                category={item.categories[0].name}
-                alt={item.featuredImage.fileName}
-                index={index}
-                slug={item.slug}
-                id={item.id}
-                categorySlug={item.categories[0].slug}
-                excerpt={item.excerpt}
-              />
-            </SwiperSlide>
-          ))}
-        </Swiper>
-      </Container>
-    </Section>
-      }
-      
+              style={{ paddingLeft: 20, paddingRight: 20 }}
+              breakpoints={{
+                0: {
+                  slidesPerView: 1,
+                  spaceBetween: 10,
+                  slidesPerGroup: 1,
+                },
+                425: {
+                  slidesPerView: 1,
+                  spaceBetween: 10,
+                  slidesPerGroup: 1,
+                },
+                550: {
+                  slidesPerView: 2,
+                  spaceBetween: 20,
+                  slidesPerGroup: 1,
+                },
+                1000: {
+                  slidesPerView: 3,
+                  spaceBetween: 30,
+                  slidesPerGroup: 2,
+                },
+                1300: {
+                  slidesPerView: 4,
+                  spaceBetween: 40,
+                  slidesPerGroup: 2,
+                },
+              }}
+              freeMode={true}
+              autoplay={{
+                delay: 3000,
+                disableOnInteraction: true,
+              }}
+              pagination={{
+                clickable: true,
+              }}
+              navigation={false}
+              modules={[Pagination, Navigation, FreeMode, Autoplay]}
+              className="mySwiper"
+            >
+              {relatedCourses.map((item, index) => (
+                <SwiperSlide key={index}>
+                  <CourseCard
+                    key={index}
+                    title={item.courseHeading}
+                    image={item.featuredImage.url}
+                    category={item.categories[0].name}
+                    alt={item.featuredImage.fileName}
+                    index={index}
+                    slug={item.slug}
+                    id={item.id}
+                    categorySlug={item.categories[0].slug}
+                    excerpt={item.excerpt}
+                  />
+                </SwiperSlide>
+              ))}
+            </Swiper>
+          </Container>
+        </Section>
+      )}
     </>
-    
   );
 };
 
@@ -98,7 +95,7 @@ const Section = styled.section`
   justify-content: center;
   align-items: center;
   position: relative;
-  top: 130px;
+  top: 120px;
   height: fit-content;
   width: 100%;
 `;
@@ -108,7 +105,7 @@ const Container = styled.div`
   padding: 0px 0 60px 0;
   & h4 {
     margin: 0 0 3rem 0;
-    opacity: .9;
+    opacity: 0.9;
   }
   & .swiper {
     width: 100%;

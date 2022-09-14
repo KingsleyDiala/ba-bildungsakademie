@@ -16,9 +16,7 @@ const CourseContentSection = ({ content }) => {
             <h3>{content.courseHeading}</h3>
             <div>
               <ClassIcon />
-              <h6>
-                Kategorie:
-              </h6>
+              <h6>Kategorie:</h6>
               <Link
                 href={"/kategorie/[kategorie]"}
                 as={`/kategorie/${content.categories[0].slug}`}
@@ -57,7 +55,7 @@ const Section = styled.div`
   justify-content: center;
   align-items: center;
   position: relative;
-  top: 130px;
+  top: 120px;
   width: 100%;
   height: fit-content;
   @media ${device.tablet} {

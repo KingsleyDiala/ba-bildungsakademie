@@ -91,7 +91,7 @@ export default Impressum;
 // ============== STYLED COMPONENTS ===================
 const Section = styled.section`
   position: relative;
-  top: 130px;
+  top: 120px;
   width: 100%;
   height: fit-content;
   display: flex;

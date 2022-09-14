@@ -1,27 +1,26 @@
-import Link from 'next/link'
-import React from 'react'
-import styled from 'styled-components'
-import { device } from '../../../public/breakpoints'
+import Link from "next/link";
+import React from "react";
+import styled from "styled-components";
+import { device } from "../../../public/breakpoints";
 
 const MiddleFooter = () => {
   return (
     <Section>
       <Container>
-        <Link href={'/datenschutz'}> Datenschutz </Link>
-        <Link href={'/impressum'}> Impressum </Link>
-        <Link href={'/datenschutzeinstellungen'}> Datenschutzeinstellung </Link>
+        <Link href={"/datenschutz"}> Datenschutz </Link>
+        <Link href={"/impressum"}> Impressum </Link>
+        <Link href={"/datenschutzeinstellungen"}> Datenschutzeinstellung </Link>
       </Container>
     </Section>
-  )
-}
+  );
+};
 
-export default MiddleFooter
-
+export default MiddleFooter;
 
 // ================== STYLED COMPONENTS ================
 const Section = styled.section`
   position: relative;
-  top: 130px;
+  top: 120px;
   background-color: ${({ theme }) => theme.color.secondary};
   margin-top: 1px;
   display: flex;
@@ -33,20 +32,20 @@ const Section = styled.section`
   }
 `;
 const Container = styled.div`
-  color: ${({ theme }) => theme.color.primary };
+  color: ${({ theme }) => theme.color.primary};
   width: 80%;
   max-width: 1232px;
   display: flex;
   column-gap: 1rem;
   padding: 30px 0;
   & a {
-    opacity: .7;
-    transition: all .4s ease;
+    opacity: 0.7;
+    transition: all 0.4s ease;
     &:hover {
-      color: ${({ theme }) => theme.color.accent1 };
+      color: ${({ theme }) => theme.color.accent1};
     }
     &:active {
-      transform: scale(.8);
+      transform: scale(0.8);
     }
   }
   @media ${device.tablet} {

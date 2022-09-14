@@ -105,7 +105,7 @@ export default CourseGrid;
 
 // ==================== STYLED COMPONENTS =================
 const CoursesContainer = styled.section`
-  top: 130px;
+  top: 120px;
   position: relative;
   height: fit-content;
   width: 100%;

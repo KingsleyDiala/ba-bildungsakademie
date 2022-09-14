@@ -1,5 +1,5 @@
 import styled from "styled-components";
-import React, {useRef} from "react";
+import React, { useRef } from "react";
 import FormatQuoteIcon from "@mui/icons-material/FormatQuote";
 import { device } from "../../../public/breakpoints";
 import { Carousel } from "@mantine/carousel";
@@ -8,7 +8,7 @@ import Image from "next/image";
 import Autoplay from "embla-carousel-autoplay";
 
 const Testimonial2 = ({ testimonies }) => {
-    const autoplay = useRef(Autoplay({ delay: 3000 }));
+  const autoplay = useRef(Autoplay({ delay: 3000 }));
   return (
     <TestimonialContainer>
       <Container>
@@ -29,12 +29,12 @@ const Testimonial2 = ({ testimonies }) => {
               slideSize="33.333333%"
               slideGap="xl"
               breakpoints={[
-                { maxWidth: "md", slideSize: "50%", slideGap:'xs' },
+                { maxWidth: "md", slideSize: "50%", slideGap: "xs" },
                 { maxWidth: "xs", slideSize: "92%", slideGap: 0 },
               ]}
               withControls={false}
               loop
-              align={'center'}
+              align={"center"}
             >
               {testimonies.map((item, index) => (
                 <Carousel.Slide key={index}>
@@ -81,7 +81,7 @@ export default Testimonial2;
 // ================== STYLED COMPONENTS ===================
 const TestimonialContainer = styled.section`
   position: relative;
-  top: 130px;
+  top: 120px;
   width: 100%;
   height: fit-content;
   display: flex;

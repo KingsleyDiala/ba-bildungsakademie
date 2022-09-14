@@ -63,7 +63,7 @@ const Section = styled.section`
   align-items: center;
   justify-content: center;
   background-color: ${({ theme }) => theme.color.secondary};
-  top: 130px;
+  top: 120px;
   @media ${device.tablet} {
     border-top-left-radius: 10px;
     border-top-right-radius: 10px;

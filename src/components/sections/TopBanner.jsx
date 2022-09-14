@@ -1,20 +1,20 @@
-import React from 'react'
-import styled from 'styled-components'
-import { device } from '../../../public/breakpoints'
+import React from "react";
+import styled from "styled-components";
+import { device } from "../../../public/breakpoints";
 
 const TopBanner = ({ text, image, alt }) => {
   return (
-    <Section >
-      <div className='img'>
+    <Section>
+      <div className="img">
         <img src={image} alt={alt} />
       </div>
-      <div className='gradient'></div>
+      <div className="gradient"></div>
       <Container>
-        <h3>{ text }</h3>
+        <h3>{text}</h3>
       </Container>
     </Section>
-  )
-}
+  );
+};
 
 export default TopBanner;
 
@@ -22,7 +22,7 @@ export default TopBanner;
 const Section = styled.section`
   position: relative;
   overflow: hidden;
-  top: 130px;
+  top: 120px;
   width: 100%;
   height: 100%;
   display: flex;

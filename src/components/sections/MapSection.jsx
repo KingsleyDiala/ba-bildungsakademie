@@ -1,53 +1,62 @@
-import React from 'react'
-import styled from 'styled-components';
-import { device } from '../../../public/breakpoints';
+import React from "react";
+import styled from "styled-components";
+import { device } from "../../../public/breakpoints";
 
 const MapSection = () => {
   return (
     <Section>
       <Container>
         <MapContainer>
-          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2510.462363088143!2d11.030420217443845!3d51.0076065!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47a46d6350e2b001%3A0x2088472a8c05365c!2sBA%20Bildungsakademie%20GmbH!5e0!3m2!1sen!2sde!4v1656697951390!5m2!1sen!2sde" style={{ border: '0'}} allowFullScreen="" loading="lazy" referrerPolicy="no-referrer-when-downgrade"></iframe>
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2510.462363088143!2d11.030420217443845!3d51.0076065!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47a46d6350e2b001%3A0x2088472a8c05365c!2sBA%20Bildungsakademie%20GmbH!5e0!3m2!1sen!2sde!4v1656697951390!5m2!1sen!2sde"
+            style={{ border: "0" }}
+            allowFullScreen=""
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+          ></iframe>
         </MapContainer>
         <FormContainer>
           <TopContainer>
             <h4> Eine Nachricht senden </h4>
-            <p> Hinterlassen Sie uns eine Nachricht und wir melden uns innerhalb eines Tages bei Ihnen.</p>
+            <p>
+              {" "}
+              Hinterlassen Sie uns eine Nachricht und wir melden uns innerhalb
+              eines Tages bei Ihnen.
+            </p>
           </TopContainer>
           <form>
             <label>
               Ihr Name <br />
-              <input id='name' type={'text'} name='Name' required />
+              <input id="name" type={"text"} name="Name" required />
             </label>
             <label>
               Ihre Email <br />
-              <input id='email' type={'email'} name='Email' required />
+              <input id="email" type={"email"} name="Email" required />
             </label>
             <label>
               Betreff <br />
-              <input id='subject' type={'text'} name='Subject' required />
+              <input id="subject" type={"text"} name="Subject" required />
             </label>
             <label>
               Ihre Nachricht <br />
-              <textarea required id='message' />
+              <textarea required id="message" />
             </label>
-            <input className='submit' type={'submit'} value='Einreichen' />
+            <input className="submit" type={"submit"} value="Einreichen" />
           </form>
         </FormContainer>
       </Container>
     </Section>
-  )
-}
+  );
+};
 
 export default MapSection;
-
 
 // ========================= STYLED COMPONENTS ========================
 const Section = styled.div`
   width: 100%;
   height: fit-content;
   position: relative;
-  top: 130px;
+  top: 120px;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -82,9 +91,9 @@ const MapContainer = styled.div`
   width: 50%;
   height: 650px;
   position: relative;
-  transition: all .4s ease;
+  transition: all 0.4s ease;
   &:hover {
-    box-shadow: 5px 5px 10px 3px rgba(0, 0, 0, .1);
+    box-shadow: 5px 5px 10px 3px rgba(0, 0, 0, 0.1);
   }
   & iframe {
     width: 100%;
@@ -114,29 +123,29 @@ const FormContainer = styled.div`
     width: 100%;
     height: 45px;
     border-radius: 5px;
-    border: 1px solid rgba(0, 0, 0, .1);
+    border: 1px solid rgba(0, 0, 0, 0.1);
     font-size: 1rem;
     padding: 0px 15px;
     margin-top: 5px;
-    transition: all .4s ease;
+    transition: all 0.4s ease;
     &:focus {
       outline: none;
-      box-shadow: 5px 5px 10px 3px rgba(0, 0, 0, .1);
+      box-shadow: 5px 5px 10px 3px rgba(0, 0, 0, 0.1);
     }
-  } 
+  }
   & textarea {
     width: 100%;
     height: 100px;
     border-radius: 5px;
-    border: 1px solid rgba(0, 0, 0, .1);
+    border: 1px solid rgba(0, 0, 0, 0.1);
     margin-top: 5px;
     padding: 15px 20px;
     font-size: 1rem;
-    font-family: 'Roboto';
-    transition: all .4s ease;
+    font-family: "Roboto";
+    transition: all 0.4s ease;
     &:focus {
       outline: none;
-      box-shadow: 5px 5px 10px 3px rgba(0, 0, 0, .1);
+      box-shadow: 5px 5px 10px 3px rgba(0, 0, 0, 0.1);
     }
   }
   & .submit {
@@ -144,17 +153,17 @@ const FormContainer = styled.div`
     height: 50px;
     border-radius: 25px;
     background-color: transparent;
-    border: 2px solid ${({ theme }) => theme.color.secondary };
+    border: 2px solid ${({ theme }) => theme.color.secondary};
     cursor: pointer;
-    color: ${({ theme }) => theme.color.secondary };
-    transition: all .4s ease;
+    color: ${({ theme }) => theme.color.secondary};
+    transition: all 0.4s ease;
     font-weight: 500;
     &:hover {
-      background-color: ${({ theme }) => theme.color.secondary };
-      color: ${({ theme }) => theme.color.primary };
+      background-color: ${({ theme }) => theme.color.secondary};
+      color: ${({ theme }) => theme.color.primary};
     }
     &:active {
-      transform: scale(.8);
+      transform: scale(0.8);
     }
   }
   @media ${device.tablet} {
@@ -167,7 +176,7 @@ const FormContainer = styled.div`
 const TopContainer = styled.div`
   & p {
     width: 90%;
-    opacity: .7;
+    opacity: 0.7;
   }
   & h4 {
     margin: 0;

@@ -167,7 +167,7 @@ const HeroContainer = styled.div`
   background-color: aliceblue;
   width: 100%;
   position: relative;
-  top: 130px;
+  top: 120px;
   z-index: 1;
   & .mySwiper {
     height: 100%;

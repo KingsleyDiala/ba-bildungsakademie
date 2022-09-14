@@ -36,7 +36,7 @@ const Section = styled.section`
   justify-content: center;
   align-items: center;
   position: relative;
-  top: 130px;
+  top: 120px;
 `;
 const Container = styled.div`
   padding: 100px 0;

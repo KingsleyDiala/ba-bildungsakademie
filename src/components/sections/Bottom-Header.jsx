@@ -247,7 +247,7 @@ export default BottomHeader;
 
 // ==================== STYLED COMPONENTS =====================
 const Header = styled.section`
-  transition: all 0.5s ease;
+  transition: all 1s ease;
   width: 100%;
   height: 80px;
   display: grid;

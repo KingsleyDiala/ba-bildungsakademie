@@ -1,10 +1,9 @@
-import React, { useEffect, useState } from 'react'
-import styled, { ThemeConsumer } from 'styled-components'
-import CourseCard from '../component/Course-Card'
-import ReactPaginate from 'react-paginate'
-import { ArrowLeft, ArrowRight, CategorySelect } from '../component'
-import { device } from '../../../public/breakpoints'
-
+import React, { useEffect, useState } from "react";
+import styled, { ThemeConsumer } from "styled-components";
+import CourseCard from "../component/Course-Card";
+import ReactPaginate from "react-paginate";
+import { ArrowLeft, ArrowRight, CategorySelect } from "../component";
+import { device } from "../../../public/breakpoints";
 
 const CourseCatalogue = ({ courses, itemsPerPage = 12 }) => {
   // We start with an empty list of items.
@@ -45,13 +44,12 @@ const CourseCatalogue = ({ courses, itemsPerPage = 12 }) => {
               id={item.id}
               categorySlug={item.categories[0].slug}
               excerpt={item.excerpt}
-              />
+            />
           ))}
       </>
     );
   }
-  
-  
+
   return (
     <Section>
       <Container>
@@ -67,34 +65,28 @@ const CourseCatalogue = ({ courses, itemsPerPage = 12 }) => {
         </MiddleContainer>
         <BottomContainer>
           <ReactPaginate
-            className='paginate'
-            activeLinkClassName= 'active'
-        breakLabel="..."
-        nextLabel={ <ArrowRight />}
-        onPageChange={handlePageClick}
-        pageRangeDisplayed={5}
-        pageCount={pageCount}
-        previousLabel={ <ArrowLeft />}
-        renderOnZeroPageCount={null}
-      />
+            className="paginate"
+            activeLinkClassName="active"
+            breakLabel="..."
+            nextLabel={<ArrowRight />}
+            onPageChange={handlePageClick}
+            pageRangeDisplayed={5}
+            pageCount={pageCount}
+            previousLabel={<ArrowLeft />}
+            renderOnZeroPageCount={null}
+          />
         </BottomContainer>
       </Container>
     </Section>
-  )
-}
+  );
+};
 
 export default CourseCatalogue;
-
-
-
-
-
-
 
 // =================== STYLED COMPONENTS =====================
 const Section = styled.section`
   position: relative;
-  top: 130px;
+  top: 120px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -143,19 +135,19 @@ const BottomContainer = styled.div`
     column-gap: 1.5rem;
     text-decoration: none;
     list-style: none;
-    transition: all .4s ease;
+    transition: all 0.4s ease;
     align-items: center;
     & .active {
       padding: 4px 8px;
       border-radius: 5px;
-      background-color: ${({ theme }) => theme.color.secondary };
-      color: ${({ theme }) => theme.color.primary };
+      background-color: ${({ theme }) => theme.color.secondary};
+      color: ${({ theme }) => theme.color.primary};
       text-align: center;
     }
     & * {
       cursor: pointer;
       &:active {
-        transform: scale(.8);
+        transform: scale(0.8);
       }
     }
   }

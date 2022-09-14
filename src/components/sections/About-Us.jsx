@@ -21,8 +21,8 @@ const AboutSection = () => {
 
           <p className="bottom">
             Wir haben Erfahrung mit Menschen aus allen Berufsgruppen und daher
-            die richtigen Fähigkeiten, um Sie professionell und 
-            individuell durch einen bestimmten Kurs zu führen.
+            die richtigen Fähigkeiten, um Sie professionell und individuell
+            durch einen bestimmten Kurs zu führen.
           </p>
         </LeftContainer>
 
@@ -44,7 +44,7 @@ export default AboutSection;
 // =================== STYLED COMPONENTS ====================
 const About = styled.section`
   position: relative;
-  top: 130px;
+  top: 120px;
   height: fit-content;
   width: 100%;
   display: flex;

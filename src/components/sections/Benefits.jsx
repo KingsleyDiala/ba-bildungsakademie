@@ -51,7 +51,7 @@ const Benefit = styled.section`
   justify-content: center;
   align-items: center;
   position: relative;
-  top: 130px;
+  top: 120px;
   overflow: hidden;
   @media ${device.tablet} {
     top: 97px;

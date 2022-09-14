@@ -24,7 +24,6 @@ import {
 import { device } from "../../../public/breakpoints";
 
 const CourseGrid2 = ({ courses }) => {
-
   return (
     <CoursesContainer>
       <Container>
@@ -34,22 +33,20 @@ const CourseGrid2 = ({ courses }) => {
         </TopContainer>
 
         <MiddleContainer>
-          {
-            courses.slice(0, 8).map((item, index) => (
-              <CourseCard
-                key={index}
-                title={item.courseHeading}
-                image={item.featuredImage.url}
-                category={item.categories[0].name}
-                alt={item.featuredImage.fileName}
-                index={index}
-                slug={item.slug}
-                id={item.id}
-                categorySlug={item.categories[0].slug}
-                excerpt={item.excerpt}
-              />
-            ))
-          }
+          {courses.slice(0, 8).map((item, index) => (
+            <CourseCard
+              key={index}
+              title={item.courseHeading}
+              image={item.featuredImage.url}
+              category={item.categories[0].name}
+              alt={item.featuredImage.fileName}
+              index={index}
+              slug={item.slug}
+              id={item.id}
+              categorySlug={item.categories[0].slug}
+              excerpt={item.excerpt}
+            />
+          ))}
         </MiddleContainer>
 
         <BottomContainer>
@@ -64,7 +61,7 @@ export default CourseGrid2;
 
 // ==================== STYLED COMPONENTS =================
 const CoursesContainer = styled.section`
-  top: 130px;
+  top: 120px;
   position: relative;
   height: fit-content;
   width: 100%;

@@ -7,11 +7,7 @@ import {
 } from "@iconscout/react-unicons";
 import { device } from "../../../public/breakpoints";
 
-
-
-
 const ContactSection = () => {
-
   return (
     <ContactContainer>
       <Container>
@@ -62,7 +58,7 @@ const ContactContainer = styled.div`
   justify-content: center;
   align-items: center;
   background-color: ${({ theme }) => theme.color.secondary};
-  top: 130px;
+  top: 120px;
   overflow: hidden;
   @media ${device.tablet} {
     top: 97px;

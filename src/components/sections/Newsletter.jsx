@@ -1,7 +1,7 @@
 import React from "react";
 import styled from "styled-components";
 import { device } from "../../../public/breakpoints";
-import { Formik, Form, Field, ErrorMessage } from 'formik';
+import { Formik, Form, Field, ErrorMessage } from "formik";
 
 const Newsletter = () => {
   return (
@@ -38,12 +38,16 @@ const Newsletter = () => {
               <form>
                 <div>
                   <Field
-                  required
-                  placeholder="jemandem@beispiel.com"
-                  type="email"
-                  name="email"
-                />
-                <ErrorMessage className="error" name="email" component="span" />
+                    required
+                    placeholder="jemandem@beispiel.com"
+                    type="email"
+                    name="email"
+                  />
+                  <ErrorMessage
+                    className="error"
+                    name="email"
+                    component="span"
+                  />
                 </div>
                 <Button> Abonnieren </Button>
               </form>
@@ -61,7 +65,7 @@ export default Newsletter;
 const Section = styled.section`
   overflow: hidden;
   position: relative;
-  top: 130px;
+  top: 120px;
   width: 100%;
   height: fit-content;
   display: flex;
@@ -124,7 +128,7 @@ const ContainerRight = styled.div`
     & div {
       display: flex;
       flex-direction: column-reverse;
-      row-gap: .5rem;
+      row-gap: 0.5rem;
       position: relative;
       width: 100%;
       height: fit-content;
