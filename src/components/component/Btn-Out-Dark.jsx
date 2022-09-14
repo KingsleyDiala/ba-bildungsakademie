@@ -7,13 +7,12 @@ import { device } from '../../../public/breakpoints';
 const BtnOutlinedDark = ({ text, link }) => {
 
   return (
-    <Container>
+    <Container href={link}>
       <Link href={link}>
         <>
           <span>{text}</span> <UilArrowRight />
         </>
       </Link>
-      
     </Container>
   )
 }

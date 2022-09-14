@@ -14,7 +14,6 @@ import { UilAngleDown } from "@iconscout/react-unicons";
 import { MegaMenu } from "../component";
 import { Divider } from "@mui/material";
 import { useWindowScroll } from "@mantine/hooks";
-import { Transition } from "@mantine/core";
 import {
   UilFacebookF,
   UilLinkedin,
@@ -22,10 +21,7 @@ import {
   UilPhone,
   UilEnvelope,
 } from "@iconscout/react-unicons";
-import {
-  BottomHeader,
-  TopHeader as UpHeader,
-} from "./index";
+import { BottomHeader, TopHeader as UpHeader } from "./index";
 
 const BigHero = () => {
   const autoplay = React.useRef(Autoplay({ delay: 5000 }));
@@ -35,24 +31,8 @@ const BigHero = () => {
 
   return (
     <Section>
-      {/* Top Header */}
-      <Transition
-        mounted={true}
-        transition="scale-y"
-        duration={4000}
-        timingFunction="ease"
-      >
-        {(styles) => (scroll.y > 140 ? <UpHeader /> : null)}
-      </Transition>
-      {/* Bottom Header */}
-      <Transition
-        mounted={true}
-        transition="scale-y"
-        duration={4000}
-        timingFunction="ease"
-      >
-        {(styles) => (scroll.y > 140 ? <BottomHeader /> : null)}
-      </Transition>
+      {scroll.y > 140 ? <UpHeader /> : null}
+      {scroll.y > 140 ? <BottomHeader /> : null}
       <TopHeader>
         <TopHeaderContainer>
           <LeftContainer>
@@ -606,6 +586,7 @@ const LogoContainer = styled.section`
   width: 150px;
   height: 50px;
   transition: all 0.4s ease;
+  opacity: 0.8;
   border-radius: 10px;
   cursor: pointer;
   &:active {

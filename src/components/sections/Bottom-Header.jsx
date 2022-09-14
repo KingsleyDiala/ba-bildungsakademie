@@ -247,9 +247,9 @@ export default BottomHeader;
 
 // ==================== STYLED COMPONENTS =====================
 const Header = styled.section`
-  transition: all .5s ease;
+  transition: all 0.5s ease;
   width: 100%;
-  height: 90px;
+  height: 80px;
   display: grid;
   place-items: center;
   position: fixed;
@@ -258,6 +258,7 @@ const Header = styled.section`
   margin-top: 40px;
   z-index: 10;
   box-shadow: 0px 5px 20px 5px rgba(0, 0, 0, 0.2);
+  animation: slideDown 1s forwards;
 
   @media screen and (max-width: 1261px) {
     height: fit-content;
@@ -266,6 +267,17 @@ const Header = styled.section`
   }
   @media ${device.tablet} {
     display: none;
+  }
+  @keyframes slideDown {
+    0% {
+      top: -10%;
+      opacity: 0;
+    }
+
+    100% {
+      top: 0;
+      opacity: 1;
+    }
   }
 `;
 const Container = styled.section`
