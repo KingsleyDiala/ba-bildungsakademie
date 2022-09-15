@@ -365,9 +365,8 @@ const BigHero = () => {
               Wir Sind Ihre <br /> <span>Arbeitsvermittler</span>
             </h1>
             <p>
-              Die BA Bildungsakademie GmbH ist eine Einrichtung, die sich um die
-              fachlichen und kommunikativen Belange von Privat- und
-              Geschäftsleuten kümmert.
+              Suchen Sie einen neuen Job? Wir stellen den Kontakt zwischen Ihnen
+              als Bewerber/in und den Arbeitgeber/innen her!
             </p>
             <BtnOutlined
               link={"/weiterbildung"}
@@ -391,9 +390,10 @@ const BigHero = () => {
               Wir Sind Ihre <br /> <span>Pflege</span>
             </h1>
             <p>
-              Die BA Bildungsakademie GmbH ist eine Einrichtung, die sich um die
-              fachlichen und kommunikativen Belange von Privat- und
-              Geschäftsleuten kümmert.
+              Unser qualifizierter Pflegeberater verfügt über das nötige
+              Know-how und ist ein Experte in der Beratung von Patienten. Wir
+              kennen die besten Krankenversicherungsleistungen, die auf Ihre
+              Bedürfnisse zugeschnitten sind.
             </p>
             <BtnOutlined
               link={"/weiterbildung"}
