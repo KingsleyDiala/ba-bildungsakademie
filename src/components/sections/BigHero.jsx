@@ -338,9 +338,8 @@ const BigHero = () => {
               Wir Sind Ihr <br /> <span>Fahrlehrer</span>
             </h1>
             <p>
-              Die BA Bildungsakademie GmbH ist eine Einrichtung, die sich um die
-              fachlichen und kommunikativen Belange von Privat- und
-              Geschäftsleuten kümmert.
+              Vom PKW führerschein, über den motorradführerschein, bis hin zum
+              ASF Seminar, ist alles möglich.
             </p>
             <BtnOutlined
               link={"/weiterbildung"}
@@ -391,9 +390,7 @@ const BigHero = () => {
             </h1>
             <p>
               Unser qualifizierter Pflegeberater verfügt über das nötige
-              Know-how und ist ein Experte in der Beratung von Patienten. Wir
-              kennen die besten Krankenversicherungsleistungen, die auf Ihre
-              Bedürfnisse zugeschnitten sind.
+              Know-how und ist ein Experte in der Beratung von Patienten.
             </p>
             <BtnOutlined
               link={"/weiterbildung"}
