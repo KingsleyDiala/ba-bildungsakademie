@@ -14,6 +14,11 @@ import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
 const Impressum = () => {
   return (
     <>
+      <Meta
+        keywords={" 'impressum' "}
+        title={"Impressum | BA Bildungsakademie"}
+        description="Impressum"
+      />
       <MobileHeader />
       <Tooltip />
       <ScrollToTopButton />

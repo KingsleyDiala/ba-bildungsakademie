@@ -271,12 +271,10 @@ const Header = styled.section`
   @keyframes slideDown {
     0% {
       top: -10%;
-      opacity: 0;
     }
 
     100% {
       top: 0;
-      opacity: 1;
     }
   }
 `;

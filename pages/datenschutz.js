@@ -10,6 +10,7 @@ import {
   DatenschutzSection,
 } from "../src/components/sections/index";
 import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
+import Meta from "../src/components/seo-Meta/seo-meta";
 import { getPage } from "./api/services";
 
 const PrivacyPolicy = ({ page }) => {
@@ -17,6 +18,11 @@ const PrivacyPolicy = ({ page }) => {
 
   return (
     <>
+      <Meta
+        keywords={"'datenschutz' 'privacy' 'privacy policy' 'daten'"}
+        title={"Datenschutz | BA Bildungsakademie"}
+        description="Datenschutz"
+      />
       <MobileHeader />
       <Tooltip />
       <ScrollToTopButton />

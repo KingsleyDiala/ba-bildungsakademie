@@ -60,7 +60,7 @@ const Header = styled.section`
   }
   @keyframes slideDown {
     0% {
-      top: 20%;
+      top: 10%;
       opacity: 0;
     }
 

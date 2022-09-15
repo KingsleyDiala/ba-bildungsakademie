@@ -14,10 +14,16 @@ import {
   ScrollToTopButton,
   GutscheinFormular,
 } from "../src/components/component/index";
+import Meta from "../src/components/seo-Meta/seo-meta";
 
 const Anmeldung = () => {
   return (
     <>
+      <Meta
+        keywords={"anmeldung register"}
+        title={"Anmeldung | BA Bildungsakademie"}
+        description="Registrierungsseite"
+      />
       <Tooltip />
       <ScrollToTopButton />
       <MobileHeader />

@@ -12,12 +12,18 @@ import {
   ConsultationSection,
 } from "../src/components/sections/index";
 import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
+import Meta from "../src/components/seo-Meta/seo-meta";
 import { getPages } from "./api/services/index";
 
 const Consultation = ({ pages }) => {
   console.log(pages[0]);
   return (
     <>
+      <Meta
+        keywords={"'beratung' 'kostenlos' 'consultation' 'free-consultation'"}
+        title={"Arbeitsvermittlung | BA Bildungsakademie"}
+        description="Wissen Sie, dass Sie die Beratung zu 100 % finanzieren können? Buchen Sie ein kostenloses Erstgespräch für weitere Informationen."
+      />
       <Tooltip />
       <ScrollToTopButton />
       <MobileHeader />

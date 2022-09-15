@@ -18,12 +18,20 @@ import {
   FeaturedCourses,
 } from "../src/components/sections/index";
 import { getFeaturedCourses, getTestimonials } from "./api/services/index";
+import Meta from "../src/components/seo-Meta/seo-meta";
 import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
-
 
 const About = ({ testimonies, courses }) => {
   return (
     <>
+      <Meta
+        keywords={
+          " 'uber uns' 'unsere geschichte' 'uber' 'uns' 'about' 'about us' "
+        }
+        title={"Über uns | BA Bildungsakademie"}
+        description="Eine Nachricht senden
+                    Für weitere FDie BA Bildungsakademie hat Ausbilder in ganz Deutschland. Unser Netzwerk an kompetenten Sprachtrainern macht uns zu einem starker und bundesweiter Partner für Sie. Unser Ziel ist es, Ihnen die Ihnen die Weiterbildung in Ihrem Unternehmen so einfach wie möglich zu machen und Sie wie Sie Ihre Sprachkenntnisse am besten verbessern können."
+      />
       <Tooltip />
       <ScrollToTopButton />
       <TopHeader />

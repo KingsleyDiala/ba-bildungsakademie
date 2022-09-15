@@ -13,10 +13,16 @@ import {
 } from "../src/components/sections/index";
 import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
 import { getPages } from "./api/services/index";
+import Meta from "../src/components/seo-Meta/seo-meta";
 
 const Deutsch = ({ pages }) => {
   return (
     <>
+      <Meta
+        keywords={"'Deutsch' 'german'"}
+        title={"Deutsch | BA Bildungsakademie"}
+        description="Die Maßnahme zielt darauf ab, berufsbezogene Kenntnisse der deutschen Sprache zu vermitteln, um die Möglichkeiten einer Arbeitsaufnahme zu verbessern bzw. die vorhandenen Sprachkompetenzen an die Anforderungen der jeweiligen Tätigkeit anzupassen. "
+      />
       <Tooltip />
       <ScrollToTopButton />
       <MobileHeader />

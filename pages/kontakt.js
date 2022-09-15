@@ -11,16 +11,19 @@ import {
   MobileHeader,
   MapSection,
 } from "../src/components/sections/index";
-import {
-  Tooltip,
-  ScrollToTopButton,
-} from "../src/components/component/index";
+import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
 
 const Contact = () => {
-
   return (
     <>
-      
+      <Meta
+        keywords={
+          " 'kontakt' 'contact' 'contact us' 'kontaktiere uns''call' 'anruf' "
+        }
+        title={"Kontakt | BA Bildungsakademie"}
+        description="Eine Nachricht senden
+                    Für weitere Fragen, kontaktieren Sie uns."
+      />
       <Tooltip />
       <ScrollToTopButton />
       <TopHeader />

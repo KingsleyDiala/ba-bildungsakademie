@@ -12,10 +12,16 @@ import {
 } from "../src/components/sections/index";
 import { getCourses } from "./api/services/index";
 import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
+import Meta from "../src/components/seo-Meta/seo-meta";
 
 const Courses = ({ courses }) => {
   return (
     <>
+      <Meta
+        keywords={"kurse courses"}
+        title={"Kurse | BA Bildungsakademie"}
+        description="Kurse Seite"
+      />
       <Tooltip />
       <ScrollToTopButton />
       <TopHeader />

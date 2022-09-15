@@ -16,6 +16,11 @@ import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
 const Faq = ({ faqs }) => {
   return (
     <>
+      <Meta
+        keywords={"'faq' 'faqs' 'q&a' 'frage' 'fragen' 'questions' 'question "}
+        title={"FAQs | BA Bildungsakademie"}
+        description="Einige der am häufigsten gestellten Fragen."
+      />
       <Tooltip />
       <ScrollToTopButton />
       <TopHeader />

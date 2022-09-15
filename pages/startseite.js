@@ -25,25 +25,17 @@ import {
 import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
 import Head from "next/head";
 import { useRouter } from "next/router";
+import Meta from "../src/components/seo-Meta/seo-meta";
 
 const Home = ({ courses, testimonies, featuredCourses }) => {
   const router = useRouter();
   return (
     <>
-      <Head>
-        <title>Startseite || BA Bildungsakademie</title>
-        <link
-          rel="stylesheet"
-          type="text/css"
-          charset="UTF-8"
-          href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick.min.css"
-        />
-        <link
-          rel="stylesheet"
-          type="text/css"
-          href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick-theme.min.css"
-        />
-      </Head>
+      <Meta
+        title={"Startseite | BA Bildungsakademie"}
+        description={'Die BA Bildungsakademie GmbH ist eine Einrichtung, die sich um die fachlichen und kommunikativen Belange von Privat- und Geschäftsleuten kümmert.'}
+        keywords='ba bildungsakademie education academy wieterbildung sprache deutsch deutschlernen german pflege fahrschule'
+      />
       <Tooltip />
       <ScrollToTopButton />
       <MobileHeader />

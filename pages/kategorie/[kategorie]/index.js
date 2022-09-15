@@ -16,12 +16,18 @@ import {
   Tooltip,
   ScrollToTopButton,
 } from "../../../src/components/component/index";
+import Meta from "../../../src/components/seo-Meta/seo-meta";
 
 const Kategorie = ({ categories }) => {
   const category = categories[0];
   const courses = categories[0].courses;
   return (
     <>
+      <Meta
+        keywords={` ${category.name} 'kategorie' 'category' 'categories' 'kategorien'`}
+        title={`${category.name} | BA Bildungsakademie`}
+        description={`${category.name}`}
+      />
       <Tooltip />
       <ScrollToTopButton />
       <TopHeader />

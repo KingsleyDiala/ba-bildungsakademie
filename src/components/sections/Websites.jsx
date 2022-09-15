@@ -173,6 +173,7 @@ const Section = styled.section`
   height: fit-content;
 `;
 const Container = styled.div`
+  margin-top: 80px;
   width: 80%;
   max-width: 1332px;
   height: fit-content;
@@ -190,7 +191,7 @@ const Container = styled.div`
   }
 `;
 const Item = styled.div`
-  width: 370px;
+  width: 390px;
   height: 300px;
   display: flex;
   flex-direction: column;
@@ -200,7 +201,7 @@ const Item = styled.div`
   }
 `;
 const ItemContainer = styled.div`
-  width: 370px;
+  width: 100%;
   height: 230px;
   border-radius: 10px;
   overflow: hidden;

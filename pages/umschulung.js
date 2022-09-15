@@ -12,11 +12,17 @@ import {
   UmschulungSection,
 } from "../src/components/sections/index";
 import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
+import Meta from "../src/components/seo-Meta/seo-meta";
 import { getPages } from "./api/services/index";
 
 const Umschulung = ({ pages }) => {
   return (
     <>
+      <Meta
+        keywords={" 'umschulung' 'recyclage'  "}
+        title={"Umschulung | BA Bildungsakademie"}
+        description="Sie sind sich sicher, dass Sie sich beruflich neu orientieren, müssen, wissen aber nicht, für welchen Beruf Sie sich begeistern können?"
+      />
       <Tooltip />
       <ScrollToTopButton />
       <MobileHeader />

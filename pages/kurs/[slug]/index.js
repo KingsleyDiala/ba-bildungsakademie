@@ -18,6 +18,7 @@ import {
   Tooltip,
   ScrollToTopButton,
 } from "../../../src/components/component/index";
+import Meta from "../../../src/components/seo-Meta/seo-meta";
 
 const Course = ({ courseDetails, courses }) => {
   const course = courseDetails.courses[0];
@@ -30,9 +31,13 @@ const Course = ({ courseDetails, courses }) => {
       item.id !== course.id
     );
   });
-
   return (
     <>
+      <Meta
+        keywords={`'kurs' 'course'`}
+        title={`${course.courseHeading} | BA Bildungsakademie`}
+        description={`${course.excerpt}`}
+      />
       <Tooltip />
       <ScrollToTopButton />
       <TopHeader />
@@ -85,14 +90,14 @@ const getCourseDetails = async (slug) => {
         featuredImage(locales: en) {
           fileName
           url
-        },
-        excerpt,
-        module,
-        ue,
-        duration,
-        language,
-        assessment,
-        qualification,
+        }
+        excerpt
+        module
+        ue
+        duration
+        language
+        assessment
+        qualification
       }
     }
   `;
