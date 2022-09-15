@@ -12,6 +12,7 @@ import {
 } from "../src/components/sections/index";
 import { getFaqs } from "./api/services/index";
 import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
+import Meta from "../src/components/seo-Meta/seo-meta";
 
 const Faq = ({ faqs }) => {
   return (
