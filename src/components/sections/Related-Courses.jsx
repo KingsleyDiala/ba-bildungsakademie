@@ -15,13 +15,13 @@ import { Pagination, Navigation, FreeMode, Autoplay } from "swiper";
 import { getRelatedCourse } from "../../../pages/api/services";
 import { isTypeSystemExtensionNode } from "graphql";
 
-const RelatedCourses = ({ relatedCourses }) => {
+const RelatedCourses = ({ relatedCourses, title }) => {
   return (
     <>
       {relatedCourses.length === 0 ? null : (
         <Section>
           <Container>
-            <h4>Ähnliche Titel</h4>
+            <h4>{title}</h4>
             <Swiper
               style={{ paddingLeft: 20, paddingRight: 20 }}
               breakpoints={{

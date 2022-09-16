@@ -10,12 +10,15 @@ import {
   MobileHeader,
   ContactSection,
   EnglishSection,
+  RelatedCourses,
 } from "../src/components/sections/index";
 import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
 import Meta from "../src/components/seo-Meta/seo-meta";
-import { getPages } from "./api/services/index";
+import { getPages, getRelatedCourse } from "./api/services/index";
 
-const English = ({ pages }) => {
+const English = ({ pages, courses }) => {
+  const courseArray = courses.categories[0].courses;
+  const page = pages.pages;
   return (
     <>
       <Meta
@@ -29,11 +32,15 @@ const English = ({ pages }) => {
       <TopHeader />
       <BottomHeader />
       <TopBanner
-        alt={pages[4].featuredImage[0].fileName}
-        image={pages[4].featuredImage[0].url}
-        text={pages[4].name}
+        alt={page[4].featuredImage[0].fileName}
+        image={page[4].featuredImage[0].url}
+        text={page[4].name}
       />
-      <EnglishSection content={pages[4]} />
+      <EnglishSection content={page[4]} />
+      <RelatedCourses
+        relatedCourses={courseArray}
+        title={"Unser Angebot an Englischkursen"}
+      />
       <ContactSection />
       <Newsletter />
       <TopFooter />
@@ -48,8 +55,12 @@ export default English;
 // Fetch pages data
 export const getStaticProps = async () => {
   const pages = (await getPages()) || [];
+  const courses = (await getRelatedCourse("englisch")) || [];
 
   return {
-    props: pages,
+    props: {
+      pages: pages,
+      courses: courses,
+    },
   };
 };

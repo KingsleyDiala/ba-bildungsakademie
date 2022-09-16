@@ -54,7 +54,10 @@ const Course = ({ courseDetails, courses }) => {
         image={course.featuredImage.url}
         categories={course.categories}
       />
-      <RelatedCourses relatedCourses={relatedCourses} />
+      <RelatedCourses
+        title={"Ähnliche Titel"}
+        relatedCourses={relatedCourses}
+      />
       <Newsletter />
       <TopFooter />
       <MiddleFooter />
