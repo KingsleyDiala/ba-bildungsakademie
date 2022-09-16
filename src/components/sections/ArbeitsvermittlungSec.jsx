@@ -35,15 +35,15 @@ const ArbeitsvermittlungSection = ({ content }) => {
             <li>die Vorbereitung auf das Bewerbungsgespräch</li>
             <li>Beratung von Arbeitsuchenden</li>
             <li>Beratung von Ausbildungssuchenden</li>
-            <li>Unterbreitung von Stelleangeboten</li>
+            <li>Unterbreitung von Stellenangeboten</li>
             <li>Beratung und Unterstützung von Arbeitgebern</li>
           </ol>
         </Box>
         <h6>Wie bekomme ich einen Vermittlungsgutschein?</h6>
         <Box>
           <p>
-            Der Vermittlungsgutschein heißt offiziell{" "}
-            <strong>Aktivierungs- und Vermittlungsgutschein</strong>{" "}
+            Der Vermittlungsgutschein heißt offiziell
+            <strong>Aktivierungs- und Vermittlungsgutschein</strong>
           </p>
           <p>
             Er wird von der Agentur für Arbeit und dem Jobcenter ausgegeben und

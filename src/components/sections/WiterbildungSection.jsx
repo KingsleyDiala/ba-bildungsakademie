@@ -48,7 +48,7 @@ const WeiterbildungSection = ({ content }) => {
           </ul>
           <p>
             Bei uns werden Weiterbildungen gefördert! Sie fragen sich wie das
-            geht? Ganz einfach! Beantrage Ihren Bildungsgutschein.
+            geht? Ganz einfach! Beantragen Sie Ihren Bildungsgutschein.
           </p>
           <p>
             Mit deinem Bildungsgutschein der Bundesagentur für Arbeit starten
@@ -60,11 +60,12 @@ const WeiterbildungSection = ({ content }) => {
           </p>
           <p>
             Ihre Voraussetzungen für die geförderte Weiterbildung? Der
-            Bildungsgutschein. All unsere Weiterbildungen sind AZAV-zertifiziert
-            und somit durch den Bildungsgutschein Ihrer Arbeitsagentur bis zu
-            100% förderbar. Gemeinsam mit der BA Bildungsakademie und KURSNET,
-            Deutschlands größter Weiterbildungsdatenbank der Bundesagentur für
-            Arbeit bringen wir Ihre Karriere in Schwung.
+            Bildungsgutschein. Alle unsere Weiterbildungen sind
+            AZAV-zertifiziert und somit durch den Bildungsgutschein Ihrer
+            Arbeitsagentur bis zu 100% förderbar. Gemeinsam mit der BA
+            Bildungsakademie und KURSNET, Deutschlands größter
+            Weiterbildungsdatenbank der Bundesagentur für Arbeit, bringen wir
+            Ihre Karriere in Schwung.
           </p>
         </Box>
         <h6>BILDUNGSGUTSCHEIN BEANTRAGEN </h6>
@@ -88,9 +89,9 @@ const WeiterbildungSection = ({ content }) => {
             Natürlich müssen einige Voraussetzungen erfüllt sein, um den
             Bildungsgutschein von der Agentur für Arbeit zu erhalten. Liegen
             alle Voraussetzungen für eine Förderung vor, erhalten Sie ein
-            Schreiben indem Sie zugesichert wird, dass die Weiterbildungskosten
-            übernommen werden und gegebenenfalls das Arbeitslosengeld
-            weitergezahlt wird.{" "}
+            Schreiben indem Ihnen zugesichert wird, dass die
+            Weiterbildungskosten übernommen werden und gegebenenfalls das
+            Arbeitslosengeld weitergezahlt wird.{" "}
           </p>
           <p>
             Einen Bildungsgutschein können Arbeitsnehmende oder Arbeitssuchende

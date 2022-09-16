@@ -22,8 +22,8 @@ const OurMethod = () => {
           <p className="bottom">
             Die BA Bildungsakademie ist die richtige Institution für Sie. Wir
             bieten Ihnen eine maßgeschneiderte Sprachausbildung, die sich
-            ausschließlich an Ihren individuellen und geschäftlichen Bedürfnisse
-            zugeschnitten ist. Unsere langjährigen Erfahrungen im Training und
+            ausschließlich an Ihre individuellen und geschäftlichen  Bedürfnisse anpasst
+            ist. Unsere langjährigen Erfahrungen im Training und
             Coaching von nicht-muttersprachlichen englischen und
             deutschsprachigen Fachkräften machen unseren Erfolg aus.
           </p>

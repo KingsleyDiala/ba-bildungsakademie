@@ -12,13 +12,13 @@ const GutscheinFormular = () => {
             Mit diesem Formular erfahren Sie, ob Sie einen Aktivierungs- und
             Vermittlungsgutschein (AVGS) erhalten könnten. Wenn ja, leiten wir
             diese an Ihren Berater bei der Agentur für Arbeit / Jobcenter
-            weiter, damit dieser Ihnen die AVGS Gutschein ausstellen kann. Das
+            weiter, damit dieser Ihnen den AVGS Gutschein ausstellen kann. Das
             Ausfüllen dieses Formulars beschleunigt die Bewerbung für Sie.
           </p>
           <h6>AVGS (Aktivierungs- und Vermittlungsgutschein):</h6>
           <p>
             Mit diesem Gutschein (AVGS) wird Ihre Maßnahme bei uns bezahlt. Ihr
-            Berater bei der Agentur für Arbeit oder dem Jobcenter stellt die
+            Berater bei der Agentur für Arbeit oder dem Jobcenter stellt den
             AVGS aus. Gern wird er auch als Arbeitsvermittlungsgutschein
             bezeichnet.
           </p>

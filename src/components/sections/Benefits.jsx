@@ -15,15 +15,15 @@ const Benefits = () => {
 
         <BottomContainer>
           <p>
-            Wir kommen zu Ihnen und halten Kurse in Ihrem Unternehmen ab,
-            stellen aber auch einen geeigneten Raum für unsere Kunden außerhalb
-            Ihres Unternehmens zur Verfügung. Wir organisieren Schulungen in
-            Ihrem Unternehmen, um Ihnen den Stress der An- und Abreise zu
-            ersparen. Wir bieten Ihnen auch die Möglichkeit, Ihr Arbeitsumfeld
-            zu verlassen und sich in unserer Schulungseinrichtung
-            weiterzubilden. Dies bleibt Ihnen überlassen, je nach Ihren
-            Präferenzen. Wir freuen uns, den Prozess zu begleiten, wie
-            erfolgreiche Kunden von unserem Programm profitieren können.
+            Wir kommen zu Ihnen und halten Kurse in Ihrem Unternehmen. stellen
+            aber auch einen geeigneten Raum für unsere Kunden außerhalb Ihres
+            Unternehmens zur Verfügung. Wir organisieren Schulungen in Ihrem
+            Unternehmen, um Ihnen den Stress der An- und Abreise zu ersparen.
+            Wir bieten Ihnen auch die Möglichkeit, Ihr Arbeitsumfeld zu
+            verlassen und sich in unserer Schulungseinrichtung weiterzubilden.
+            Dies bleibt Ihnen überlassen, je nach Ihren Präferenzen. Wir freuen
+            uns, den Prozess zu begleiten, wie erfolgreiche Kunden von unserem
+            Programm profitieren können.
           </p>
 
           <ImageContainer>

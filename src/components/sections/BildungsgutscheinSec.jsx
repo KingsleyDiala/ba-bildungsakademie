@@ -99,7 +99,7 @@ const BildungsgutscheinSection = ({ content }) => {
             alle Voraussetzungen für eine Förderung vor, erhalten Sie ein
             Schreiben indem Sie zugesichert wird, dass die Weiterbildungskosten
             übernommen werden und gegebenenfalls das Arbeitslosengeld
-            weitergezahlt wird.{" "}
+            weitergezahlt wird.
           </p>
           <p>
             Einen Bildungsgutschein können Arbeitsnehmende oder Arbeitssuchende
@@ -112,7 +112,7 @@ const BildungsgutscheinSection = ({ content }) => {
           <p>
             Es wird übrigens nicht nur Deine Weiterbildung gefördert. Die
             Agentur für Arbeit übernimmt beim Bildungsgutschein alle Kosten für
-            Lehrgang, Fahrt, Unterbringung und sogar Kinderbetreuung.{" "}
+            Lehrgang, Fahrt, Unterbringung und sogar Kinderbetreuung.
           </p>
         </Box>
         <h6>
@@ -134,7 +134,7 @@ const BildungsgutscheinSection = ({ content }) => {
         <h6>JEDERZEIT STARTKLAR</h6>
         <Box>
           <p>
-            Starte Ihre Weiterbildung wann Sie wollen. Wählen Sie einfach einen
+            Starten Sie Ihre Weiterbildung wann Sie wollen. Wählen Sie einfach einen
             Kurs aus und jetzt starten!
           </p>
         </Box>
@@ -149,7 +149,7 @@ const BildungsgutscheinSection = ({ content }) => {
         <h6>AUF HOCHSCHULNIVEAU</h6>
         <Box>
           <p>
-            Ihre Weiterbildung ist AZAV zertifiziert und staatlich anerkannt. An
+            Ihre Weiterbildung ist AZAV & ISO 9001 zertifiziert und staatlich anerkannt. An
             der BA Bildungsakademie, lernen Sie auf Hochschulniveau.
           </p>
         </Box>

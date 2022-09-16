@@ -338,7 +338,7 @@ const BigHero = () => {
               Wir Sind Ihr <br /> <span>Fahrlehrer</span>
             </h1>
             <p>
-              Vom PKW führerschein, über den motorradführerschein, bis hin zum
+              Vom PKW führerschein, über den Motorradführerschein, bis hin zum
               ASF Seminar, ist alles möglich.
             </p>
             <BtnOutlined

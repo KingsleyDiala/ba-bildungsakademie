@@ -32,13 +32,13 @@ const ConsultationSection = ({ content }) => {
         <Box>
           <p>
             Die BA Bildungsakademie Erfurt unterstützt Existenzgründer von Ihrer
-            Idee über die Firmengründung bis hin zur Markteinführung und
+            Idee über die Firmengründung, bis hin zur Markteinführung und
             erfolgreichen Etablierung am Markt. Wir hören Ihnen wirklich zu,
             erstellen ein individuelles Konzept für Sie und begleiten Sie –
             natürlich immer nach bewährten Methoden.
           </p>
           <p>
-            Die BA BIldungsakademie führt Sie durch die folgenden einfachen
+            Die BA Bildungsakademie führt Sie durch die folgenden einfachen
             Schritte, um ein komplexes Ergebnis für Ihre neuen Geschäftsideen zu
             erstellen. Wir nehmen Ihre Ideen persönlich und verhelfen Ihnen zu
             einem erfolgreichen Start.
@@ -115,7 +115,7 @@ const ConsultationSection = ({ content }) => {
           <p>
             Mit diesem Gutschein kann anders formuliert eine 100 % geförderte
             Einzelberatung durchgeführt werden. Dadurch können Sie eine Beratung
-            für die jobsuche bzw. Existenzgründung erhalten. D. h. für Sie als
+            für die Jobsuche bzw. Existenzgründung erhalten. D. h. für Sie als
             Teilnehmer fallen keine Kosten an.
           </p>
         </Box>
