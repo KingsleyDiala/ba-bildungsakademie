@@ -1,70 +1,56 @@
 import React, { useEffect } from "react";
 import styled from "styled-components";
 import { CourseCard } from "../component";
+import Autoplay from "embla-carousel-autoplay";
 import { AnimatePresence } from "framer-motion";
 import { device } from "../../../public/breakpoints";
-// Import Swiper React components
-import { Swiper, SwiperSlide } from "swiper/react";
-
-// Import Swiper styles
-import "swiper/css/navigation";
-import "swiper/css";
-import "swiper/css/pagination";
-// import required modules
-import { Pagination, Navigation, FreeMode, Autoplay } from "swiper";
+import { Carousel } from "@mantine/carousel";
+import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
+import ArrowBackIcon from "@mui/icons-material/ArrowBack";
 import { getRelatedCourse } from "../../../pages/api/services";
 import { isTypeSystemExtensionNode } from "graphql";
 
 const RelatedCourses = ({ relatedCourses, title }) => {
+  const autoplay = React.useRef(Autoplay({ delay: 5000 }));
   return (
     <>
       {relatedCourses.length === 0 ? null : (
         <Section>
           <Container>
             <h4>{title}</h4>
-            <Swiper
-              style={{ paddingLeft: 20, paddingRight: 20 }}
-              breakpoints={{
-                0: {
-                  slidesPerView: 1,
-                  spaceBetween: 10,
-                  slidesPerGroup: 1,
-                },
-                425: {
-                  slidesPerView: 1,
-                  spaceBetween: 10,
-                  slidesPerGroup: 1,
-                },
-                550: {
-                  slidesPerView: 2,
-                  spaceBetween: 20,
-                  slidesPerGroup: 1,
-                },
-                1000: {
-                  slidesPerView: 3,
-                  spaceBetween: 30,
-                  slidesPerGroup: 2,
-                },
-                1300: {
-                  slidesPerView: 4,
-                  spaceBetween: 40,
-                  slidesPerGroup: 2,
+            <Carousel
+              className="carouselContainer"
+              withIndicators
+              height={"auto"}
+              slideSize="auto"
+              slideGap="md"
+              styles={{
+                indicator: {
+                  backgroundColor: 'lIghtBlue',
+                  marginBottom: "-30px",
+                  width: 12,
+                  height: 4,
+                  transition: "width 250ms ease",
+                  "&[data-active]": {
+                    width: 40,
+                  },
                 },
               }}
-              freeMode={true}
-              autoplay={{
-                delay: 3000,
-                disableOnInteraction: true,
-              }}
-              pagination={{
-                clickable: true,
-              }}
-              navigation={false}
-              modules={[Pagination, Navigation, FreeMode, Autoplay]}
-              className="mySwiper"
+              breakpoints={[
+                { maxWidth: "md", slideSize: "50%" },
+                { maxWidth: "sm", slideSize: "100%", slideGap: 0 },
+              ]}
+              loop={true}
+              align="start"
+              plugins={[autoplay.current]}
+              nextControlIcon={<ArrowForwardIcon size={16} />}
+              previousControlIcon={<ArrowBackIcon size={16} />}
+              controlSize={50}
+              withControls
+              controlsOffset="md"
             >
               {relatedCourses.map((item, index) => (
-                <SwiperSlide key={index}>
+                <Carousel.Slide key={index}>
                   <CourseCard
                     key={index}
                     title={item.courseHeading}
@@ -77,9 +63,10 @@ const RelatedCourses = ({ relatedCourses, title }) => {
                     categorySlug={item.categories[0].slug}
                     excerpt={item.excerpt}
                   />
-                </SwiperSlide>
+                </Carousel.Slide>
               ))}
-            </Swiper>
+              {/* ...other slides */}
+            </Carousel>
           </Container>
         </Section>
       )}
@@ -112,25 +99,8 @@ const Container = styled.div`
     height: 100%;
     overflow-y: visible;
   }
-  & .swiper-slide {
-    padding-bottom: 60px;
-    text-align: center;
-    font-size: 18px;
-    background: #fff;
-
-    /* Center slide text vertically */
-    display: -webkit-box;
-    display: -ms-flexbox;
-    display: -webkit-flex;
-    display: flex;
-    -webkit-box-pack: center;
-    -ms-flex-pack: center;
-    -webkit-justify-content: center;
-    justify-content: center;
-    -webkit-box-align: center;
-    -ms-flex-align: center;
-    -webkit-align-items: center;
-    align-items: center;
+  & .carouselContainer {
+    padding-bottom: 20px;
   }
   @media ${device.laptop} {
     width: 85%;

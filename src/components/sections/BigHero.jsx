@@ -23,6 +23,7 @@ import {
 } from "@iconscout/react-unicons";
 import { BottomHeader, TopHeader as UpHeader } from "./index";
 
+
 const BigHero = () => {
   const autoplay = React.useRef(Autoplay({ delay: 5000 }));
   const router = useRouter();
