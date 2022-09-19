@@ -23,7 +23,6 @@ import {
 } from "@iconscout/react-unicons";
 import { BottomHeader, TopHeader as UpHeader } from "./index";
 
-
 const BigHero = () => {
   const autoplay = React.useRef(Autoplay({ delay: 5000 }));
   const router = useRouter();
@@ -67,7 +66,7 @@ const BigHero = () => {
                 placeholder="blur"
                 blurDataURL={"/logo1.jpg"}
                 layout="fill"
-                src="/logo1.jpg"
+                src="https://media.graphassets.com/glNAkem7SIWgSFiEJ5ie?_gl=1*ljn4ch*_ga*NjMwNTM3MTYuMTY1Nzc4NjAzMA..*_ga_G6FYGSYGZ4*MTY2MzYxNTg4Ny4zOC4xLjE2NjM2MTYwMDUuMjEuMC4w"
                 alt="logo"
               />
             </Link>
@@ -423,7 +422,7 @@ export default BigHero;
 const Section = styled.section`
   overflow: hidden;
   width: 100%;
-  height: 1000px;
+  height: 95vh;
   display: flex;
   position: relative;
   & img {

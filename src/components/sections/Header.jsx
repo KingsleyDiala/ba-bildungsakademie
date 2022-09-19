@@ -11,32 +11,35 @@ const Header = () => {
     <Section>
       <Container>
         <LogoContainer>
-          <img src='/logo1.jpg' alt='Logo' />
+          <img
+            src="https://media.graphassets.com/glNAkem7SIWgSFiEJ5ie?_gl=1*ljn4ch*_ga*NjMwNTM3MTYuMTY1Nzc4NjAzMA..*_ga_G6FYGSYGZ4*MTY2MzYxNTg4Ny4zOC4xLjE2NjM2MTYwMDUuMjEuMC4w"
+            alt="Logo"
+          />
         </LogoContainer>
-        
+
         <Nav>
           <ul>
             <li>
-              <Link href={'/'}>
+              <Link href={"/"}>
                 <>
                   <HomeIcon />
-                Startseite
+                  Startseite
                 </>
               </Link>
             </li>
             <li>
-              <Link href={'/uber-uns'}>
+              <Link href={"/uber-uns"}>
                 <>
                   <GroupsIcon />
-                Über uns
+                  Über uns
                 </>
               </Link>
             </li>
             <li>
-              <Link href={'/impressum'}>
+              <Link href={"/impressum"}>
                 <>
                   <PolicyIcon />
-                Impressum
+                  Impressum
                 </>
               </Link>
             </li>
