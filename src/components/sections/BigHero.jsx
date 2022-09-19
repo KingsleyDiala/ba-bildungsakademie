@@ -58,7 +58,7 @@ const BigHero = () => {
         </TopHeaderContainer>
       </TopHeader>
       <Header>
-        <BottomHeaderContainer>
+        <Container>
           <LogoContainer>
             <Link href={"/startseite"}>
               <Image
@@ -132,6 +132,20 @@ const BigHero = () => {
                 </a>
                 <div className="dropDownMenu">
                   <div className="box">
+                    <Link href={"/fahrlehrerausbildung"}>
+                      <a
+                        className={
+                          currentRoute === "/fahrlehrerausbildung"
+                            ? "active link kurse"
+                            : "inActive link kurse"
+                        }
+                      >
+                        Fahrlehrerausbildung
+                      </a>
+                    </Link>
+
+                    <Divider />
+
                     <Link href={"/arbeitsvermittlung"}>
                       <a
                         className={
@@ -173,18 +187,44 @@ const BigHero = () => {
                 </div>
               </li>
 
-              <li>
-                <Link href={"/beratung"}>
-                  <a
-                    className={
-                      currentRoute === "/beratung"
-                        ? "active link"
-                        : "inActive link"
-                    }
-                  >
-                    BERATUNG
-                  </a>
-                </Link>
+              <li className="linkHover">
+                <a
+                  className={
+                    currentRoute === "/englisch" || currentRoute === "/deutsch"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  <span>SPRACHE{<UilAngleDown className="icon" />}</span>
+                </a>
+                <div className="dropDownMenu">
+                  <div className="box">
+                    <Link href={"/deutsch"}>
+                      <a
+                        className={
+                          currentRoute === "/deutsch"
+                            ? "active link"
+                            : "inActive link"
+                        }
+                      >
+                        Deutsch
+                      </a>
+                    </Link>
+
+                    <Divider />
+                    <Link href={"/englisch"}>
+                      <a
+                        className={
+                          currentRoute === "/englisch"
+                            ? "active link kurse"
+                            : "inActive link kurse"
+                        }
+                      >
+                        Englisch
+                      </a>
+                    </Link>
+                  </div>
+                </div>
               </li>
 
               <li>
@@ -217,6 +257,19 @@ const BigHero = () => {
                 <div className="dropDownMenu">
                   <div className="box">
                     <Link href={"/faq"}>
+                      <a
+                        className={
+                          currentRoute === "/beratung"
+                            ? "active link kurse"
+                            : "inActive link kurse"
+                        }
+                      >
+                        Beratung
+                      </a>
+                    </Link>
+
+                    <Divider />
+                    <Link href={"/beratung"}>
                       <a
                         className={
                           currentRoute === "/faq"
@@ -271,7 +324,7 @@ const BigHero = () => {
               </li>
             </ul>
           </NavContainer>
-        </BottomHeaderContainer>
+        </Container>
       </Header>
       <Carousel
         align={"center"}
