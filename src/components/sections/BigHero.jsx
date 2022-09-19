@@ -33,6 +33,8 @@ const BigHero = () => {
     <Section>
       {scroll.y > 140 ? <UpHeader /> : null}
       {scroll.y > 140 ? <BottomHeader /> : null}
+
+      {/* =========================== TOP HEADER SECTION ===================== */}
       <TopHeader>
         <TopHeaderContainer>
           <LeftContainer>
@@ -57,8 +59,10 @@ const BigHero = () => {
           </RightContainer>
         </TopHeaderContainer>
       </TopHeader>
+
+      {/*  ================== BOTTOM HEADER SECTION ================== */}
       <Header>
-        <Container>
+        <BottomHeaderContainer>
           <LogoContainer>
             <Link href={"/startseite"}>
               <Image
@@ -324,8 +328,10 @@ const BigHero = () => {
               </li>
             </ul>
           </NavContainer>
-        </Container>
+        </BottomHeaderContainer>
       </Header>
+
+      {/* ============================= CAROUSEL SECTION ======================= */}
       <Carousel
         align={"center"}
         sx={{ flex: 1 }}
