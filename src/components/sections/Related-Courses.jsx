@@ -45,7 +45,7 @@ const RelatedCourses = ({ relatedCourses, title }) => {
               plugins={[autoplay.current]}
               nextControlIcon={<ArrowForwardIcon size={16} />}
               previousControlIcon={<ArrowBackIcon size={16} />}
-              controlSize={50}
+              controlSize={40}
               withControls
               controlsOffset="md"
             >

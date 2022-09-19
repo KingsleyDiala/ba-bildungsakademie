@@ -3,27 +3,12 @@ import styled from "styled-components";
 import BtnContained from "./Btn_Contained";
 import CourseCard from "../component/Course-Card";
 import course from "../../../public/course.jpg";
+import { BigCourseCard } from "../component/index";
 
-// Import Swiper React components
-import { Swiper, SwiperSlide } from "swiper/react";
-
-// Import Swiper styles
-import "swiper/css";
-import "swiper/css/grid";
-import "swiper/css/pagination";
-
-// import required modules
-import {
-  Grid,
-  Pagination,
-  Navigation,
-  Mousewheel,
-  Keyboard,
-  Autoplay,
-} from "swiper";
 import { device } from "../../../public/breakpoints";
 
 const CourseGrid2 = ({ courses }) => {
+  const array = [1, 2, 3, 4, 5,6,7,8,9,10,11,12,13,14]
   return (
     <CoursesContainer>
       <Container>
@@ -33,19 +18,20 @@ const CourseGrid2 = ({ courses }) => {
         </TopContainer>
 
         <MiddleContainer>
-          {courses.slice(0, 8).map((item, index) => (
-            <CourseCard
-              key={index}
-              title={item.courseHeading}
-              image={item.featuredImage.url}
-              category={item.categories[0].name}
-              alt={item.featuredImage.fileName}
-              index={index}
-              slug={item.slug}
-              id={item.id}
-              categorySlug={item.categories[0].slug}
-              excerpt={item.excerpt}
-            />
+          {courses.slice(0, 9).map((item, index) => (
+            <BigCourseCard key={index} course={item} />
+            // <CourseCard
+            //   key={index}
+            //   title={item.courseHeading}
+            //   image={item.featuredImage.url}
+            //   category={item.categories[0].name}
+            //   alt={item.featuredImage.fileName}
+            //   index={index}
+            //   slug={item.slug}
+            //   id={item.id}
+            //   categorySlug={item.categories[0].slug}
+            //   excerpt={item.excerpt}
+            // />
           ))}
         </MiddleContainer>
 
@@ -59,7 +45,7 @@ const CourseGrid2 = ({ courses }) => {
 
 export default CourseGrid2;
 
-// ==================== STYLED COMPONENTS =================
+ //==================== STYLED COMPONENTS =================
 const CoursesContainer = styled.section`
   top: 120px;
   position: relative;
@@ -78,14 +64,14 @@ const CoursesContainer = styled.section`
 `;
 const Container = styled.div`
   padding-bottom: 100px;
-  max-width: 1232px;
-  width: 85%;
+  max-width: 1440px;
+  width: 95%;
   height: fit-content;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  row-gap: 4rem;
+  row-gap: 5rem;
   overflow: hidden;
   @media ${device.laptop} {
     width: 90%;
@@ -110,12 +96,17 @@ const TopContainer = styled.div`
     margin-bottom: 1rem;
   }
   & p {
+    text-align: center;
+    width: 80%;
     opacity: 0.8rem;
     color: ${({ theme }) => theme.color.secondary2};
   }
   @media ${device.tablet} {
     & h3 {
       font-size: 2rem;
+    }
+    & p {
+      width: 95%;
     }
   }
   @media ${device.mobileL} {
@@ -130,7 +121,8 @@ const MiddleContainer = styled.div`
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 1.5rem;
+  row-gap: 5rem;
+  column-gap: 1.5rem;
   justify-content: center;
   padding: 10px 0;
   width: 100%;
