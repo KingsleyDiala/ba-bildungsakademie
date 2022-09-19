@@ -47,7 +47,7 @@ const BigCourseCard = ({ index, course }) => {
             {<CategoryIcon />} {course.categories[0].name}
           </p>
         </Link>
-        <h6>19. Sep 2022</h6>
+        <h6>{ course.courseDate ? course.courseDate : 'Sofort' }</h6>
         <StyledRating
           size="medium"
           readOnly
@@ -89,6 +89,7 @@ const Item = styled.div`
   &:hover {
     box-shadow: 5px 4px 10px 4px rgba(0, 0, 0, 0.2);
     border-bottom: 5px solid ${({ theme }) => theme.color.secondary2};
+    background-color: rgba(232, 245, 253, 0.5);
   }
   @media ${device.tablet} {
     box-shadow: 5px 4px 10px 4px rgba(0, 0, 0, 0.1);
@@ -114,7 +115,7 @@ const ImageContainer = styled.div`
     opacity: .1;
   }
   & img {
-    transition: all 2s ease;
+    transition: all 1s ease;
   }
   &:hover {
     & img {
@@ -135,6 +136,10 @@ const TextContainer = styled.div`
   padding: 0 30px;
   & h4 {
     margin: 0;
+    transition: all 0.3s ease;
+  }
+  & h4:hover {
+    color: ${({ theme }) => theme.color.secondary2};
   }
   & h6 {
     margin-top: 1rem;
@@ -143,8 +148,12 @@ const TextContainer = styled.div`
     opacity: 0.8;
   }
   & .category {
+    transition: all .3s ease;
     opacity: 1;
     color: ${({ theme }) => theme.color.secondary2};
+    &:hover {
+      color: ${({ theme }) => theme.color.secondary};
+    }
   }
   & a {
     cursor: pointer;

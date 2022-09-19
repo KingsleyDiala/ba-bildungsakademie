@@ -20,18 +20,6 @@ const CourseGrid2 = ({ courses }) => {
         <MiddleContainer>
           {courses.slice(0, 9).map((item, index) => (
             <BigCourseCard key={index} course={item} />
-            // <CourseCard
-            //   key={index}
-            //   title={item.courseHeading}
-            //   image={item.featuredImage.url}
-            //   category={item.categories[0].name}
-            //   alt={item.featuredImage.fileName}
-            //   index={index}
-            //   slug={item.slug}
-            //   id={item.id}
-            //   categorySlug={item.categories[0].slug}
-            //   excerpt={item.excerpt}
-            // />
           ))}
         </MiddleContainer>
 
