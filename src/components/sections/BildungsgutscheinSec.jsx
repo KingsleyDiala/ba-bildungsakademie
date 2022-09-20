@@ -134,8 +134,8 @@ const BildungsgutscheinSection = ({ content }) => {
         <h6>JEDERZEIT STARTKLAR</h6>
         <Box>
           <p>
-            Starten Sie Ihre Weiterbildung wann Sie wollen. Wählen Sie einfach einen
-            Kurs aus und jetzt starten!
+            Starten Sie Ihre Weiterbildung wann Sie wollen. Wählen Sie einfach
+            einen Kurs aus und jetzt starten!
           </p>
         </Box>
         <h6>ZWEI ZEITMODELLE</h6>
@@ -149,8 +149,9 @@ const BildungsgutscheinSection = ({ content }) => {
         <h6>AUF HOCHSCHULNIVEAU</h6>
         <Box>
           <p>
-            Ihre Weiterbildung ist AZAV & ISO 9001 zertifiziert und staatlich anerkannt. An
-            der BA Bildungsakademie, lernen Sie auf Hochschulniveau.
+            Ihre Weiterbildung ist AZAV & ISO 9001 zertifiziert und staatlich
+            anerkannt. An der BA Bildungsakademie, lernen Sie auf
+            Hochschulniveau.
           </p>
         </Box>
         <h6>MEHR ERFOLG BEIM BEWERBEN</h6>
@@ -176,6 +177,9 @@ const Section = styled.section`
   display: flex;
   justify-content: center;
   align-items: center;
+  @media ${device.mobileL} {
+    top: 90px;
+  }
 `;
 const Container = styled.div`
   width: 65%;

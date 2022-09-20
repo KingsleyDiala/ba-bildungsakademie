@@ -12,7 +12,6 @@ const DetailBoxes = () => {
           <h6> Ausbildungsinhalte</h6>
           <h2> Ausbildungs-Programm </h2>
           <p>
-            
             Als Mitglied des Presseclubs der Universität Oxford haben wir Zugang
             zu relevanten Schulungsressourcen, Nachrichten und Artikeln, die ein
             vielfältiges Klassenzimmer für Sprachschüler bilden. Unsere
@@ -26,14 +25,12 @@ const DetailBoxes = () => {
           <TopContainer>
             <h3 className="back"> Face-to-Face-Kurs </h3>
             <p className="back">
-              
               Die moderne Art des Unterrichts im Klassenzimmer: Ein Lehrer
               unterstützt die Lernenden mit einem individuellen Lehrplan in
               Konversationskursen in der Gruppe, auf Wunsch auch mit
               Privatunterricht oder Einzelunterricht.
             </p>
             <p className="front">
-              
               Wir bieten zahlreiche Themen aus verschiedenen Branchen an. Unser
               Professional-Kurs ist für Lernende geeignet, die ein
               strukturiertes Programm und einen vertieften Einblick in
@@ -46,7 +43,6 @@ const DetailBoxes = () => {
           <BottomContainer>
             <h3 className="back"> Unsere Methode </h3>
             <p className="back">
-              
               Wir verwenden einen kommunikativen und aufgabenorientierten
               Ansatz, bei dem die mündlichen Fähigkeiten in praxisrelevanten
               Situationen trainiert werden. Rollenspiele, Übungen und
@@ -54,7 +50,6 @@ const DetailBoxes = () => {
               auch bei unterschiedlichen Lernstilen.
             </p>
             <p className="front">
-              
               Während der Ausbildung führen wir regelmäßige Evaluierungen durch.
               Nach Abschluss der Schulung geben wir eine detaillierte Bewertung
               der Lernfortschritte und Empfehlungen für weitere Maßnahmen.

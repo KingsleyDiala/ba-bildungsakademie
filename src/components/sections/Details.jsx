@@ -9,7 +9,6 @@ const Details = () => {
         <LeftContainer>
           <h4>Unser Lehrkonzept</h4>
           <p>
-            
             Das BA-Englisch-Trainingskonzept beinhaltet die Einbeziehung von
             alltäglichen Ereignissen, Themen und interaktiven Übungen, um unsere
             Lernenden zu motivieren. Unser Ziel ist es, dass unsere Kunden über
@@ -20,7 +19,6 @@ const Details = () => {
             Schulungsunterlagen sind modern und immer auf dem neuesten Stand.
           </p>
           <p>
-            
             Vereinbaren Sie einen Termin mit unseren Koordinatoren für ein
             detailliertes Programm und Konzept, das direkt auf Ihr Unternehmen
             zugeschnitten ist. Wir helfen Ihnen, Ihre Sprach- und
@@ -30,23 +28,19 @@ const Details = () => {
         <RightContainer>
           <h4> Wer unseren Kurs braucht </h4>
           <p>
-            
             Sind Sie ein Unternehmen, das mit englischsprachigen Kunden zu tun
             hat?
           </p>
           <p> Ist Ihr Unternehmen ein Global Player? </p>
           <p>
-            
             Haben Sie ausländische Mitarbeiter, die ihre Deutschkenntnisse
             auffrischen müssen, um für das deutsche Arbeitsumfeld fit zu sein?
           </p>
           <p>
-            
             Sind Sie eine Person, die die Notwendigkeit sieht, ihre Kenntnisse
             in Englisch und Deutsch zu erweitern?
           </p>
           <p>
-            
             Vereinbaren Sie einen Termin mit unseren Koordinatoren, um ein
             detailliertes, auf Ihr Unternehmen zugeschnittenes Programm und
             Konzept zu erhalten. Wir helfen Ihnen, Ihre Sprach- und

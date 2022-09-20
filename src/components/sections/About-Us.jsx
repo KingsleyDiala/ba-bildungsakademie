@@ -13,10 +13,9 @@ const AboutSection = () => {
           <p className="top">
             Die BA Bildungsakademie hat Ausbilder in ganz Deutschland. Unser
             Netzwerk an kompetenten Sprachtrainern macht uns zu einem starken
-            und bundesweiten Partner für Sie. Unser Ziel ist es, Ihnen
-            die Weiterbildung in Ihrem Unternehmen so einfach wie möglich zu
-            machen und wie Sie Ihre Sprachkenntnisse am besten verbessern
-            können.
+            und bundesweiten Partner für Sie. Unser Ziel ist es, Ihnen die
+            Weiterbildung in Ihrem Unternehmen so einfach wie möglich zu machen
+            und wie Sie Ihre Sprachkenntnisse am besten verbessern können.
           </p>
 
           <p className="bottom">

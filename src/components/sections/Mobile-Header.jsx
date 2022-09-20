@@ -9,7 +9,15 @@ const MobileHeader = () => {
   return (
     <Header>
       <Container>
-        <Image placeholder="blur" blurDataURL="/assets/logo1.jpg" src={"/assets/logo1.jpg"} height={45} width={140} />
+        <Image
+          placeholder="blur"
+          blurDataURL="/assets/logo1.jpg"
+          src={
+            "https://media.graphassets.com/glNAkem7SIWgSFiEJ5ie?_gl=1*ljn4ch*_ga*NjMwNTM3MTYuMTY1Nzc4NjAzMA..*_ga_G6FYGSYGZ4*MTY2MzYxNTg4Ny4zOC4xLjE2NjM2MTYwMDUuMjEuMC4w"
+          }
+          height={40}
+          width={120}
+        />
         <MobileDrawer />
       </Container>
     </Header>
@@ -31,8 +39,10 @@ const Header = styled.section`
   }
 `;
 const Container = styled.div`
+  opacity: 1;
   padding: 15px 8%;
   display: flex;
+  flex-direction: row-reverse;
   justify-content: space-between;
   align-items: center;
   & img {

@@ -59,6 +59,7 @@ const Section = styled.section`
     );
   }
   @media ${device.mobileL} {
+    top: 70px;
     & .gradient {
       background: linear-gradient(
         270deg,

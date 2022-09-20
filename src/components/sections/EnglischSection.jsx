@@ -72,6 +72,9 @@ const Section = styled.section`
   display: flex;
   justify-content: center;
   align-items: center;
+  @media ${device.mobileL} {
+    top: 90px;
+  }
 `;
 const Container = styled.div`
   width: 65%;
