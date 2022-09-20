@@ -221,7 +221,7 @@ const MobileDrawer = () => {
               </Link>
             </SubMenuContainer>
           </nav>
-          <Social>
+          {/* <Social>
             <Link href={"#"}>
               <WhatsAppIcon />
             </Link>
@@ -234,7 +234,7 @@ const MobileDrawer = () => {
             <Link href={"#"}>
               <FacebookIcon />
             </Link>
-          </Social>
+          </Social> */}
         </Container>
       </Drawer>
 
