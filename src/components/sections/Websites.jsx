@@ -4,14 +4,16 @@ import styled from "styled-components";
 import { device } from "../../../public/breakpoints";
 import { Button } from "@mui/material";
 import EastIcon from "@mui/icons-material/East";
+import Image from "next/image";
+import ArrowRightIcon from "@mui/icons-material/ArrowRight";
 
 const Websites = () => {
   return (
     <Section>
       <Container>
-        {/* Bildungsakademie */}
+        {/* ==================== BILDUNGSAKADEMIE ==================== */}
         <Item>
-          <ItemContainer
+          <TopContainer
             style={{
               backgroundImage: "url(/assets/slider-2.jpg)",
               backgroundPosition: "center",
@@ -26,45 +28,82 @@ const Websites = () => {
               }}
             >
               <h5>Bildungsakademie</h5>
-              <LinksContainer>
-                <ContainerLeft>
-                  <Link href={"/umschulung"}>Umschulung</Link>
-                  <Link href={"/wieterbildung"}>Weiterbildung</Link>
-                  <Link href={"/arbietsvermittlung"}>Arbeitsvermittlung</Link>
-                  <Link href={"/bildungsgutschein"}>Bildungsgutschein</Link>
-                </ContainerLeft>
-                <ContainerRight>
-                  <Link href={"/umschulung"}>Sprache</Link>
-                  <Link href={"/wieterbildung"}>Coaching</Link>
-                  <Link href={"/arbietsvermittlung"}>Beratung</Link>
-                  <Link href={"/bildungsgutschein"}>Maßnahmen</Link>
-                </ContainerRight>
-              </LinksContainer>
             </OverLay>
-          </ItemContainer>
+          </TopContainer>
 
-          <ButtonContainer>
-            <Link href={"/startseite"}>
-              <Button
-                sx={{
-                  width: "100%",
-                  height: "100%",
-                  color: "#001340",
-                  borderColor: "white",
-                  border: "1px solid",
-                }}
-                endIcon={<EastIcon />}
-                variant="outlined"
-              >
-                Bildungsakademie
-              </Button>
-            </Link>
-          </ButtonContainer>
+          <BottomContainer>
+            <h4> Bildungsakademie</h4>
+
+            <LinksContainer>
+              <ContainerLeft>
+                <Link href={"/umschulung"}>
+                  <p>
+                    <ArrowRightIcon /> Umschulung
+                  </p>
+                </Link>
+                <Link href={"/wieterbildung"}>
+                  <p>
+                    <ArrowRightIcon /> Weiterbildung
+                  </p>
+                </Link>
+                <Link href={"/arbietsvermittlung"}>
+                  <p>
+                    <ArrowRightIcon /> Arbeitsvermittlung
+                  </p>
+                </Link>
+                <Link href={"/bildungsgutschein"}>
+                  <p>
+                    <ArrowRightIcon /> Bildungsgutschein
+                  </p>
+                </Link>
+              </ContainerLeft>
+              <ContainerRight>
+                <Link href={"/umschulung"}>
+                  <p>
+                    <ArrowRightIcon /> Sprache
+                  </p>
+                </Link>
+                <Link href={"/wieterbildung"}>
+                  <p>
+                    <ArrowRightIcon /> Coaching
+                  </p>
+                </Link>
+                <Link href={"/arbietsvermittlung"}>
+                  <p>
+                    <ArrowRightIcon /> Beratung
+                  </p>
+                </Link>
+                <Link href={"/bildungsgutschein"}>
+                  <p>
+                    <ArrowRightIcon /> Maßnahmen
+                  </p>
+                </Link>
+              </ContainerRight>
+            </LinksContainer>
+
+            <ButtonContainer>
+              <Link href={"/startseite"}>
+                <Button
+                  sx={{
+                    width: "100%",
+                    height: "100%",
+                    color: "#001340",
+                    borderColor: "white",
+                    border: "1px solid",
+                  }}
+                  endIcon={<EastIcon />}
+                  variant="outlined"
+                >
+                  Bildungsakademie
+                </Button>
+              </Link>
+            </ButtonContainer>
+          </BottomContainer>
         </Item>
 
-        {/* Fahrshcule */}
-        <Item>
-          <ItemContainer
+        {/* ==================== FAHRSCHULE ==================== */}
+        <Item style={{ backgroundColor: "#d6fbf6" }}>
+          <TopContainer
             style={{
               backgroundImage: "url(/assets/hero3.jpeg)",
               backgroundPosition: "center",
@@ -79,41 +118,60 @@ const Websites = () => {
               }}
             >
               <h5>Fahrshcule</h5>
-              <LinksContainer>
-                <ContainerLeft>
-                  <Link href={"/umschulung"}>Klasse A</Link>
-                  <Link href={"/wieterbildung"}>Klasse B</Link>
-                </ContainerLeft>
-                <ContainerRight>
-                  <Link href={"/umschulung"}>Klasse C</Link>
-                  <Link href={"/wieterbildung"}>Klasse D</Link>
-                </ContainerRight>
-              </LinksContainer>
             </OverLay>
-          </ItemContainer>
+          </TopContainer>
 
-          <ButtonContainer>
-            <Link href={"https://www.ba-fahrschule.de"}>
-              <Button
-                sx={{
-                  width: "100%",
-                  height: "100%",
-                  color: "#001340",
-                  borderColor: "white",
-                  border: "1px solid",
-                }}
-                endIcon={<EastIcon />}
-                variant="outlined"
-              >
-                Fahrschule
-              </Button>
-            </Link>
-          </ButtonContainer>
+          <BottomContainer>
+            <h4> BA Fahrschule </h4>
+            <LinksContainer>
+              <ContainerLeft>
+                <Link href={"/#"}>
+                  <p>
+                    <ArrowRightIcon /> Klasse A
+                  </p>
+                </Link>
+                <Link href={"/#"}>
+                  <p>
+                    <ArrowRightIcon /> Klasse B
+                  </p>
+                </Link>
+              </ContainerLeft>
+              <ContainerRight>
+                <Link href={"/#"}>
+                  <p>
+                    <ArrowRightIcon /> Klasse C
+                  </p>
+                </Link>
+                <Link href={"/#"}>
+                  <p>
+                    <ArrowRightIcon /> Klasse D
+                  </p>
+                </Link>
+              </ContainerRight>
+            </LinksContainer>
+            <ButtonContainer>
+              <Link href={"https://www.ba-fahrschule.de"}>
+                <Button
+                  sx={{
+                    width: "100%",
+                    height: "100%",
+                    color: "#001340",
+                    borderColor: "white",
+                    border: "1px solid",
+                  }}
+                  endIcon={<EastIcon />}
+                  variant="outlined"
+                >
+                  Fahrschule
+                </Button>
+              </Link>
+            </ButtonContainer>
+          </BottomContainer>
         </Item>
 
-        {/* Pflege */}
-        <Item>
-          <ItemContainer
+        {/* ==================== PFLEGE ==================== */}
+        <Item style={{ backgroundColor: "#fcecf0" }}>
+          <TopContainer
             style={{
               backgroundImage: "url('/assets/hero mobile4.jpg')",
               backgroundPosition: "center",
@@ -128,34 +186,60 @@ const Websites = () => {
               }}
             >
               <h5>Pflege</h5>
-              <LinksContainer style={{ width: "100%" }}>
-                <ContainerLeft style={{ width: "100%" }}>
-                  <Link href={"/umschulung"}>PflegeMaßnahmen</Link>
-                  <Link href={"/wieterbildung"}>KrankenPlege</Link>
-                  <Link href={"/arbietsvermittlung"}>Beratung</Link>
-                  <Link href={"/umschulung"}>Haushaltsführung</Link>
-                </ContainerLeft>
-              </LinksContainer>
             </OverLay>
-          </ItemContainer>
+          </TopContainer>
 
-          <ButtonContainer>
-            <Link href={"https://www.ba-pflege.de"}>
-              <Button
-                sx={{
-                  width: "100%",
-                  height: "100%",
-                  color: "#001340",
-                  borderColor: "white",
-                  border: "1px solid",
-                }}
-                endIcon={<EastIcon />}
-                variant="outlined"
-              >
-                Pflege
-              </Button>
-            </Link>
-          </ButtonContainer>
+          <BottomContainer>
+            <h4>BA Pflege</h4>
+            <LinksContainer style={{ width: "100%" }}>
+              <ContainerLeft style={{ width: "100%" }}>
+                <Link href={"/#"}>
+                  <p>
+                    <ArrowRightIcon /> PflegeMaßnahmen
+                  </p>
+                </Link>
+                <Link href={"/#"}>
+                  <p>
+                    <ArrowRightIcon /> KrankenPlege
+                  </p>
+                </Link>
+                <Link href={"/#"}>
+                  <p>
+                    <ArrowRightIcon /> Häusliche KrankenPlege
+                  </p>
+                </Link>
+              </ContainerLeft>
+              <ContainerRight>
+                <Link href={"/#"}>
+                  <p>
+                    <ArrowRightIcon /> Haushaltsführung
+                  </p>
+                </Link>
+                <Link href={"/#"}>
+                  <p>
+                    <ArrowRightIcon /> Beratung
+                  </p>
+                </Link>
+              </ContainerRight>
+            </LinksContainer>
+            <ButtonContainer>
+              <Link href={"https://www.ba-pflege.de"}>
+                <Button
+                  sx={{
+                    width: "100%",
+                    height: "100%",
+                    color: "#001340",
+                    borderColor: "white",
+                    border: "1px solid",
+                  }}
+                  endIcon={<EastIcon />}
+                  variant="outlined"
+                >
+                  Pflege
+                </Button>
+              </Link>
+            </ButtonContainer>
+          </BottomContainer>
         </Item>
       </Container>
     </Section>
@@ -173,9 +257,10 @@ const Section = styled.section`
   height: fit-content;
 `;
 const Container = styled.div`
+  position: relative;
   margin-top: 80px;
-  width: 80%;
-  max-width: 1332px;
+  width: 90%;
+  max-width: 1440px;
   height: fit-content;
   padding: 100px 0;
   display: flex;
@@ -185,22 +270,38 @@ const Container = styled.div`
   gap: 3rem 3rem;
   @media ${device.mobileL} {
     width: 90%;
+    padding: 30px 0 60px 0;
   }
-  @media ${device.mobileS} {
+  @media ${device.mobileM} {
     width: 95%;
   }
 `;
 const Item = styled.div`
-  width: 390px;
-  height: 300px;
+  background-color: ${({ theme }) => theme.color.accent2};
+  width: 400px;
+  height: 650px;
   display: flex;
   flex-direction: column;
   row-gap: 1rem;
+  border-radius: 10px;
+  transition: all 0.4s ease;
+  &:hover {
+    box-shadow: 5px 4px 10px 5px rgba(0, 0, 0, 0.2);
+  }
+  @media ${device.tablet} {
+    box-shadow: 5px 4px 10px 5px rgba(0, 0, 0, 0.1);
+    :hover {
+      box-shadow: none;
+    }
+  }
   @media ${device.mobileL} {
-    height: 350px;
+    padding-bottom: 20px;
+  }
+  @media (max-width: 380px) {
+    height: fit-content;
   }
 `;
-const ItemContainer = styled.div`
+const TopContainer = styled.div`
   width: 100%;
   height: 230px;
   border-radius: 10px;
@@ -211,7 +312,6 @@ const ItemContainer = styled.div`
 `;
 const OverLay = styled.div`
   padding: 40px 30px;
-  background-color: bisque;
   display: flex;
   flex-direction: column;
   justify-content: start;
@@ -224,20 +324,50 @@ const OverLay = styled.div`
     margin: 0;
   }
 `;
+const BottomContainer = styled.div`
+  height: 370px;
+  width: 100%;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 1rem;
+  position: relative;
+  & h4 {
+    margin-top: 20px;
+    margin-bottom: 3rem;
+  }
+  & p {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+  }
+  @media ${device.mobileL} {
+    padding: 20px;
+    & h4 {
+      margin-top: 10px;
+      margin-bottom: 1rem;
+    }
+  }
+  @media (max-width: 380px) {
+    height: fit-content;
+  }
+`;
 const LinksContainer = styled.div`
   display: flex;
   justify-content: space-between;
-  align-items: center;
-  column-gap: 4rem;
-  @media ${device.mobileS} {
-    column-gap: 2rem;
+  align-items: flex-start;
+  column-gap: 1rem;
+  position: relative;
+  @media (max-width: 380px) {
+    flex-direction: column;
   }
 `;
 const ContainerLeft = styled.div`
   display: flex;
   flex-direction: column;
   justify-content: center;
-  row-gap: 0.2rem;
+  row-gap: 0.3rem;
   & a {
     transition: all 0.4s ease;
   }
@@ -256,8 +386,7 @@ const ContainerLeft = styled.div`
 const ContainerRight = styled.div`
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  row-gap: 0.2rem;
+  row-gap: 0.3rem;
   & a {
     transition: all 0.4s ease;
   }
@@ -266,11 +395,26 @@ const ContainerRight = styled.div`
   }
 `;
 const ButtonContainer = styled.div`
+  position: absolute;
+  bottom: 0px;
+  left: 0;
+  right: 0;
+  margin-left: auto;
+  margin-right: auto;
   border-radius: 10px;
-  width: 100%;
+  width: 80%;
   height: 56px;
   font-family: "Poppins", sans-serif;
   font-size: 18px;
   font-weight: 600;
+  @media ${device.mobileL} {
+    bottom: 20px;
+  }
+  @media (max-width: 380px) {
+    position: relative;
+    margin-top: 3rem;
+    margin-left: 0;
+    width: 100%;
+  }
 `;
 

@@ -190,7 +190,7 @@ const MobileDrawer = () => {
               className="linkContainer"
             >
               <UilEllipsisH className="icon" />
-              <Link href={"/startseite"}>
+              <Link href={"#"}>
                 <div>
                   <p>MEHR</p> <UilAngleRight className="arrowDown" />
                 </div>
