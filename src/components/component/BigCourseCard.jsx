@@ -17,18 +17,20 @@ const BigCourseCard = ({ index, course }) => {
 
   return (
     <Item key={index}>
-      <ImageContainer>
-        <Image
-          style={{ position: "relative" }}
-          layout="fill"
-          objectFit="cover"
-          blurDataURL={course.featuredImage.url}
-          placeholder="blur"
-          alt={course.featuredImage.fileName}
-          src={course.featuredImage.url}
-        />
-        <div className="overlay"></div>
-      </ImageContainer>
+      <Link href={"/kurs/[slug]"} as={`/kurs/${course.slug}`}>
+        <ImageContainer>
+          <Image
+            style={{ position: "relative" }}
+            layout="fill"
+            objectFit="cover"
+            blurDataURL={course.featuredImage.url}
+            placeholder="blur"
+            alt={course.featuredImage.fileName}
+            src={course.featuredImage.url}
+          />
+          <div className="overlay"></div>
+        </ImageContainer>
+      </Link>
       <TextContainer>
         <Link
           href={"/kategorie/[kategorie]"}
@@ -47,7 +49,7 @@ const BigCourseCard = ({ index, course }) => {
             {<CategoryIcon />} {course.categories[0].name}
           </p>
         </Link>
-        <h6>{ course.courseDate ? course.courseDate : 'Sofort' }</h6>
+        <h6>{course.courseDate ? course.courseDate : "Sofort"}</h6>
         <StyledRating
           size="medium"
           readOnly
@@ -87,17 +89,19 @@ const Item = styled.div`
   align-items: center;
   transition: all 0.5s ease;
   &:hover {
-    box-shadow: 5px 4px 10px 4px rgba(0, 0, 0, 0.2);
+    box-shadow: 5px 4px 10px 4px rgba(0, 0, 0, 0.1);
     border-bottom: 5px solid ${({ theme }) => theme.color.secondary2};
     background-color: rgba(232, 245, 253, 0.5);
   }
   @media ${device.tablet} {
     box-shadow: 5px 4px 10px 4px rgba(0, 0, 0, 0.1);
     border-bottom: 5px solid ${({ theme }) => theme.color.secondary2};
+    background-color: ${({ theme }) => theme.color.lightGray};
   }
 `;
 
 const ImageContainer = styled.div`
+  cursor: pointer;
   top: -5%;
   width: 90%;
   position: relative;

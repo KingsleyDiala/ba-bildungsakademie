@@ -1,7 +1,7 @@
 import { Drawer, useMantineTheme, Burger } from "@mantine/core";
-import { useState } from "react";
+import { useState, useRef } from "react";
 import styled from "styled-components";
-import { UilBars, UilAngleDown, UilEstate, UilCell, UilBookAlt, UilComments, UilPhone, UilEllipsisH } from "@iconscout/react-unicons";
+import { UilBars, UilAngleDown, UilAngleRight, UilEstate, UilCell, UilBookAlt, UilComments, UilPhone, UilEllipsisH } from "@iconscout/react-unicons";
 import Link from "next/link";
 import Image from "next/image";
 import PhoneIcon from "@mui/icons-material/Phone";
@@ -11,12 +11,24 @@ import WhatsAppIcon from "@mui/icons-material/WhatsApp";
 import InstagramIcon from "@mui/icons-material/Instagram";
 import LinkedInIcon from "@mui/icons-material/LinkedIn";
 import FacebookIcon from "@mui/icons-material/Facebook";
+import CategoryIcon from "@mui/icons-material/Category";
+import KeyboardBackspaceIcon from "@mui/icons-material/KeyboardBackspace";
+import { elementAcceptingRef } from "@mui/utils";
+import DescriptionIcon from "@mui/icons-material/Description";
+
 
 const MobileDrawer = () => {
   const [burgerOpened, setBurgerOpened] = useState(false);
   const [opened, setOpened] = useState(false);
   const theme = useMantineTheme();
   const title = opened ? "Close navigation" : "Open navigation";
+
+  // Set active and inactive states to true or false
+  const [courseContainer, setCourseContainer] = useState(false)
+  const [vermittlung, setVermittlung] = useState(false)
+  const [language, setLanguage] = useState(false)
+  const [more, setMore] = useState(false)
+
   return (
     <>
       <Drawer
@@ -52,43 +64,163 @@ const MobileDrawer = () => {
               placeholder="blur"
             />
           </div>
-          <LinkContainer className="linkContainer">
-            <UilEstate className="icon" />
-            <Link href={"/startseite"}> Startseite </Link>
-          </LinkContainer>
+          <nav>
+            <LinkContainer className="linkContainer">
+              <UilEstate className="icon" />
+              <Link href={"/startseite"}> Startseite </Link>
+            </LinkContainer>
 
-          <LinkContainer className="linkContainer">
-            <UilCell className="icon" />
-            <Link href={"/uber-uns"}> Über Uns </Link>
-          </LinkContainer>
+            <LinkContainer className="linkContainer">
+              <UilCell className="icon" />
+              <Link href={"/uber-uns"}> Über Uns </Link>
+            </LinkContainer>
 
-          <LinkContainer className="linkContainer">
-            <UilBookAlt className="icon" />
-            <Link href={"/kurse"}>
-              <div>
-                <p>KURSE</p> <UilAngleDown className="arrowDown" />
-              </div>
-            </Link>
-          </LinkContainer>
+            <LinkContainer
+              onClick={() => setCourseContainer(true)}
+              id="kurse"
+              className="linkContainer"
+            >
+              <UilBookAlt className="icon" />
+              <Link href={"#"}>
+                <div>
+                  <p>KURSE</p> <UilAngleRight className="arrowDown" />
+                </div>
+              </Link>
+            </LinkContainer>
 
-          <LinkContainer className="linkContainer">
-            <UilComments className="icon" />
-            <Link href={"/beratung"}> Beratung </Link>
-          </LinkContainer>
+            {/* ====== COURSE SUBMENU NAVIGATION ======== */}
+            <SubMenuContainer className={courseContainer ? "active" : null}>
+              <p onClick={() => setCourseContainer(false)} id="back">
+                <KeyboardBackspaceIcon /> Zurück
+              </p>
+              <Link href={"/kategorie/[kategorie]"} as={`/kategorie/deutsch`}>
+                <a>{<CategoryIcon />} Deutsch</a>
+              </Link>
+              <Link href={"/kategorie/[kategorie]"} as={`/kategorie/englisch`}>
+                <a>{<CategoryIcon />} Englisch</a>
+              </Link>
+              <Link href={"/kategorie/[kategorie]"} as={`/kategorie/coaching`}>
+                <a>{<CategoryIcon />} Coaching</a>
+              </Link>
+              <Link
+                href={"/kategorie/[kategorie]"}
+                as={`/kategorie/geschaftlich`}
+              >
+                <a>{<CategoryIcon />} Geschäftlich</a>
+              </Link>
+              <Link
+                href={"/kategorie/[kategorie]"}
+                as={`/kategorie/vermittlung`}
+              >
+                <a>{<CategoryIcon />} VERMITTLUNG</a>
+              </Link>
+              <Link
+                href={"/kategorie/[kategorie]"}
+                as={`/kategorie/fahrschule`}
+              >
+                <a>{<CategoryIcon />} Fahrschule</a>
+              </Link>
+            </SubMenuContainer>
 
-          <LinkContainer className="linkContainer">
-            <UilPhone className="icon" />
-            <Link href={"/kontakt"}> Kontakt </Link>
-          </LinkContainer>
+            <LinkContainer
+              onClick={() => setVermittlung(true)}
+              className="linkContainer"
+            >
+              <UilComments className="icon" />
+              <Link href={"#"}>
+                <div>
+                  <p>VERMITTLUNG</p>
+                  <UilAngleRight className="arrowDown" />
+                </div>
+              </Link>
+            </LinkContainer>
 
-          <LinkContainer className="linkContainer">
-            <UilEllipsisH className="icon" />
-            <Link href={"/startseite"}>
-              <div>
-                <p>MEHR</p> <UilAngleDown className="arrowDown" />
-              </div>
-            </Link>
-          </LinkContainer>
+            {/* ====== VERMITTLUNG SUBMENU NAVIGATION ======== */}
+            <SubMenuContainer className={vermittlung ? "active" : null}>
+              <p onClick={() => setVermittlung(false)} id="back">
+                <KeyboardBackspaceIcon /> Zurück
+              </p>
+              <Link href={"/fahrlehrerausbildung"}>
+                <a>{<DescriptionIcon />} Fahrlehrerausbildung</a>
+              </Link>
+              <Link href={"/arbeitsvermittlung"}>
+                <a>{<DescriptionIcon />} Arbeitsvermittlung</a>
+              </Link>
+              <Link href={"/bildungsgutschein"}>
+                <a>{<DescriptionIcon />} Bildungsgutschein</a>
+              </Link>
+              <Link href={"/anmeldung"}>
+                <a>{<DescriptionIcon />} Gutschein beantragen</a>
+              </Link>
+            </SubMenuContainer>
+
+            <LinkContainer
+              onClick={() => setLanguage(true)}
+              className="linkContainer"
+            >
+              <UilComments className="icon" />
+              <Link href={"#"}>
+                <div>
+                  <p>SPRACHE</p>
+                  <UilAngleRight className="arrowDown" />
+                </div>
+              </Link>
+            </LinkContainer>
+
+            {/* ====== SPRACHE SUBMENU NAVIGATION ======== */}
+            <SubMenuContainer className={language ? "active" : null}>
+              <p onClick={() => setLanguage(false)} id="back">
+                <KeyboardBackspaceIcon /> Zurück
+              </p>
+              <Link href={"/fahrlehrerausbildung"}>
+                <a>{<DescriptionIcon />} Englisch</a>
+              </Link>
+              <Link href={"/arbeitsvermittlung"}>
+                <a>{<DescriptionIcon />} Deutsch</a>
+              </Link>
+            </SubMenuContainer>
+
+            <LinkContainer className="linkContainer">
+              <UilPhone className="icon" />
+              <Link href={"/kontakt"}> Kontakt </Link>
+            </LinkContainer>
+
+            <LinkContainer
+              onClick={() => setMore(true)}
+              className="linkContainer"
+            >
+              <UilEllipsisH className="icon" />
+              <Link href={"/startseite"}>
+                <div>
+                  <p>MEHR</p> <UilAngleRight className="arrowDown" />
+                </div>
+              </Link>
+            </LinkContainer>
+
+            {/* ====== MEHR SUBMENU NAVIGATION ======== */}
+            <SubMenuContainer className={more ? "active" : null}>
+              <p onClick={() => setMore(false)} id="back">
+                <KeyboardBackspaceIcon /> Zurück
+              </p>
+              <Link href={"/beratung"}>
+                <a>{<DescriptionIcon />} Beratung</a>
+              </Link>
+              <Link href={"/faq"}>
+                <a style={{ textTransform: "none" }}>
+                  {<DescriptionIcon />} FAQs
+                </a>
+              </Link>
+              <Link href={"/anmeldung"}>
+                <a>{<DescriptionIcon />} Anmeldung</a>
+              </Link>
+              <Link href={"/datenschutz"}>
+                <a>{<DescriptionIcon />} Datenschutz</a>
+              </Link>
+              <Link href={"/impressum"}>
+                <a>{<DescriptionIcon />} Impressum</a>
+              </Link>
+            </SubMenuContainer>
+          </nav>
           <Social>
             <Link href={"#"}>
               <WhatsAppIcon />
@@ -127,6 +259,17 @@ const Container = styled.div`
   display: flex;
   flex-direction: column;
   row-gap: 10px;
+  & nav {
+    display: flex;
+    flex-direction: column;
+    row-gap: 1rem;
+    position: relative;
+    align-items: center;
+    & .active {
+    left: 0;
+    opacity: 1;
+  }
+  }
   & .hamburger {
     width: 35px;
     height: 35px;
@@ -192,6 +335,35 @@ const LinkContainer = styled.div`
     }
   }
 `;
+const SubMenuContainer = styled.div`
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  row-gap: 1rem;
+  padding: 20px 0;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 110%;
+  opacity: 0;
+  background-color: ${({ theme }) => theme.color.primary};
+  z-index: 1;
+  transition: all 0.4s ease;
+  & p {
+    display: flex;
+    align-items: center;
+    column-gap: 10px;
+  }
+  & a {
+    padding: 10px;
+    border-radius: 25px;
+    text-transform: uppercase;
+    background-color: ${({ theme }) => theme.color.accent2};
+    display: flex;
+    column-gap: 15px;
+  }
+`;
+
 const Content = styled.div`
   display: flex;
   align-items: center;

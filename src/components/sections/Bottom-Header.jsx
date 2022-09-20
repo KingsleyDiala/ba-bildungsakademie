@@ -223,7 +223,7 @@ const BottomHeader = () => {
               </a>
               <div className="dropDownMenu">
                 <div className="box">
-                  <Link href={"/faq"}>
+                  <Link href={"/beratung"}>
                     <a
                       className={
                         currentRoute === "/beratung"
@@ -236,7 +236,7 @@ const BottomHeader = () => {
                   </Link>
 
                   <Divider />
-                  <Link href={"/beratung"}>
+                  <Link href={"/faq"}>
                     <a
                       className={
                         currentRoute === "/faq"
@@ -343,6 +343,7 @@ const Container = styled.section`
   }
 `;
 const LogoContainer = styled.section`
+  opacity: 1;
   display: flex;
   justify-content: center;
   position: relative;
@@ -366,6 +367,7 @@ const NavContainer = styled.section`
   align-items: center;
   justify-content: center;
   column-gap: 2rem;
+  opacity: 1;
   & a {
     transition: all 0.4s ease;
     &:active {

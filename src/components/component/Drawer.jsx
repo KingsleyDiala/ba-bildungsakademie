@@ -71,43 +71,45 @@ export default function Drawer() {
           placeholder="blur"
         />
       </div>
-      <LinkContainer className="linkContainer">
-        <UilEstate className="icon" />
-        <Link href={"/startseite"}> Startseite </Link>
-      </LinkContainer>
+      <nav>
+        <LinkContainer className="linkContainer">
+          <UilEstate className="icon" />
+          <Link href={"/startseite"}> Startseite </Link>
+        </LinkContainer>
 
-      <LinkContainer className="linkContainer">
-        <UilCell className="icon" />
-        <Link href={"/uber-uns"}> Über Uns </Link>
-      </LinkContainer>
+        <LinkContainer className="linkContainer">
+          <UilCell className="icon" />
+          <Link href={"/uber-uns"}> Über Uns </Link>
+        </LinkContainer>
 
-      <LinkContainer className="linkContainer">
-        <Content>
-          <UilBookAlt className="icon" />
-          <div className="flex">
-            <p>KURS</p> <UilAngleDown className="arrowDown" />
-          </div>
-        </Content>
-      </LinkContainer>
+        <LinkContainer className="linkContainer">
+          <Content>
+            <UilBookAlt className="icon" />
+            <div className="flex">
+              <p>KURS</p> <UilAngleDown className="arrowDown" />
+            </div>
+          </Content>
+        </LinkContainer>
 
-      <LinkContainer className="linkContainer">
-        <UilComments className="icon" />
-        <Link href={"/beratung"}> Beratung </Link>
-      </LinkContainer>
+        <LinkContainer className="linkContainer">
+          <UilComments className="icon" />
+          <Link href={"/beratung"}> Beratung </Link>
+        </LinkContainer>
 
-      <LinkContainer className="linkContainer">
-        <UilPhone className="icon" />
-        <Link href={"/kontakt"}> Kontakt </Link>
-      </LinkContainer>
+        <LinkContainer className="linkContainer">
+          <UilPhone className="icon" />
+          <Link href={"/kontakt"}> Kontakt </Link>
+        </LinkContainer>
 
-      <LinkContainer className="linkContainer">
-        <UilEllipsisH className="icon" />
-        <Link href={"/startseite"}>
-          <div>
-            <p>MEHR</p> <UilAngleDown className="arrowDown" />
-          </div>
-        </Link>
-      </LinkContainer>
+        <LinkContainer className="linkContainer">
+          <UilEllipsisH className="icon" />
+          <Link href={"/startseite"}>
+            <div>
+              <p>MEHR</p> <UilAngleDown className="arrowDown" />
+            </div>
+          </Link>
+        </LinkContainer>
+      </nav>
       <Contact>
         <a href="tel:0361/78988101">
           <PhoneIcon className="icon" /> <p>0361/78988101</p>
