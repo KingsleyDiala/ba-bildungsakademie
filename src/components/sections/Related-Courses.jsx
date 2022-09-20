@@ -1,6 +1,6 @@
 import React, { useEffect } from "react";
 import styled from "styled-components";
-import { CourseCard } from "../component";
+import { CourseCard, BigCourseCard } from "../component";
 import Autoplay from "embla-carousel-autoplay";
 import { AnimatePresence } from "framer-motion";
 import { device } from "../../../public/breakpoints";
@@ -45,24 +45,13 @@ const RelatedCourses = ({ relatedCourses, title }) => {
               plugins={[autoplay.current]}
               nextControlIcon={<ArrowForwardIcon size={16} />}
               previousControlIcon={<ArrowBackIcon size={16} />}
-              controlSize={40}
+              controlSize={50}
               withControls
               controlsOffset="md"
             >
               {relatedCourses.map((item, index) => (
                 <Carousel.Slide key={index}>
-                  <CourseCard
-                    key={index}
-                    title={item.courseHeading}
-                    image={item.featuredImage.url}
-                    category={item.categories[0].name}
-                    alt={item.featuredImage.fileName}
-                    index={index}
-                    slug={item.slug}
-                    id={item.id}
-                    categorySlug={item.categories[0].slug}
-                    excerpt={item.excerpt}
-                  />
+                  <BigCourseCard course={item} />
                 </Carousel.Slide>
               ))}
               {/* ...other slides */}
@@ -94,13 +83,8 @@ const Container = styled.div`
     margin: 0 0 3rem 0;
     opacity: 0.9;
   }
-  & .swiper {
-    width: 100%;
-    height: 100%;
-    overflow-y: visible;
-  }
   & .carouselContainer {
-    padding-bottom: 20px;
+    padding: 50px 0;
   }
   @media ${device.laptop} {
     width: 85%;

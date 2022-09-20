@@ -268,6 +268,7 @@ const Container = styled.div`
   align-items: center;
   justify-content: center;
   gap: 3rem 3rem;
+  transition: all .4s ease;
   @media ${device.mobileL} {
     width: 90%;
     padding: 30px 0 60px 0;
@@ -285,8 +286,11 @@ const Item = styled.div`
   row-gap: 1rem;
   border-radius: 10px;
   transition: all 0.4s ease;
+  box-shadow: 5px 4px 10px 5px rgba(0, 0, 0, 0.1);
+  position: relative;
   &:hover {
     box-shadow: 5px 4px 10px 5px rgba(0, 0, 0, 0.2);
+    transition: all .4s ease;
   }
   @media ${device.tablet} {
     box-shadow: 5px 4px 10px 5px rgba(0, 0, 0, 0.1);
