@@ -320,7 +320,7 @@ const Item = styled.div`
     box-shadow: 5px 4px 10px 5px rgba(0, 0, 0, 0.2);
     transition: all 0.4s ease;
     & .hover {
-      top: 50%;
+      top: 45%;
     }
   }
   @media ${device.tablet} {
@@ -352,7 +352,7 @@ const ImageContainer = styled.div`
   height: 70px;
   margin-left: auto;
   margin-right: auto;
-  top: 55%;
+  top: 50%;
   left: 0;
   right: 0;
   border-top-right-radius: 20px;
