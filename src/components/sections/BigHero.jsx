@@ -496,7 +496,7 @@ const Section = styled.section`
     left: 0;
     z-index: 1;
   }
-  @media screen (min-width: 1440px) {
+  @media (min-width: 1440px) {
     height: 95vh;
   }
   @media ${device.tablet} {
