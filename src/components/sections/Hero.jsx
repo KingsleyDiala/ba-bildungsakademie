@@ -96,8 +96,8 @@ const Hero = () => {
               className="img"
               layout="fill"
               placeholder="blur"
-              src={"/assets/hero3.jpeg"}
-              blurDataURL={"/assets/hero3.jpeg"}
+              src={"/assets/hero3.jpg"}
+              blurDataURL={"/assets/hero3.jpg"}
               alt={"happy-black-muslim-woman-in-hijab-sitting-in-car"}
             />
             <Gradient></Gradient>

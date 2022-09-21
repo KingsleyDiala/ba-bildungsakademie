@@ -29,6 +29,15 @@ const Websites = () => {
             >
               <h5>Bildungsakademie</h5>
             </OverLay>
+            <ImageContainer className="hover">
+              <Image
+                width={160}
+                height={60}
+                objectFit="contain"
+                alt="Bildungsakademie Logo"
+                src={"/assets/BALogo.png"}
+              />
+            </ImageContainer>
           </TopContainer>
 
           <BottomContainer>
@@ -105,7 +114,7 @@ const Websites = () => {
         <Item style={{ backgroundColor: "#d6fbf6" }}>
           <TopContainer
             style={{
-              backgroundImage: "url(/assets/hero3.jpeg)",
+              backgroundImage: "url(/assets/hero3.jpg)",
               backgroundPosition: "center",
               backgroundRepeat: "no-repeat",
               backgroundSize: "cover",
@@ -119,6 +128,15 @@ const Websites = () => {
             >
               <h5>Fahrshcule</h5>
             </OverLay>
+            <ImageContainer className="hover">
+              <Image
+                width={160}
+                height={60}
+                objectFit="contain"
+                alt="Fahrschule Logo"
+                src={"/assets/Logo BA FS.png"}
+              />
+            </ImageContainer>
           </TopContainer>
 
           <BottomContainer>
@@ -187,6 +205,15 @@ const Websites = () => {
             >
               <h5>Pflege</h5>
             </OverLay>
+            <ImageContainer className="hover">
+              <Image
+                width={160}
+                height={60}
+                objectFit="contain"
+                alt="Fahrschule Logo"
+                src={"/assets/BA Pflege Logo.png"}
+              />
+            </ImageContainer>
           </TopContainer>
 
           <BottomContainer>
@@ -292,6 +319,9 @@ const Item = styled.div`
   &:hover {
     box-shadow: 5px 4px 10px 5px rgba(0, 0, 0, 0.2);
     transition: all 0.4s ease;
+    & .hover {
+      top: 50%;
+    }
   }
   @media ${device.tablet} {
     box-shadow: 5px 4px 10px 5px rgba(0, 0, 0, 0.1);
@@ -311,8 +341,30 @@ const TopContainer = styled.div`
   height: 230px;
   border-radius: 10px;
   overflow: hidden;
+  position: relative;
   @media ${device.mobileL} {
     height: 280px;
+  }
+`;
+const ImageContainer = styled.div`
+  position: absolute;
+  width: 190px;
+  height: 70px;
+  margin-left: auto;
+  margin-right: auto;
+  top: 55%;
+  left: 0;
+  right: 0;
+  border-top-right-radius: 20px;
+  border-bottom-left-radius: 20px;
+  background-color: rgba(255, 255, 255, 1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all .4s ease;
+  opacity: 0.8;
+  & img {
+    position: relative;
   }
 `;
 const OverLay = styled.div`
