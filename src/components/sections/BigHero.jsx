@@ -390,8 +390,8 @@ const BigHero = () => {
             layout="fill"
             placeholder="blur"
             objectFit="cover"
-            blurDataURL="/assets/hero3.jpg"
-            src={"/assets/hero3.jpg"}
+            blurDataURL="/assets/hero3.jpeg"
+            src={"/assets/hero3.jpeg"}
           />
           <Overlay></Overlay>
           <TextContainer>

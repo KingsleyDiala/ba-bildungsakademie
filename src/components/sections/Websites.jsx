@@ -114,7 +114,7 @@ const Websites = () => {
         <Item style={{ backgroundColor: "#d6fbf6" }}>
           <TopContainer
             style={{
-              backgroundImage: "url(/assets/hero3.jpg)",
+              backgroundImage: "url(/assets/hero3.jpeg)",
               backgroundPosition: "center",
               backgroundRepeat: "no-repeat",
               backgroundSize: "cover",
@@ -361,7 +361,7 @@ const ImageContainer = styled.div`
   display: flex;
   justify-content: center;
   align-items: center;
-  transition: all .4s ease;
+  transition: all 0.4s ease;
   opacity: 0.8;
   & img {
     position: relative;
