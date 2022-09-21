@@ -24,11 +24,9 @@ import {
 } from "./api/services/index";
 import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
 import Head from "next/head";
-import { useRouter } from "next/router";
 import Meta from "../src/components/seo-Meta/seo-meta";
 
 const Home = ({ courses, testimonies, featuredCourses }) => {
-  const router = useRouter();
   return (
     <>
       <Meta

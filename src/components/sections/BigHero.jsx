@@ -31,11 +31,13 @@ const BigHero = () => {
 
   return (
     <Section>
-      {scroll.y > 140 ? <UpHeader /> : null}
-      {scroll.y > 140 ? <BottomHeader /> : null}
+      <UpHeader />
+      <BottomHeader />
+      {/* {scroll.y > 140 ? <UpHeader /> : null}
+      {scroll.y > 140 ? <BottomHeader /> : null} */}
 
       {/* =========================== TOP HEADER SECTION ===================== */}
-      <TopHeader>
+      {/* <TopHeader>
         <TopHeaderContainer>
           <LeftContainer>
             <div>
@@ -58,10 +60,10 @@ const BigHero = () => {
             <UilWhatsapp size={20} />
           </RightContainer>
         </TopHeaderContainer>
-      </TopHeader>
+      </TopHeader> */}
 
       {/*  ================== BOTTOM HEADER SECTION ================== */}
-      <Header>
+      {/* <Header>
         <BottomHeaderContainer>
           <LogoContainer>
             <Link href={"/startseite"}>
@@ -329,7 +331,7 @@ const BigHero = () => {
             </ul>
           </NavContainer>
         </BottomHeaderContainer>
-      </Header>
+      </Header> */}
 
       {/* ============================= CAROUSEL SECTION ======================= */}
       <Carousel
@@ -481,7 +483,7 @@ export default BigHero;
 const Section = styled.section`
   overflow: hidden;
   width: 100%;
-  height: 95vh;
+  height: 1000px;
   display: flex;
   position: relative;
   & img {
@@ -493,6 +495,9 @@ const Section = styled.section`
     bottom: -5%;
     left: 0;
     z-index: 1;
+  }
+  @media screen (min-width: 1440px) {
+    height: 95vh;
   }
   @media ${device.tablet} {
     display: none;

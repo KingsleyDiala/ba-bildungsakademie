@@ -255,6 +255,7 @@ const Section = styled.section`
   align-items: center;
   width: 100%;
   height: fit-content;
+  min-height: 90vh;
 `;
 const Container = styled.div`
   position: relative;
@@ -268,7 +269,7 @@ const Container = styled.div`
   align-items: center;
   justify-content: center;
   gap: 3rem 3rem;
-  transition: all .4s ease;
+  transition: all 0.4s ease;
   @media ${device.mobileL} {
     width: 90%;
     padding: 30px 0 60px 0;
@@ -290,7 +291,7 @@ const Item = styled.div`
   position: relative;
   &:hover {
     box-shadow: 5px 4px 10px 5px rgba(0, 0, 0, 0.2);
-    transition: all .4s ease;
+    transition: all 0.4s ease;
   }
   @media ${device.tablet} {
     box-shadow: 5px 4px 10px 5px rgba(0, 0, 0, 0.1);
@@ -379,7 +380,7 @@ const ContainerLeft = styled.div`
     padding-left: 5px;
   }
   @media ${device.mobileL} {
-    row-gap: .5rem;
+    row-gap: 0.5rem;
     & a:hover {
       padding: none;
       text-decoration: underline;
@@ -421,4 +422,3 @@ const ButtonContainer = styled.div`
     width: 100%;
   }
 `;
-
