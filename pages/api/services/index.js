@@ -281,3 +281,45 @@ export const getRelatedCourse = async (slug) => {
 
   return data;
 };
+
+
+
+// ============ FETCHING ALL Events ==============
+export const getEvents = async () => {
+  const endpoint = process.env.ENDPOINT;
+  const graphQLClient = new GraphQLClient(endpoint, {
+    Header: { authorization: process.env.GRAPH_CMS_TOKEN },
+  });
+
+  const query = gql`
+    query {
+      events(orderBy: dateAndTime_ASC) {
+        id
+        eventName
+        dateAndTime
+        location
+        courses(locales: de_DE) {
+          ... on Course {
+            id
+            courseHeading
+            excerpt,
+            slug,
+            featuredImage(locales: en) {
+              url
+              fileName
+            }
+            categories {
+              name
+              slug
+              id
+            }
+          }
+        }
+      }
+    }
+  `;
+
+  const data = await graphQLClient.request(query);
+
+  return data;
+};

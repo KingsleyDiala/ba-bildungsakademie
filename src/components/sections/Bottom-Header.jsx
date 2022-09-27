@@ -90,7 +90,8 @@ const BottomHeader = () => {
               <a
                 className={
                   currentRoute === "/arbeitsvermittlung" ||
-                  currentRoute === "/bildungsgutschein"
+                    currentRoute === "/bildungsgutschein" ||
+                    currentRoute === '/fahrlehrerausbildung'
                     ? "active link kurse"
                     : "inActive link kurse"
                 }
@@ -214,7 +215,9 @@ const BottomHeader = () => {
                   currentRoute === "/faq" ||
                   currentRoute === "/anmeldung" ||
                   currentRoute === "/datenschutz" ||
-                  currentRoute === "/impressum"
+                    currentRoute === "/impressum" ||
+                    currentRoute === '/veranstaltungen' ||
+                    currentRoute === '/beratung'
                     ? "active link"
                     : "inActive link"
                 }
@@ -258,6 +261,18 @@ const BottomHeader = () => {
                       }
                     >
                       Anmeldung
+                    </a>
+                  </Link>
+                  <Divider />
+                  <Link href={"/veranstaltungen"}>
+                    <a
+                      className={
+                        currentRoute === "/veranstaltungen"
+                          ? "active link kurse"
+                          : "inActive link kurse"
+                      }
+                    >
+                      Veranstaltungen
                     </a>
                   </Link>
 

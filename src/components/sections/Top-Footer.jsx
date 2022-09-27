@@ -29,13 +29,13 @@ const TopFooter = () => {
           <Link href={"/uber-uns"}> Über uns </Link>
           <Link href={"/kontakt"}> Kontakt </Link>
           <Link href={"/faq"}> FAQs </Link>
-          <Link href={"/anmeldung"}> Registration </Link>
+          <Link href={"/veranstaltungen"}> Veranstaltungen </Link>
         </QuickLinksContainer>
 
         <CourseContainer>
           <h5> kategorien </h5>
           <Link href="/kategorie/coaching"> Maßnahmen </Link>
-          <Link href="/kategorie/deutsch">Deutsch</Link>
+          <Link href="/kategorie/fahrschule">Fahrschule</Link>
           <Link href="/kategorie/englisch"> Englisch </Link>
           <Link href="/kategorie/geschaftlich"> Geschäftlich </Link>
         </CourseContainer>

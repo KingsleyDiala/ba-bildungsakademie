@@ -14,5 +14,6 @@ export { default as CategorySelect } from "./CategorySelect";
 export { default as Featured_Card } from "./Featured_Card";
 export { default as ContactModal } from "./ContactModal";
 export { default as ContactFormDrawer } from "./ContactForm_Drawer";
-export { default as MobileDrawer } from './MobileDrawer'
-export { default as BigCourseCard } from './BigCourseCard'
+export { default as MobileDrawer } from './MobileDrawer';
+export { default as BigCourseCard } from './BigCourseCard';
+export { default as EventCard } from './EventCard';

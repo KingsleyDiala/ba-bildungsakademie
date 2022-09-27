@@ -49,7 +49,7 @@ const Section = styled.section`
     top: 0;
   }
   @media ${device.tablet} {
-    top: 97px;
+    top: 70px;
   }
   & .gradient {
     background: linear-gradient(
