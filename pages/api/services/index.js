@@ -282,8 +282,6 @@ export const getRelatedCourse = async (slug) => {
   return data;
 };
 
-
-
 // ============ FETCHING ALL Events ==============
 export const getEvents = async () => {
   const endpoint = process.env.ENDPOINT;
@@ -293,7 +291,7 @@ export const getEvents = async () => {
 
   const query = gql`
     query {
-      events(orderBy: dateAndTime_ASC) {
+      events(first: 1000, orderBy: dateAndTime_ASC) {
         id
         eventName
         dateAndTime
@@ -302,8 +300,8 @@ export const getEvents = async () => {
           ... on Course {
             id
             courseHeading
-            excerpt,
-            slug,
+            excerpt
+            slug
             featuredImage(locales: en) {
               url
               fileName
