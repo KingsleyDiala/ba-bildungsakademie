@@ -26,7 +26,7 @@ const ContactModal = () => {
         overlayOpacity={0.55}
         overlayBlur={3}
         style={{ paddingTop: 50, paddingBottom: 50 }}
-        title="Introduce yourself!"
+        title="Stellen Sie sich vor!"
       >
         <h4 style={{ margin: 0 }}>Anmeldung Fomular</h4>
         <p style={{ marginBottom: 30, fontSize: "0.9rem" }}>

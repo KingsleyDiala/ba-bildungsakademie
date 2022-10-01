@@ -1,8 +1,28 @@
-import React from "react";
 import styled from "styled-components";
 import { device } from "../../../public/breakpoints";
+import React, { useState } from "react";
+import axios from "axios";
+import { useForm } from "react-hook-form";
 
 const MapSection = () => {
+  const {
+    register,
+    handleSubmit,
+    formState: { isSubmitting },
+  } = useForm();
+  const [successMessage, setSuccessMessage] = useState("");
+
+  function onSubmit(data) {
+    axios
+      .post("https://eopocethmmkubpm.m.pipedream.net", data)
+      .then((response) => {
+        setSuccessMessage(
+          `Thanks for signing up! Check your inbox for updates 😊`
+        );
+      })
+      .catch((e) => console.error(e));
+  }
+
   return (
     <Section>
       <Container>
@@ -19,7 +39,6 @@ const MapSection = () => {
           <TopContainer>
             <h4> Eine Nachricht senden </h4>
             <p>
-              {" "}
               Hinterlassen Sie uns eine Nachricht und wir melden uns innerhalb
               eines Tages bei Ihnen.
             </p>
@@ -27,21 +46,44 @@ const MapSection = () => {
           <form>
             <label>
               Ihr Name <br />
-              <input id="name" type={"text"} name="Name" required />
+              <input
+                {...register("Name")}
+                id="name"
+                type={"text"}
+                name="Name"
+                required
+              />
             </label>
             <label>
               Ihre Email <br />
-              <input id="email" type={"email"} name="Email" required />
+              <input
+                {...register("E-Mail")}
+                id="email"
+                type={"email"}
+                name="Email"
+                required
+              />
             </label>
             <label>
               Betreff <br />
-              <input id="subject" type={"text"} name="Subject" required />
+              <input
+                {...register("Betreff")}
+                id="subject"
+                type={"text"}
+                name="Subject"
+                required
+              />
             </label>
             <label>
               Ihre Nachricht <br />
-              <textarea required id="message" />
+              <textarea {...register("Nachricht")} required id="message" />
             </label>
-            <input className="submit" type={"submit"} value="Einreichen" />
+            <input
+              className="submit"
+              type={"submit"}
+              value={isSubmitting ? `Verarbeiten` : `Einreichen`}
+            />
+            {successMessage && <p>{successMessage}</p>}
           </form>
         </FormContainer>
       </Container>

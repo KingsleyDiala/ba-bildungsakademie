@@ -7,20 +7,23 @@ import BtnContained from './Btn_Contained';
 import { Space } from '@mantine/core';
 
 const Events = ({ events, title, itemNumber = 40, btnText }) => {
+
+  const today = new Date().toDateString();
+
   return (
     <Section>
       <Container>
-        {
-          title ? (
-            <h3>{title}</h3>
-          ) : null
-        }
-        {events.slice(0, itemNumber).map((event, index) => (
-          <EventCard event={event} key={index} />
-        ))}
+        {title ? <h3>{title}</h3> : null}
+        {events
+          .slice(0, itemNumber)
+          .map((event, index) =>
+            new Date(event.dateAndTime).toDateString() > today ? null : (
+              <EventCard event={event} key={index} />
+            )
+          )}
         {btnText ? (
           <>
-            <Space h={'lg'} />
+            <Space h={"lg"} />
             <BtnContained text={btnText} link={"/veranstaltungen"} />
           </>
         ) : null}

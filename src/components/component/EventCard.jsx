@@ -19,7 +19,7 @@ const EventCard = ({ event }) => {
     month: "numeric",
     day: "numeric",
   };
-  console.log(date.toLocaleDateString('de-DE', options));
+  
 
   const StyledRating = styled(Rating)({
     "& .MuiRating-iconFilled": {
