@@ -15,12 +15,13 @@ const Events = ({ events, title, itemNumber = 40, btnText }) => {
       <Container>
         {title ? <h3>{title}</h3> : null}
         {events
+          .filter((item) => {
+            return item && new Date(item.dateAndTime).toDateString() > today;
+          })
           .slice(0, itemNumber)
-          .map((event, index) =>
-            new Date(event.dateAndTime).toDateString() > today ? null : (
-              <EventCard event={event} key={index} />
-            )
-          )}
+          .map((event, index) => (
+            <EventCard event={event} key={index} />
+          ))}
         {btnText ? (
           <>
             <Space h={"lg"} />

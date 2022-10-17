@@ -23,7 +23,6 @@ const BottomHeader = () => {
   const router = useRouter();
   const currentRoute = router.pathname;
   const path = router.asPath;
-  console.log(router);
 
   return (
     <Header>
