@@ -5,7 +5,7 @@ import styled from "styled-components";
 import logo from "../../../public/assets/logo.png";
 import { device } from "../../../public/breakpoints";
 import { useRouter } from "next/router";
-import { Dropdown, MegaMenu } from "../component/index";
+import { Dropdown, MegaMenuLarge, MegaMenu } from "../component/index";
 import { UilAngleDown } from "@iconscout/react-unicons";
 import { Divider } from "@mui/material";
 
@@ -22,6 +22,8 @@ const more = [
 const BottomHeader = () => {
   const router = useRouter();
   const currentRoute = router.pathname;
+  const path = router.asPath;
+  console.log(router);
 
   return (
     <Header>
@@ -69,11 +71,27 @@ const BottomHeader = () => {
               </Link>
             </li>
 
+            <li style={{ cursor: "pointer" }}>
+              <a
+                className={
+                  path === "/kurs/motivations-coaching"
+                    ? "active link kurse"
+                    : "inActive link kurse"
+                }
+              >
+                <span>ANGEBOTE{<UilAngleDown className="icon" />}</span>
+              </a>
+
+              <div className="megaMenu">
+                <MegaMenuLarge />
+              </div>
+            </li>
+
             <li>
               <Link href={"/kurse"}>
                 <a
                   className={
-                    currentRoute === "/kurse"
+                    path === "/kurse"
                       ? "active link kurse"
                       : "inActive link kurse"
                   }
@@ -89,106 +107,37 @@ const BottomHeader = () => {
             <li className="linkHover">
               <a
                 className={
-                  currentRoute === "/arbeitsvermittlung" ||
-                    currentRoute === "/bildungsgutschein" ||
-                    currentRoute === '/fahrlehrerausbildung'
-                    ? "active link kurse"
-                    : "inActive link kurse"
+                  currentRoute === "/fahrschule" ||
+                  currentRoute === "/fahrlehrerausbildung"
+                    ? "active link"
+                    : "inActive link"
                 }
               >
-                <span>VERMITTLUNG{<UilAngleDown className="icon" />}</span>
+                <span>FAHRSCHULE{<UilAngleDown className="icon" />}</span>
               </a>
               <div className="dropDownMenu">
                 <div className="box">
+                  <Link href={"/fahrschule"}>
+                    <a
+                      className={
+                        currentRoute === "/fahrschule"
+                          ? "active link kurse"
+                          : "inActive link kurse"
+                      }
+                    >
+                      Fahrschule
+                    </a>
+                  </Link>
+                  <Divider />
                   <Link href={"/fahrlehrerausbildung"}>
                     <a
                       className={
-                        currentRoute === "/fahrlehrerausbildung"
+                        currentRoute === "/beratung"
                           ? "active link kurse"
                           : "inActive link kurse"
                       }
                     >
                       Fahrlehrerausbildung
-                    </a>
-                  </Link>
-
-                  <Divider />
-
-                  <Link href={"/arbeitsvermittlung"}>
-                    <a
-                      className={
-                        currentRoute === "/arbeitsvermittlung"
-                          ? "active link"
-                          : "inActive link"
-                      }
-                    >
-                      Arbeitsvermittlung
-                    </a>
-                  </Link>
-
-                  <Divider />
-                  <Link href={"/bildungsgutschein"}>
-                    <a
-                      className={
-                        currentRoute === "/bildungsgutschein"
-                          ? "active link kurse"
-                          : "inActive link kurse"
-                      }
-                    >
-                      Bildungsgutschein
-                    </a>
-                  </Link>
-
-                  <Divider />
-                  <Link href={"/anmeldung"}>
-                    <a
-                      className={
-                        currentRoute === "/arbeitsvermittlungsgutschein"
-                          ? "active link kurse"
-                          : "inActive link kurse"
-                      }
-                    >
-                      Gutschein beantragen
-                    </a>
-                  </Link>
-                </div>
-              </div>
-            </li>
-
-            <li className="linkHover">
-              <a
-                className={
-                  currentRoute === "/englisch" || currentRoute === "/deutsch"
-                    ? "active link kurse"
-                    : "inActive link kurse"
-                }
-              >
-                <span>SPRACHE{<UilAngleDown className="icon" />}</span>
-              </a>
-              <div className="dropDownMenu">
-                <div className="box">
-                  <Link href={"/deutsch"}>
-                    <a
-                      className={
-                        currentRoute === "/deutsch"
-                          ? "active link"
-                          : "inActive link"
-                      }
-                    >
-                      Deutsch
-                    </a>
-                  </Link>
-
-                  <Divider />
-                  <Link href={"/englisch"}>
-                    <a
-                      className={
-                        currentRoute === "/englisch"
-                          ? "active link kurse"
-                          : "inActive link kurse"
-                      }
-                    >
-                      Englisch
                     </a>
                   </Link>
                 </div>
@@ -215,9 +164,9 @@ const BottomHeader = () => {
                   currentRoute === "/faq" ||
                   currentRoute === "/anmeldung" ||
                   currentRoute === "/datenschutz" ||
-                    currentRoute === "/impressum" ||
-                    currentRoute === '/veranstaltungen' ||
-                    currentRoute === '/beratung'
+                  currentRoute === "/impressum" ||
+                  currentRoute === "/veranstaltungen" ||
+                  currentRoute === "/beratung"
                     ? "active link"
                     : "inActive link"
                 }

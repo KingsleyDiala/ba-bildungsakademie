@@ -17,3 +17,4 @@ export { default as ContactFormDrawer } from "./ContactForm_Drawer";
 export { default as MobileDrawer } from './MobileDrawer';
 export { default as BigCourseCard } from './BigCourseCard';
 export { default as EventCard } from './EventCard';
+export { default as MegaMenuLarge } from './MegaMenuLarge';

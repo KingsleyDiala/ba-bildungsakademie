@@ -1,41 +1,14 @@
 import React from "react";
 import { device } from "../../../public/breakpoints";
 import styled from "styled-components";
+import { RichText } from "@graphcms/rich-text-react-renderer";
 
 const UmschulungSection = ({ content }) => {
+  console.log(content);
   return (
     <Section>
       <Container>
-        <h3>Umschulung</h3>
-        <h6>
-          Sie sind sich sicher, dass Sie sich beruflich neu orientieren, müssen,
-          wissen aber nicht, für welchen Beruf Sie sich begeistern können?
-        </h6>
-        <Box>
-          <p>Wir beraten Sie gerne!</p>
-          <p>
-            Für Ihre Umschulung in Erfurt haben wir die Tools, die Ihnen helfen,
-            verschiedene Berufe kennenzulernen, um endlich Ihren Wunschberuf zu
-            finden.
-          </p>
-        </Box>
-        <h6>
-          Sie haben Ihren Traumjob gefunden, verfügen aber nicht über die
-          erforderlichen Fähigkeiten und Kenntnisse, um sich in diesem Bereich
-          zu behaupten?{" "}
-        </h6>
-        <Box>
-          <p>
-            Die BA Bildungsakademie GmbH bietet Ihnen verschiedene Umschulungs-
-            und Weiterbildungsprogramme an, die es Ihnen ermöglichen, sich zu
-            Qualifizieren und Ihren Horizont zu erweitern.
-          </p>
-          <p>
-            Holen Sie sich hier alle Informationen und Angebote, die Sie
-            brauchen und starten Sie mit Begeisterung und Schwung in Ihre
-            Karriere.
-          </p>
-        </Box>
+        <RichText content={content.content.raw.children} />
       </Container>
     </Section>
   );
@@ -75,6 +48,18 @@ const Container = styled.div`
     background-color: ${({ theme }) => theme.color.accent2};
     padding: 10px 20px;
     border-radius: 10px;
+  }
+  & .block {
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    border-radius: 5px;
+    opacity: 0.7;
+    margin-bottom: 0.5rem;
+  }
+  & h4 {
+    margin: 0;
+    opacity: 0.9;
+    font-size: 1.5rem;
   }
   & .bold {
     font-weight: 400;

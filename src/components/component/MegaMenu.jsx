@@ -8,6 +8,7 @@ import { useRouter } from "next/router";
 const MegaMenu = () => {
   const router = useRouter();
   const currentRoute = router.pathname;
+  const path = router.asPath;
 
   return (
     <Box className="megaMenu">
@@ -51,7 +52,68 @@ const MegaMenu = () => {
                 <a>Vermittlung</a>
               </Link>
             </Categories>
-            <Highlights>
+
+            <Categories>
+              <h6>KATEGORIEN</h6>
+
+              <Link href={"/kategorie/[kategorie]"} as={`/kategorie/coaching`}>
+                <a
+                  className={
+                    path === "/kategorie/coaching"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  Maßnahme
+                </a>
+              </Link>
+              <Divider />
+              <Link
+                href={"/kategorie/[kategorie]"}
+                as={`/kategorie/fahrschule`}
+              >
+                <a
+                  className={
+                    path === "/kategorie/fahrschule"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  Fahrschule
+                </a>
+              </Link>
+              <Divider />
+              <Link
+                href={"/kategorie/[kategorie]"}
+                as={`/kategorie/weiterbildung`}
+              >
+                <a
+                  className={
+                    path === "/kategorie/weiterbildung"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  Weiterbildung
+                </a>
+              </Link>
+              <Divider />
+              <Link
+                href={"/kategorie/[kategorie]"}
+                as={`/kategorie/aktivierungscenter`}
+              >
+                <a
+                  className={
+                    path === "/kategorie/aktivierungscenter"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  Aktivierungscenter
+                </a>
+              </Link>
+            </Categories>
+            <Categories>
               <h6>HIGHLIGHTS</h6>
               <Link href={"/kurs/[kurs]"} as={`/kurs/bewerbungstraining`}>
                 <a>Bewerbungstraining</a>
@@ -72,7 +134,7 @@ const MegaMenu = () => {
               <Link href={"/bildungsgutschein"}>
                 <a>Bildungsgutschein</a>
               </Link>
-            </Highlights>
+            </Categories>
           </TopContainer>
           <BottomContainer>
             <Image
@@ -103,29 +165,29 @@ export default MegaMenu;
 
 // =================== STYLED COMPONENTS =====================
 const Box = styled.div`
-  width: 700px;
+  width: 850px;
   height: fit-content;
   padding-top: 20px;
   border-radius: 15px;
   position: absolute;
   animation: swipeInRight 0.3s;
   top: 1rem;
-  right: -300px;
+  right: -400px;
 
   @keyframes swipeInRight {
     from {
-      right: -400px;
+      right: -500px;
       opacity: 0;
     }
     to {
-      right: -300px;
+      right: -400px;
       opacity: 1;
     }
   }
 `;
 const Container = styled.div`
   z-index: 10;
-  width: 700px;
+  width: 100%;
   height: fit-content;
   padding: 30px;
   position: relative;
@@ -137,7 +199,7 @@ const Container = styled.div`
   border-radius: 15px;
 `;
 const BoxLeft = styled.div`
-  width: 60%;
+  width: 65%;
   height: 100%;
   position: relative;
   display: flex;
@@ -145,7 +207,7 @@ const BoxLeft = styled.div`
   row-gap: 2rem;
 `;
 const BoxRight = styled.div`
-  width: 40%;
+  width: 32%;
   height: 420px;
   position: relative;
   overflow: hidden;
@@ -153,7 +215,10 @@ const BoxRight = styled.div`
 `;
 const TopContainer = styled.div`
   display: flex;
-  column-gap: 2rem;
+  column-gap: 1rem;
+  justify-content: space-between;
+  align-items: flex-start;
+  position: relative;
   & h6 {
     margin: 0 0 10px 0;
   }
@@ -170,18 +235,21 @@ const TopContainer = styled.div`
   }
 `;
 const Categories = styled.div`
-  width: 50%;
+  width: 150px;
   display: flex;
   flex-direction: column;
   justify-content: center;
   row-gap: 10px;
 `;
-const Highlights = styled.div`
-  row-gap: 10px;
+const SubCategories = styled.div`
   display: flex;
   flex-direction: column;
   justify-content: center;
-  width: 50%;
+  row-gap: 10px;
+  & p {
+    font-weight: 600;
+    margin-left: 0;
+  }
 `;
 const BottomContainer = styled.div`
   position: relative;
