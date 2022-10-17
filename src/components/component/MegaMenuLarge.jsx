@@ -1,9 +1,10 @@
 import React from "react";
-import styled from "styled-components";
+import styled, { keyframes } from "styled-components";
 import Image from "next/image";
 import { Divider } from "@mui/material";
 import Link from "next/link";
 import { useRouter } from "next/router";
+import { device } from "../../../public/breakpoints";
 
 const MegaMenuLarge = () => {
   const router = useRouter();
@@ -15,6 +16,106 @@ const MegaMenuLarge = () => {
       <Container>
         <BoxLeft>
           <TopContainer>
+            <Categories style={{ width: "150px" }}>
+              <h6>KATEGORIEN</h6>
+
+              <Link href={"/kategorie/[kategorie]"} as={`/kategorie/deutsch`}>
+                <a
+                  className={
+                    currentRoute === "/deutsch"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  Deutsch
+                </a>
+              </Link>
+              <Divider />
+              <Link href={"/kategorie/[kategorie]"} as={`/kategorie/englisch`}>
+                <a
+                  className={
+                    path === "/kategorie/englisch"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  Englisch
+                </a>
+              </Link>
+              <Divider />
+              <Link href={"/kategorie/[kategorie]"} as={`/kategorie/coaching`}>
+                <a
+                  className={
+                    path === "/kategorie/coaching"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  Coaching
+                </a>
+              </Link>
+              <Divider />
+              <Link
+                href={"/kategorie/[kategorie]"}
+                as={`/kategorie/geschaftlich`}
+              >
+                <a
+                  className={
+                    path === "/kategorie/geschaftlich"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  Geschäftlich
+                </a>
+              </Link>
+              <Divider />
+              <Link
+                href={"/kategorie/[kategorie]"}
+                as={`/kategorie/arbeitsvermittlung`}
+              >
+                <a
+                  className={
+                    path === "/kategorie/arbeitsvermittlung"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  Vermittlung
+                </a>
+              </Link>
+              <Divider />
+              <Link
+                href={"/kategorie/[kategorie]"}
+                as={`/kategorie/weiterbildung`}
+              >
+                <a
+                  className={
+                    path === "/kategorie/weiterbildung"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  Weiterbildung
+                </a>
+              </Link>
+              <Divider />
+              <Link
+                href={"/kategorie/[kategorie]"}
+                as={`/kategorie/fahrschule`}
+              >
+                <a
+                  className={
+                    path === "/kategorie/fahrschule"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  Fahrschule
+                </a>
+              </Link>
+            </Categories>
+
             <Categories style={{ width: "220px" }}>
               <h6>AKTIVIERUNGSCENTER</h6>
 
@@ -302,32 +403,34 @@ const MegaMenuLarge = () => {
 export default MegaMenuLarge;
 
 // =================== STYLED COMPONENTS =====================
+const swipeInRight = keyframes`
+  0% { right: -700px; opacity: 0}
+  100% { right: -550px; opacity: 1;}
+`
+const swipeInRight2 = keyframes`
+  0% { right: -400px; opacity: 0}
+  100% { right: -200px; opacity: 1;}
+`
 const Box = styled.div`
-  width: 1050px;
+  width: fit-content;
   height: fit-content;
   padding-top: 20px;
   border-radius: 15px;
   position: absolute;
-  animation: swipeInRight 0.3s;
+  animation: ${swipeInRight} 0.3s;
   top: 1rem;
-  right: -400px;
+  right: -550px;
 
-  @keyframes swipeInRight {
-    from {
-      right: -500px;
-      opacity: 0;
-    }
-    to {
-      right: -400px;
-      opacity: 1;
-    }
+  @media screen and (max-width: 1333px) {
+    right: -200px;
+    animation: ${swipeInRight2} 0.3s;
   }
 `;
 const Container = styled.div`
   z-index: 10;
   width: 100%;
   height: fit-content;
-  padding: 30px 50px;
+  padding: 30px 40px;
   position: relative;
   display: flex;
   column-gap: 2rem;
@@ -335,6 +438,7 @@ const Container = styled.div`
   align-items: center;
   background-color: ${({ theme }) => theme.color.accent2};
   border-radius: 15px;
+
 `;
 const BoxLeft = styled.div`
   width: fit-content;
@@ -369,6 +473,11 @@ const TopContainer = styled.div`
       transform: scale(0.8);
     }
   }
+  @media screen and (max-width: 1333px) {
+    flex-wrap: wrap;
+    width: 700px;
+    row-gap: 2rem;
+  }
 `;
 const Categories = styled.div`
   width: 1fr;
@@ -385,6 +494,10 @@ const Categories = styled.div`
       }
     }
   }
+  @media screen and (max-width: 1333px) {
+    max-width: 1fr;
+    position: relative;
+  }
 `;
 const SubCategories = styled.div`
   display: flex;
@@ -399,7 +512,7 @@ const SubCategories = styled.div`
 const BottomContainer = styled.div`
   position: relative;
   width: 100%;
-  height: 140px;
+  height: 180px;
   overflow: hidden;
   border-radius: 15px;
 `;

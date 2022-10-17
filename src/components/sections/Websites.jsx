@@ -168,20 +168,22 @@ const Websites = () => {
               </ContainerRight>
             </LinksContainer>
             <ButtonContainer>
-              <Link href={"https://www.ba-fahrschule.de"}>
-                <Button
-                  sx={{
-                    width: "100%",
-                    height: "100%",
-                    color: "#001340",
-                    borderColor: "white",
-                    border: "1px solid",
-                  }}
-                  endIcon={<EastIcon />}
-                  variant="outlined"
-                >
-                  Fahrschule
-                </Button>
+              <Link passHref href={"https://www.ba-fahrschule.de"}>
+                <a target={"_blank"} rel="noopener noreferrer">
+                  <Button
+                    sx={{
+                      width: "100%",
+                      height: "100%",
+                      color: "#001340",
+                      borderColor: "white",
+                      border: "1px solid",
+                    }}
+                    endIcon={<EastIcon />}
+                    variant="outlined"
+                  >
+                    Fahrschule
+                  </Button>
+                </a>
               </Link>
             </ButtonContainer>
           </BottomContainer>
@@ -250,20 +252,22 @@ const Websites = () => {
               </ContainerRight>
             </LinksContainer>
             <ButtonContainer>
-              <Link href={"https://www.ba-pflege.de"}>
-                <Button
-                  sx={{
-                    width: "100%",
-                    height: "100%",
-                    color: "#001340",
-                    borderColor: "white",
-                    border: "1px solid",
-                  }}
-                  endIcon={<EastIcon />}
-                  variant="outlined"
-                >
-                  Pflege
-                </Button>
+              <Link passHref href={"https://www.ba-pflege.de"}>
+                <a target={"_blank"} rel="noopener noreferrer">
+                  <Button
+                    sx={{
+                      width: "100%",
+                      height: "100%",
+                      color: "#001340",
+                      borderColor: "white",
+                      border: "1px solid",
+                    }}
+                    endIcon={<EastIcon />}
+                    variant="outlined"
+                  >
+                    Pflege
+                  </Button>
+                </a>
               </Link>
             </ButtonContainer>
           </BottomContainer>

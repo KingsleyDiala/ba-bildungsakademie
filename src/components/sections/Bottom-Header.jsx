@@ -87,20 +87,17 @@ const BottomHeader = () => {
             </li>
 
             <li>
-              <Link href={"/kurse"}>
+              <Link href={"/beratung"}>
                 <a
                   className={
-                    path === "/kurse"
-                      ? "active link kurse"
-                      : "inActive link kurse"
+                    currentRoute === "/beratung"
+                      ? "active link"
+                      : "inActive link"
                   }
                 >
-                  <span>KURSE{<UilAngleDown className="icon" />}</span>
+                  BERATUNG
                 </a>
               </Link>
-              <div className="megaMenu">
-                <MegaMenu />
-              </div>
             </li>
 
             <li className="linkHover">
@@ -131,7 +128,7 @@ const BottomHeader = () => {
                   <Link href={"/fahrlehrerausbildung"}>
                     <a
                       className={
-                        currentRoute === "/beratung"
+                        currentRoute === "/fahrlehrerausbildung"
                           ? "active link kurse"
                           : "inActive link kurse"
                       }
@@ -174,19 +171,6 @@ const BottomHeader = () => {
               </a>
               <div className="dropDownMenu">
                 <div className="box">
-                  <Link href={"/beratung"}>
-                    <a
-                      className={
-                        currentRoute === "/beratung"
-                          ? "active link kurse"
-                          : "inActive link kurse"
-                      }
-                    >
-                      Beratung
-                    </a>
-                  </Link>
-
-                  <Divider />
                   <Link href={"/faq"}>
                     <a
                       className={
