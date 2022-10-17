@@ -5,23 +5,43 @@ import axios from "axios";
 import { useForm } from "react-hook-form";
 
 const MapSection = () => {
-  const {
-    register,
-    handleSubmit,
-    formState: { isSubmitting },
-  } = useForm();
-  const [successMessage, setSuccessMessage] = useState("");
 
-  function onSubmit(data) {
-    axios
-      .post("https://eopocethmmkubpm.m.pipedream.net", data)
-      .then((response) => {
-        setSuccessMessage(
-          `Thanks for signing up! Check your inbox for updates 😊`
-        );
-      })
-      .catch((e) => console.error(e));
+  // Handles the submit event on form submit
+  const handleSubmit = async (event) => {
+    // Prevent window from reloading
+    event.preventDefault();
+
+    // Get data from from.
+    const data = {
+      name: event.target.name.value,
+      email: event.target.email.value,
+      subject: event.target.subject.value,
+      message: event.target.message.value,
+    };
+
+    // Send the data to the server in JSON format.
+    let JSONdata = JSON.stringify(data);
+
+    // Api endpoint where we send form data.
+    const endpoint = "../../../pages/api/form";
+
+    // Form the request for sending data to the server
+    const options = {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSONdata,
+    };
+    // Send the form data to our forms API on vercel and get a response.
+    const response = await fetch(endpoint, options);
+
+    // Get the response data from server as JSON.
+    const result = await response.json()
+    alert(`This is the submited form data: ${result.data}`)
+
   }
+
 
   return (
     <Section>
@@ -43,47 +63,43 @@ const MapSection = () => {
               eines Tages bei Ihnen.
             </p>
           </TopContainer>
-          <form>
+          <form onSubmit={handleSubmit}>
             <label>
               Ihr Name <br />
               <input
-                {...register("Name")}
                 id="name"
                 type={"text"}
-                name="Name"
+                name="name"
                 required
               />
             </label>
             <label>
               Ihre Email <br />
               <input
-                {...register("E-Mail")}
                 id="email"
                 type={"email"}
-                name="Email"
+                name="email"
                 required
               />
             </label>
             <label>
               Betreff <br />
               <input
-                {...register("Betreff")}
                 id="subject"
                 type={"text"}
-                name="Subject"
+                name="subject"
                 required
               />
             </label>
             <label>
               Ihre Nachricht <br />
-              <textarea {...register("Nachricht")} required id="message" />
+              <textarea name="message" required id="message" />
             </label>
             <input
               className="submit"
               type={"submit"}
-              value={isSubmitting ? `Verarbeiten` : `Einreichen`}
+              value={`Einreichen`}
             />
-            {successMessage && <p>{successMessage}</p>}
           </form>
         </FormContainer>
       </Container>
