@@ -5,7 +5,7 @@ import styled from "styled-components";
 import logo from "../../../public/assets/logo.png";
 import { device } from "../../../public/breakpoints";
 import { useRouter } from "next/router";
-import { Dropdown, MegaMenuLarge, MegaMenu } from "../component/index";
+import { MegaMenuLarge } from "../component/index";
 import { UilAngleDown } from "@iconscout/react-unicons";
 import { Divider } from "@mui/material";
 
@@ -71,7 +71,9 @@ const BottomHeader = () => {
             </li>
 
             <li style={{ cursor: "pointer" }}>
-              <a
+              <Link href={'/kurse'}>
+                <>
+                  <a
                 className={
                   path === "/kurs/motivations-coaching"
                     ? "active link kurse"
@@ -84,6 +86,8 @@ const BottomHeader = () => {
               <div className="megaMenu">
                 <MegaMenuLarge />
               </div>
+                </>
+              </Link>
             </li>
 
             <li>

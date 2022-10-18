@@ -4,12 +4,13 @@ import Image from "next/image";
 import { Divider } from "@mui/material";
 import Link from "next/link";
 import { useRouter } from "next/router";
-import { device } from "../../../public/breakpoints";
+
 
 const MegaMenuLarge = () => {
   const router = useRouter();
   const currentRoute = router.pathname;
   const path = router.asPath;
+
 
   return (
     <Box className="megaMenu">
@@ -32,7 +33,7 @@ const MegaMenuLarge = () => {
               </Link>
               <Divider />
               <Link href={"/kategorie/[kategorie]"} as={`/kategorie/englisch`}>
-                <a
+                <a 
                   className={
                     path === "/kategorie/englisch"
                       ? "active link kurse"

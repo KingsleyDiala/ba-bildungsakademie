@@ -16,7 +16,7 @@ import Meta from "../src/components/seo-Meta/seo-meta";
 import { getPages } from "./api/services/index";
 
 const BegleitungUndCoaching = ({ pages }) => {
-  console.log(pages);
+
   return (
     <>
       <Meta

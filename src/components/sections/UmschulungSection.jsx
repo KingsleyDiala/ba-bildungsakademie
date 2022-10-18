@@ -4,7 +4,6 @@ import styled from "styled-components";
 import { RichText } from "@graphcms/rich-text-react-renderer";
 
 const UmschulungSection = ({ content }) => {
-  console.log(content);
   return (
     <Section>
       <Container>
@@ -66,7 +65,7 @@ const Container = styled.div`
     font-style: italic;
   }
   & p {
-    opacity: 0.8;
+    opacity: 0.9;
   }
   @media ${device.laptop} {
     width: 80%;

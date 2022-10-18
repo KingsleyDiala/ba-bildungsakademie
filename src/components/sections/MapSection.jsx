@@ -23,7 +23,7 @@ const MapSection = () => {
     let JSONdata = JSON.stringify(data);
 
     // Api endpoint where we send form data.
-    const endpoint = "../../../pages/api/form";
+    const endpoint = "/api/form";
 
     // Form the request for sending data to the server
     const options = {

@@ -1,5 +1,5 @@
 
-export default Handler = (req, res) => {
+export default function Handler(req, res) {
   const body = req.body;
   console.log(`body: `, body);
 
@@ -7,5 +7,5 @@ export default Handler = (req, res) => {
   if (!body.name || !body.email || !body.subject || !body.message) {
     return res.status(400).json({data: `Missing values`})
   }
-  res.status(200).json({ data: body})
+  res.status(200).json({ data: body.name})
 };
