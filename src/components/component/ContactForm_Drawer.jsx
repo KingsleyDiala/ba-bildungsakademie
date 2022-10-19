@@ -20,68 +20,60 @@ import { useForm as mantineForm } from "@mantine/form";
 import React, { useState } from "react";
 import axios from "axios";
 import { useForm } from "react-hook-form";
+import { RepeatOneSharp } from "@mui/icons-material";
 
 const ContactFormDrawer = () => {
-  const {
-    register,
-    handleSubmit,
-    formState: { isSubmitting },
-  } = useForm();
-  const [successMessage, setSuccessMessage] = useState("");
+  
+  const handleSubmit = async (event) => {
+    event.preventDefault();
 
-  function onSubmit(data) {
-    axios
-      .post("https://eo29ed7ao0k62oa.m.pipedream.net", data)
-      .then((response) => {
-        setSuccessMessage(
-          `Vielen Dank, dass Sie uns kontaktiert haben, wir werden Ihnen in Kürze antworten.`
-        );
-      })
-      .catch((e) => console.error(e));
+    // Get data from form
+    const data = {
+      kursbezeichnung: event.target.kursbezeichnung.value,
+      vorname: event.targe.vorname.value,
+      nachname: event.target.nachname.value,
+      email: event.target.email.value,
+      telefon: event.target.telefone.value,
+      geburtsdatum: event.target.geburtsdatum.value,
+      anmerkung: event.target.anmerkung.value,
+      termsOfService: event.target.termsOfService.value,
+    };
+
+    // Convert the data to JSON format.
+    const JSONdata = JSON.stringify(data);
+
+    // get endpoint
+    const endpoint = '/api/form'
+
+    // Form request for sending data to the server
+    const options = {
+      method: 'POST',
+      header: {
+        'Content-Type': 'application/json'
+      },
+      body: JSONdata,
+    }
+
+    // send the data to api endpoint
+    const response = await fetch(endpoint, options)
+
+    // get data from server
+    const result = await response.json();
+    alert(result);
+
   }
-
- // Default form data
-  const form = mantineForm({
-    initialValues: {
-      firstName: "",
-      lastName: "",
-      email: "",
-      phone: "",
-      courseName: "",
-      dateOfBirth: "",
-      comment: "",
-      termsOfService: false,
-    },
-
-    // Validate form data before sending to the server
-    validate: {
-      firstName: (value) =>
-        typeof value !== Number && value.length < 2
-          ? null
-          : "Geben Sie einen gültigen Namen an",
-      firstName: (value) =>
-        typeof value !== Number && value.length < 2
-          ? null
-          : "Geben Sie einen gültigen Namen an",
-      email: (value) => (/^\S+@\S+$/.test(value) ? null : "Invalid email"),
-    },
-  });
-
   const id = useId();
 
   return (
     <Container>
-      <form
-        style={{ display: "flex", flexDirection: "column", rowGap: 20 }}
-        onSubmit={handleSubmit(onsubmit)}
-      >
+      <form style={{ display: "flex", flexDirection: "column", rowGap: 20 }}>
         <TextInput
+          name="kursbezeichnung"
           data-autoFocus
           required
           placeholder="Kursbezeichnung"
           label="Kursbezeichnung"
           withAsterisk
-          {...register("Kursbezeichnung")}
         />
 
         <TextInput
@@ -89,23 +81,23 @@ const ContactFormDrawer = () => {
           placeholder="Vorname"
           label="Vorname"
           withAsterisk
-          {...register("Vorname")}
+          name="Vorname"
         />
 
         <TextInput
           required
-          {...register("Nachname")}
+          name="Nachname"
           placeholder="Nachname"
-          label="Nachname"
+          label="nachname"
           withAsterisk
         />
 
         <TextInput
           required
           withAsterisk
-          label="E-Mail"
+          label="email"
           placeholder="Ihre@email.com"
-          {...register("E-Mail")}
+          name="E-Mail"
         />
 
         <Input.Wrapper id={id} label="Telefon" required>
@@ -115,7 +107,7 @@ const ContactFormDrawer = () => {
             mask="+49 (999) 999-99-99"
             id={id}
             placeholder="Telefon"
-            {...register("Telefon")}
+            name="telefon"
           />
         </Input.Wrapper>
 
@@ -125,7 +117,7 @@ const ContactFormDrawer = () => {
           locale="de"
           placeholder="Geburtsdatum"
           label="Geburtsdatum"
-          {...register("Geburtsdatum")}
+          name="geburtsdatum"
         />
 
         <Textarea
@@ -134,21 +126,20 @@ const ContactFormDrawer = () => {
           autosize
           minRows={3}
           maxRows={4}
-          {...register("Anmerkung")}
+          name="anmerkung"
         />
 
         <Checkbox
           required
           mt="md"
           label="Hiermit akzeptiere ich die Datenschutzerklärung und erkläre mich einverstanden, dass meine in das das Kontaktformular eingegebenen Daten elektronisch gespeichert und zum Zweck der Kontaktaufnahme verarbeitet und genutzt werden!"
-          {...register("termsOfService", { type: "checkbox" })}
+          name="termsOfService"
         />
 
         <Group position="right" mt="md">
           <Button role={"submit"} size="md" type="submit">
-            {isSubmitting ? 'Verarbeiten' : 'Einreichen'}
+            Einreichen
           </Button>
-          {successMessage && <p>{successMessage}</p>}
         </Group>
       </form>
     </Container>

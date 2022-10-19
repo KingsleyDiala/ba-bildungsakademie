@@ -71,21 +71,21 @@ const BottomHeader = () => {
             </li>
 
             <li style={{ cursor: "pointer" }}>
-              <Link href={'/kurse'}>
+              <Link href={"/kurse"}>
                 <>
                   <a
-                className={
-                  path === "/kurs/motivations-coaching"
-                    ? "active link kurse"
-                    : "inActive link kurse"
-                }
-              >
-                <span>ANGEBOTE{<UilAngleDown className="icon" />}</span>
-              </a>
+                    className={
+                      path === "/kurs/motivations-coaching"
+                        ? "active link kurse"
+                        : "inActive link kurse"
+                    }
+                  >
+                    <span>ANGEBOTE{<UilAngleDown className="icon" />}</span>
+                  </a>
 
-              <div className="megaMenu">
-                <MegaMenuLarge />
-              </div>
+                  <div className="megaMenu">
+                    <MegaMenuLarge />
+                  </div>
                 </>
               </Link>
             </li>
