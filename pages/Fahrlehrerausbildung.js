@@ -15,7 +15,7 @@ import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
 import { getPages } from "./api/services/index";
 import Meta from "../src/components/seo-Meta/seo-meta";
 
-const Fahrlehrerausbildung = ({ pages }) => {
+export default function Fahrlehrerausbildung({ pages }) {
   return (
     <>
       <Meta
@@ -43,7 +43,7 @@ const Fahrlehrerausbildung = ({ pages }) => {
   );
 };
 
-export default Fahrlehrerausbildung;
+
 
 
 // Fetch pages data
