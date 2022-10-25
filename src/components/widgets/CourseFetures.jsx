@@ -1,42 +1,67 @@
-import React from 'react'
-import styled from 'styled-components'
-import { device } from '../../../public/breakpoints'
-import { Divider } from '@mui/material'
+import React from "react";
+import styled from "styled-components";
+import { device } from "../../../public/breakpoints";
+import { Divider } from "@mui/material";
 
-const CourseFeatures = ({ content }) => {
+const CourseFeatures = ({
+  content: { module, ue, duration, qualification, language, assessment },
+}) => {
   return (
     <Container>
       <h6> Kurs-Merkmale </h6>
-      <Item>
-        <p> Module </p> <p>{content.module }</p>
-      </Item>
-      <Divider />
-      <Item>
-        <p> UE </p> <p>{ content.ue}</p>
-      </Item>
-      <Divider />
-      <Item>
-        <p> Dauer </p> <p>{content.duration} Wochen</p>
-      </Item>
-      <Divider />
-      <Item>
-        <p> Qualifikationsstufe </p> <p>{content.qualification}</p>
-      </Item>
-      <Divider />
-      <Item>
-        <p> Sprache </p> <p>{content.language}</p>
-      </Item>
-      <Divider />
-      <Item>
-        <p> Einschätzungen </p> <p>{content.assessment}</p>
-      </Item>
+      {module ? (
+        <>
+          <Item>
+            <p> Module </p> <p>{module}</p>
+          </Item>
+          <Divider />
+        </>
+      ) : null}
+      {ue ? (
+        <>
+          <Item>
+            <p> UE </p> <p>{ue}</p>
+          </Item>
+          <Divider />
+        </>
+      ) : null}
+
+      {duration ? (
+        <>
+          <Item>
+            <p> Dauer </p> <p>{duration} Wochen</p>
+          </Item>
+          <Divider />
+        </>
+      ) : null}
+
+      {qualification ? (
+        <>
+          <Item>
+            <p> Qualifikationsstufe </p> <p>{qualification}</p>
+          </Item>
+          <Divider />
+        </>
+      ) : null}
+
+      {language ? (
+        <>
+          <Item>
+            <p> Sprache </p> <p>{language}</p>
+          </Item>
+          <Divider />
+        </>
+      ) : null}
+      {assessment ? (
+        <Item>
+          <p> Einschätzungen </p> <p>{assessment}</p>
+        </Item>
+      ) : null}
     </Container>
   );
-}
+};
 
 export default CourseFeatures;
-
-
 
 // ============== STYLED COMPONENTS ================
 const Container = styled.div`
@@ -67,6 +92,3 @@ const Item = styled.div`
     opacity: 0.7;
   }
 `;
-
-
-

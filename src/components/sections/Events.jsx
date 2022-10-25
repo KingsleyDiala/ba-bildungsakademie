@@ -26,7 +26,6 @@ const Events = ({ events, title, itemNumber = 100, btnText }) => {
     }
   });
 
-  console.log(upcomingEvents);
 
   return (
     <Section>

@@ -55,8 +55,9 @@ const Impressum = ({ content }) => {
         </Box>
         <h6>Website Programmierung und Umsetzung</h6>
         <Box>
+          <p>BA Design</p>
           <p>Kingsley Diala</p>
-          <p>Karl-Liebknecht Str. 27a</p>
+          <p>Goethestr. 23a</p>
           <p>99310 Arnstadt</p>
           <p>Telefon: 017641775052</p>
           <p>Email: dialakingsley2@gmail.com</p>

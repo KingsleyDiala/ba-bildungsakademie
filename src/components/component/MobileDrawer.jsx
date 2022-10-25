@@ -4,7 +4,6 @@ import styled from "styled-components";
 import {
   UilAngleRight,
   UilEstate,
-  UilCell,
   UilBookAlt,
   UilComments,
   UilPhone,

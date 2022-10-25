@@ -1,7 +1,6 @@
 import React from "react";
 import styled from "styled-components";
 import { device } from "../../../public/breakpoints";
-import { UilAngleDown } from "@iconscout/react-unicons";
 import { Accordion, createStyles } from "@mantine/core";
 
 const FAQSection = ({ faqs }) => {
