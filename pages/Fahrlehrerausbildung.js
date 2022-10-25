@@ -45,6 +45,7 @@ const Fahrlehrerausbildung = ({ pages }) => {
 
 export default Fahrlehrerausbildung;
 
+
 // Fetch pages data
 export const getStaticProps = async () => {
   const pages = (await getPages()) || [];

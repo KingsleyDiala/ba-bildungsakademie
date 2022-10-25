@@ -9,7 +9,7 @@ const Details = () => {
         <LeftContainer>
           <h4>Unser Lehrkonzept</h4>
           <p>
-            Das BA-Englisch-Trainingskonzept beinhaltet die Einbeziehung von
+            Das BA-Trainingskonzept beinhaltet die Einbeziehung von
             alltäglichen Ereignissen, Themen und interaktiven Übungen, um unsere
             Lernenden zu motivieren. Unser Ziel ist es, dass unsere Kunden über
             solide Englisch- oder Deutschkenntnisse verfügen und einen leichten

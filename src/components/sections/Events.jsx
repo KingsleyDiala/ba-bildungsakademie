@@ -6,18 +6,33 @@ import Link from 'next/link';
 import BtnContained from './Btn_Contained';
 import { Space } from '@mantine/core';
 
-const Events = ({ events, title, itemNumber = 40, btnText }) => {
+const Events = ({ events, title, itemNumber = 100, btnText }) => {
+  const upcomingEvents = []
+  const pastEvents = []
 
-  const today = new Date().toDateString();
+  const today = new Date();
+  // Upcoming events
+  const CheckForUpcomingEvents = events.map(event => {
+    const date = new Date(event.dateAndTime) >= today;
+    if (date) {
+      upcomingEvents.push(event);
+    };
+  });
+  // Past events
+  const checkForPastEvents = events.map(event => {
+    const date = new Date(event.dateAndTime) < today;
+    if (date) {
+      pastEvents.push(event);
+    }
+  });
+
+  console.log(upcomingEvents);
 
   return (
     <Section>
       <Container>
         {title ? <h3>{title}</h3> : null}
-        {events
-          .filter((item) => {
-            return item && new Date(item.dateAndTime).toDateString() > today;
-          })
+        {upcomingEvents
           .slice(0, itemNumber)
           .map((event, index) => (
             <EventCard event={event} key={index} />
