@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect } from "react";
 
 import {
   TopHeader,
@@ -21,6 +21,9 @@ import Meta from "../../../src/components/seo-Meta/seo-meta";
 const Kategorie = ({ categories }) => {
   const category = categories[0];
   const courses = categories[0].courses;
+  
+
+
   return (
     <>
       <Meta

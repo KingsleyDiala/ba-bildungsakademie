@@ -70,9 +70,9 @@ const BottomHeader = () => {
               </Link>
             </li>
 
-            <li style={{ cursor: "pointer" }}>
-              <Link href={"/kurse"}>
-                <>
+            <li>
+              <>
+                <Link href={"/kurse"}>
                   <a
                     className={
                       path === "/kurs/motivations-coaching"
@@ -82,12 +82,11 @@ const BottomHeader = () => {
                   >
                     <span>ANGEBOTE{<UilAngleDown className="icon" />}</span>
                   </a>
-
-                  <div className="megaMenu">
-                    <MegaMenuLarge />
-                  </div>
-                </>
-              </Link>
+                </Link>
+                <div className="megaMenu">
+                  <MegaMenuLarge />
+                </div>
+              </>
             </li>
 
             <li>

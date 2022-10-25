@@ -6,6 +6,8 @@ import { ArrowLeft, ArrowRight, CategorySelect } from "../component";
 import { device } from "../../../public/breakpoints";
 
 const CourseCatalogue = ({ courses, itemsPerPage = 12 }) => {
+  // Store all course 
+  const [coursesToShow, setCoursesToShow] = useState(courses);
   // We start with an empty list of items.
   const [currentItems, setCurrentItems] = useState(null);
   const [pageCount, setPageCount] = useState(0);
@@ -13,16 +15,18 @@ const CourseCatalogue = ({ courses, itemsPerPage = 12 }) => {
   // following the API or data you're working with.
   const [itemOffset, setItemOffset] = useState(0);
 
+
   useEffect(() => {
     // Fetch items from another resources.
     const endOffset = itemOffset + itemsPerPage;
+    setCurrentItems(coursesToShow.slice(itemOffset, endOffset));
+    setPageCount(Math.ceil(coursesToShow.length / itemsPerPage));
     setCurrentItems(courses.slice(itemOffset, endOffset));
-    setPageCount(Math.ceil(courses.length / itemsPerPage));
-  }, [itemOffset, itemsPerPage]);
+  }, [itemOffset, itemsPerPage, coursesToShow, courses]);
 
   // Invoke when user click to request another page.
   const handlePageClick = (event) => {
-    const newOffset = (event.selected * itemsPerPage) % courses.length;
+    const newOffset = (event.selected * itemsPerPage) % coursesToShow.length;
     setItemOffset(newOffset);
   };
 
@@ -54,9 +58,9 @@ const CourseCatalogue = ({ courses, itemsPerPage = 12 }) => {
     <Section>
       <Container>
         <TopContainer>
-          <p> {courses.length} Kurse gefunden </p>
+          <p> {coursesToShow.length} Kurse gefunden </p>
           <FilterContainer>
-            <CategorySelect />
+            <CategorySelect courses={courses} setCoursesToShow={setCoursesToShow} />
           </FilterContainer>
         </TopContainer>
         <MiddleContainer>
