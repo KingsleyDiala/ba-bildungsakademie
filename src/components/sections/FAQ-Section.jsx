@@ -122,5 +122,6 @@ const Container = styled.div`
   }
   @media ${device.mobileL} {
     padding-top: 60px;
+    width: 98%;
   }
 `;

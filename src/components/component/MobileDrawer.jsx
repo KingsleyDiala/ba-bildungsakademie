@@ -1,21 +1,23 @@
 import { Drawer, useMantineTheme, Burger } from "@mantine/core";
-import { useState, useRef } from "react";
+import { useState } from "react";
 import styled from "styled-components";
-import { UilBars, UilAngleDown, UilAngleRight, UilEstate, UilCell, UilBookAlt, UilComments, UilPhone, UilEllipsisH } from "@iconscout/react-unicons";
+import {
+  UilAngleRight,
+  UilEstate,
+  UilCell,
+  UilBookAlt,
+  UilComments,
+  UilPhone,
+  UilEllipsisH,
+} from "@iconscout/react-unicons";
 import Link from "next/link";
 import Image from "next/image";
-import PhoneIcon from "@mui/icons-material/Phone";
-import LocationOnIcon from "@mui/icons-material/LocationOn";
-import MailIcon from "@mui/icons-material/Mail";
-import WhatsAppIcon from "@mui/icons-material/WhatsApp";
-import InstagramIcon from "@mui/icons-material/Instagram";
-import LinkedInIcon from "@mui/icons-material/LinkedIn";
-import FacebookIcon from "@mui/icons-material/Facebook";
 import CategoryIcon from "@mui/icons-material/Category";
 import KeyboardBackspaceIcon from "@mui/icons-material/KeyboardBackspace";
-import { elementAcceptingRef } from "@mui/utils";
 import DescriptionIcon from "@mui/icons-material/Description";
-
+import SchoolIcon from "@mui/icons-material/School";
+import HistoryEduIcon from "@mui/icons-material/HistoryEdu";
+import GroupsIcon from "@mui/icons-material/Groups";
 
 const MobileDrawer = () => {
   const [burgerOpened, setBurgerOpened] = useState(false);
@@ -24,10 +26,11 @@ const MobileDrawer = () => {
   const title = opened ? "Close navigation" : "Open navigation";
 
   // Set active and inactive states to true or false
-  const [courseContainer, setCourseContainer] = useState(false)
-  const [vermittlung, setVermittlung] = useState(false)
-  const [language, setLanguage] = useState(false)
-  const [more, setMore] = useState(false)
+  const [courseContainer, setCourseContainer] = useState(false);
+  const [vermittlung, setVermittlung] = useState(false);
+  const [language, setLanguage] = useState(false);
+  const [more, setMore] = useState(false);
+  const [bildungsakademie, setBildungsakademie] = useState(false);
 
   return (
     <>
@@ -71,9 +74,37 @@ const MobileDrawer = () => {
             </LinkContainer>
 
             <LinkContainer className="linkContainer">
-              <UilCell className="icon" />
+              <GroupsIcon className="icon" />
               <Link href={"/uber-uns"}> Über Uns </Link>
             </LinkContainer>
+
+            {/* ============== THE BILDUNGSAKADEMIE ============ */}
+            <LinkContainer
+              onClick={() => setBildungsakademie(true)}
+              className="linkContainer"
+            >
+              <SchoolIcon className="icon" />
+              <Link href={"#"}>
+                <div>
+                  <p>DIE BILDUNGSAKADEMIE</p>
+                  <UilAngleRight className="arrowDown" />
+                </div>
+              </Link>
+            </LinkContainer>
+
+            {/* ====== SPRACHE SUBMENU NAVIGATION ======== */}
+            <SubMenuContainer className={bildungsakademie ? "active" : null}>
+              <p onClick={() => setBildungsakademie(false)} id="back">
+                <KeyboardBackspaceIcon /> Zurück
+              </p>
+              <Link href={"/weiterbildung"}>
+                <a>{<DescriptionIcon />} Weiterbildung</a>
+              </Link>
+              <Link href={"/umschulung"}>
+                <a>{<DescriptionIcon />} Umschulung</a>
+              </Link>
+            </SubMenuContainer>
+            {/* ================ KURSE ============= */}
 
             <LinkContainer
               onClick={() => setCourseContainer(true)}
@@ -93,11 +124,11 @@ const MobileDrawer = () => {
               <p onClick={() => setCourseContainer(false)} id="back">
                 <KeyboardBackspaceIcon /> Zurück
               </p>
-              <Link href={"/kategorie/[kategorie]"} as={`/kategorie/deutsch`}>
-                <a>{<CategoryIcon />} Deutsch</a>
+              <Link href={"/kurse"}>
+                <a>{<CategoryIcon />} Alle</a>
               </Link>
-              <Link href={"/kategorie/[kategorie]"} as={`/kategorie/englisch`}>
-                <a>{<CategoryIcon />} Englisch</a>
+              <Link href={"/kategorie/[kategorie]"} as={`/kategorie/sprache`}>
+                <a>{<CategoryIcon />} Sprache</a>
               </Link>
               <Link href={"/kategorie/[kategorie]"} as={`/kategorie/coaching`}>
                 <a>{<CategoryIcon />} Coaching</a>
@@ -120,13 +151,19 @@ const MobileDrawer = () => {
               >
                 <a>{<CategoryIcon />} Fahrschule</a>
               </Link>
+              <Link
+                href={"/kategorie/[kategorie]"}
+                as={`/kategorie/weiterbilung`}
+              >
+                <a>{<CategoryIcon />} Weiterbildung</a>
+              </Link>
             </SubMenuContainer>
 
             <LinkContainer
               onClick={() => setVermittlung(true)}
               className="linkContainer"
             >
-              <UilComments className="icon" />
+              <HistoryEduIcon className="icon" />
               <Link href={"#"}>
                 <div>
                   <p>VERMITTLUNG</p>
@@ -140,9 +177,6 @@ const MobileDrawer = () => {
               <p onClick={() => setVermittlung(false)} id="back">
                 <KeyboardBackspaceIcon /> Zurück
               </p>
-              <Link href={"/fahrlehrerausbildung"}>
-                <a>{<DescriptionIcon />} Fahrlehrerausbildung</a>
-              </Link>
               <Link href={"/arbeitsvermittlung"}>
                 <a>{<DescriptionIcon />} Arbeitsvermittlung</a>
               </Link>
@@ -150,7 +184,7 @@ const MobileDrawer = () => {
                 <a>{<DescriptionIcon />} Bildungsgutschein</a>
               </Link>
               <Link href={"/anmeldung"}>
-                <a>{<DescriptionIcon />} Gutschein beantragen</a>
+                <a>{<DescriptionIcon />} Arbeitsvermittlungsgutschein</a>
               </Link>
             </SubMenuContainer>
 
@@ -249,13 +283,13 @@ const MobileDrawer = () => {
       />
     </>
   );
-}
+};
 
 export default MobileDrawer;
 
-
 // ======================= STYLED COMPONENTS ===================
 const Container = styled.div`
+  height: 100%;
   display: flex;
   flex-direction: column;
   row-gap: 10px;
@@ -266,9 +300,9 @@ const Container = styled.div`
     position: relative;
     align-items: center;
     & .active {
-    left: 0;
-    opacity: 1;
-  }
+      left: 0;
+      opacity: 1;
+    }
   }
   & .hamburger {
     width: 35px;
@@ -411,4 +445,3 @@ const Social = styled.div`
     height: 35px;
   }
 `;
-
