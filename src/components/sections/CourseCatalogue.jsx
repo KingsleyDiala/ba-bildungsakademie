@@ -8,6 +8,7 @@ import { device } from "../../../public/breakpoints";
 const CourseCatalogue = ({ courses, itemsPerPage = 12 }) => {
   // Store all course 
   const [coursesToShow, setCoursesToShow] = useState(courses);
+
   // We start with an empty list of items.
   const [currentItems, setCurrentItems] = useState(null);
   const [pageCount, setPageCount] = useState(0);
@@ -21,14 +22,22 @@ const CourseCatalogue = ({ courses, itemsPerPage = 12 }) => {
     const endOffset = itemOffset + itemsPerPage;
     setCurrentItems(coursesToShow.slice(itemOffset, endOffset));
     setPageCount(Math.ceil(coursesToShow.length / itemsPerPage));
+  }, [itemOffset, itemsPerPage, coursesToShow]);
+
+
+  // Set current items to courses object array when courses changes
+  useEffect(() => {
+    const endOffset = itemOffset + itemsPerPage;
     setCurrentItems(courses.slice(itemOffset, endOffset));
-  }, [itemOffset, itemsPerPage, coursesToShow, courses]);
+    setPageCount(Math.ceil(courses.length / itemsPerPage));
+  }, [courses])
 
   // Invoke when user click to request another page.
   const handlePageClick = (event) => {
     const newOffset = (event.selected * itemsPerPage) % coursesToShow.length;
     setItemOffset(newOffset);
   };
+
 
   // Example items, to simulate fetching from another resources.
 
@@ -60,7 +69,10 @@ const CourseCatalogue = ({ courses, itemsPerPage = 12 }) => {
         <TopContainer>
           <p> {coursesToShow.length} Kurse gefunden </p>
           <FilterContainer>
-            <CategorySelect courses={courses} setCoursesToShow={setCoursesToShow} />
+            <CategorySelect
+              courses={courses}
+              setCoursesToShow={setCoursesToShow}
+            />
           </FilterContainer>
         </TopContainer>
         <MiddleContainer>

@@ -34,7 +34,7 @@ const TopFooter = () => {
 
         <CourseContainer>
           <h5> kategorien </h5>
-          <Link href="/kategorie/coaching"> Maßnahmen </Link>
+          <Link href="/kategorie/coaching"> Coaching </Link>
           <Link href="/kategorie/fahrschule">Fahrschule</Link>
           <Link href="/kategorie/englisch"> Englisch </Link>
           <Link href="/kategorie/geschaftlich"> Geschäftlich </Link>
