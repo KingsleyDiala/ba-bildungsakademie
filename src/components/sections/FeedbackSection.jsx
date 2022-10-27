@@ -114,7 +114,7 @@ const FeedbackSection = () => {
               <StyledRating
                 size="large"
                 name="highlight-selected-only"
-                defaultValue={5}
+
                 IconContainerComponent={IconContainer}
                 getLabelText={(value) => customIcons[value].label}
                 highlightSelectedOnly
@@ -135,7 +135,7 @@ const FeedbackSection = () => {
               <StyledRating
                 size="large"
                 name="highlight-selected-only"
-                defaultValue={5}
+
                 IconContainerComponent={IconContainer}
                 getLabelText={(value) => customIcons[value].label}
                 highlightSelectedOnly
@@ -157,7 +157,6 @@ const FeedbackSection = () => {
               <StyledRating
                 size="large"
                 name="highlight-selected-only"
-                defaultValue={5}
                 IconContainerComponent={IconContainer}
                 getLabelText={(value) => customIcons[value].label}
                 highlightSelectedOnly
@@ -238,19 +237,23 @@ const Container = styled.div`
     row-gap: 3rem;
   }
   & textarea {
-    width: 60%;
-    height: 150px;
+    width: 80%;
+    height: 170px;
     font-size: 1rem;
     font-family: inherit;
     padding: 20px 20px;
     outline: none;
-    border: none;
+
     background-color: ${({ theme }) => theme.color.lightGray};
     border-radius: 10px;
-    box-shadow: 5px 5px 5px 2px rgba(0, 0, 0, 0.1);
+    box-shadow: 5px 5px 5px 2px ${({ theme }) => theme.color.lightGray};
     transition: all 0.4s ease;
+    border: 2px solid ${({ theme }) => theme.color.secondary2};
     &:hover {
       box-shadow: 5px 5px 10px 5px rgba(0, 0, 0, 0.1);
+    }
+    &:focus {
+      border: 2px solid ${({ theme }) => theme.color.secondary};
     }
   }
   & input {
@@ -280,7 +283,6 @@ const Container = styled.div`
   @media ${device.tablet} {
     width: 90%;
   }
-
 `;
 
 const Box = styled.div`
@@ -298,6 +300,9 @@ const Box = styled.div`
     & h5 {
       width: 100%;
       font-size: 1.3rem;
+    }
+    & textarea {
+      width: 100%;
     }
   }
 `;
