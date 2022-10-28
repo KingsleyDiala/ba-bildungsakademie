@@ -33,7 +33,7 @@ const CategorySelect = ({ courses, setCoursesToShow }) => {
       });
     });
     setCoursesToShow(arr);
-  }, [arg])
+  }, [arg, courses, setCoursesToShow])
   
 
 
