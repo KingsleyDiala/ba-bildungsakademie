@@ -362,6 +362,7 @@ const BigHero = () => {
       >
         <Carousel.Slide style={{ position: "relative" }}>
           <Image
+            alt="slider picture"
             layout="fill"
             placeholder="blur"
             objectFit="cover"
@@ -387,6 +388,7 @@ const BigHero = () => {
         {/* Carousel 2 */}
         <Carousel.Slide style={{ position: "relative" }}>
           <Image
+            alt="slider photo 2"
             layout="fill"
             placeholder="blur"
             objectFit="cover"
@@ -413,6 +415,7 @@ const BigHero = () => {
         {/* Carousel 3 */}
         <Carousel.Slide style={{ position: "relative" }}>
           <Image
+            alt="slider photo 3"
             layout="fill"
             placeholder="blur"
             objectFit="cover"
@@ -438,6 +441,7 @@ const BigHero = () => {
         {/* Carousel 4 */}
         <Carousel.Slide style={{ position: "relative" }}>
           <Image
+            alt="slider 4"
             layout="fill"
             placeholder="blur"
             objectFit="cover"
