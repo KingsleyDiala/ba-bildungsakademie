@@ -150,6 +150,7 @@ const MegaMenu = () => {
         <BoxRight>
           <div className="overlay"></div>
           <Image
+            alt="smiling business woman"
             objectFit="cover"
             placeholder="blur"
             blurDataURL={"/assets/megaMenu1.jpg"}
@@ -231,7 +232,7 @@ const TopContainer = styled.div`
     padding-left: 10px;
     color: ${({ theme }) => theme.color.lightBlue};
     &:active {
-      transform: scale(.8);
+      transform: scale(0.8);
     }
   }
 `;
