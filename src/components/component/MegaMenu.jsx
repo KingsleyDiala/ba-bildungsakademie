@@ -138,6 +138,7 @@ const MegaMenu = () => {
           </TopContainer>
           <BottomContainer>
             <Image
+              alt="A photo of a smiling business woman making a phone call"
               placeholder="blur"
               blurDataURL="/assets/megaMenu2.jpg"
               objectFit="cover"
