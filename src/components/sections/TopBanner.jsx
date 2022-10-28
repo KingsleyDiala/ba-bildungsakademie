@@ -12,13 +12,6 @@ const TopBanner = ({ text, image, alt }) => {
       <Container>
         <h3>{text}</h3>
       </Container>
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 300">
-        <path
-          fill="#fff"
-          fill-opacity="1"
-          d="M0,224L120,240C240,256,480,288,720,288C960,288,1200,256,1320,240L1440,224L1440,320L1320,320C1200,320,960,320,720,320C480,320,240,320,120,320L0,320Z"
-        ></path>
-      </svg>
     </Section>
   );
 };
@@ -75,17 +68,12 @@ const Section = styled.section`
       );
     }
   }
-  & svg {
-    position: absolute;
-    bottom: 0;
-    display: none;
-  }
 `;
 const Container = styled.div`
   position: relative;
   height: 100%;
   width: 100%;
-  padding: 170px 0;
+  padding: 150px 0;
   & h3 {
     margin: 0;
     font-size: 3rem;
