@@ -50,7 +50,7 @@ const Websites = () => {
                     <ArrowRightIcon /> Umschulung
                   </p>
                 </Link>
-                <Link href={"/wieterbildung"}>
+                <Link href={"/weiterbildung"}>
                   <p>
                     <ArrowRightIcon /> Weiterbildung
                   </p>
@@ -67,24 +67,24 @@ const Websites = () => {
                 </Link>
               </ContainerLeft>
               <ContainerRight>
-                <Link href={"/umschulung"}>
+                <Link as={'/kurs/sprache'} href={"kurs/[slug"}>
                   <p>
                     <ArrowRightIcon /> Sprache
                   </p>
                 </Link>
-                <Link href={"/wieterbildung"}>
+                <Link href={'/fahrschule'} >
                   <p>
-                    <ArrowRightIcon /> Coaching
+                    <ArrowRightIcon /> Fahrschule
                   </p>
                 </Link>
-                <Link href={"/arbietsvermittlung"}>
+                <Link href={"/beratung"}>
                   <p>
                     <ArrowRightIcon /> Beratung
                   </p>
                 </Link>
-                <Link href={"/bildungsgutschein"}>
+                <Link href={"/Veranstaltungen"}>
                   <p>
-                    <ArrowRightIcon /> Maßnahmen
+                    <ArrowRightIcon /> Veranstaltung
                   </p>
                 </Link>
               </ContainerRight>
