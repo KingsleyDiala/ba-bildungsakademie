@@ -36,6 +36,7 @@ const HeroMobile = () => {
         <SwiperSlide>
           <Slide>
             <Image
+              alt="Smiliing woman in university"
               objectFit="cover"
               className="img"
               layout="fill"

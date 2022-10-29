@@ -11,6 +11,7 @@ const MobileHeader = () => {
       <Container>
         <Image
           placeholder="blur"
+          alt="Logo"
           blurDataURL="/assets/logo1.jpg"
           src={
             "https://media.graphassets.com/glNAkem7SIWgSFiEJ5ie?_gl=1*ljn4ch*_ga*NjMwNTM3MTYuMTY1Nzc4NjAzMA..*_ga_G6FYGSYGZ4*MTY2MzYxNTg4Ny4zOC4xLjE2NjM2MTYwMDUuMjEuMC4w"

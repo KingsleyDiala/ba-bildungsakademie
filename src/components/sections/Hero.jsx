@@ -36,6 +36,7 @@ const Hero = () => {
         <SwiperSlide>
           <Slide>
             <Image
+              alt="Slider Image"
               objectFit="cover"
               className="img"
               layout="fill"

@@ -30,7 +30,7 @@ const CourseCatalogue = ({ courses, itemsPerPage = 12 }) => {
     const endOffset = itemOffset + itemsPerPage;
     setCurrentItems(courses.slice(itemOffset, endOffset));
     setPageCount(Math.ceil(courses.length / itemsPerPage));
-  }, [courses])
+  }, [courses, itemOffset, itemsPerPage]);
 
   // Invoke when user click to request another page.
   const handlePageClick = (event) => {

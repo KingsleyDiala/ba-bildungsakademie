@@ -55,6 +55,7 @@ const Testimonial2 = ({ testimonies }) => {
                     <ContainerBottom>
                       <ImageContainer>
                         <Image
+                          alt="Portrait Photo"
                           blurDataURL={item.photo.url}
                           placeholder="blur"
                           layout="fill"

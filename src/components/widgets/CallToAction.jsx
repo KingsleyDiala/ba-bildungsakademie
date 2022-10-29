@@ -8,6 +8,7 @@ const CallToAction = () => {
   return (
     <Container>
       <Image
+        alt="Photo of smiling university student"
         src={"/assets/megaMenu1.jpg"}
         layout="fill"
         objectFit="cover"
