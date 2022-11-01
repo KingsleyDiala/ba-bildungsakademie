@@ -23,18 +23,25 @@ const MapSection = () => {
     let JSONdata = JSON.stringify(data);
 
     // Api endpoint where we send form data.
-    const endpoint = "/api/form";
+    const endpoint = "/api/contact";
 
     // Form the request for sending data to the server
     const options = {
       method: "POST",
       headers: {
+        'Accept': 'application/json, text/plain, */*',
         "Content-Type": "application/json",
       },
       body: JSONdata,
     };
     // Send the form data to our forms API on vercel and get a response.
-    const response = await fetch(endpoint, options);
+    const response = await fetch(endpoint, options).then(
+      (res) => {
+        if (res.status === 200) {
+          console.log('Response Succeeded!');
+        }
+      }
+    );
 
     // Get the response data from server as JSON.
     const result = await response.json()
