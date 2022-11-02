@@ -2,17 +2,19 @@
 export default function (req, res) {
   let nodemailer = require('nodemailer');
   const transporter = nodemailer.createTransport({
-    port: 993,
+    port: 465,
     host: "smtp.strato.de",
     auth: {
-      user: process.env.USERNAME,
+      user: "test@hairbase.shop",
       pass: process.env.PASSWORD,
     },
     secure: true,
   });
   const formData = `
     <div>
-      <h2> ${req.body.subject}</h2>
+    <p> New contact form submission from Ba-Bildungsakademie.de </p>
+      <h4>Betreff: ${req.body.subject}</h4>
+      <h5> Email Details </h5>
       <ul>
         <li>Vollständiger Name: ${req.body.name}</li>
         <li>E-Mail: ${req.body.email}</li>
@@ -21,16 +23,15 @@ export default function (req, res) {
     </div>
   `;
   const mailData = {
-    from: "test@hairbase.shop",
+    from: `test@hairbase.shop`,
     to: "test@hairbase.shop",
-    subject: `Neues Kontaktformular Einreichung von ${req.body.name}`,
+    subject: `${req.body.subject}`,
     html: formData,
   };
   transporter.sendMail(mailData, function (err, info) {
     if (err) {
       console.log(err);
     } else {
-      console.log('Sucessfull');
       console.log(info);
     }
   })

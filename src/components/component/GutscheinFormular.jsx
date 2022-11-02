@@ -3,7 +3,50 @@ import { device } from "../../../public/breakpoints";
 import styled from "styled-components";
 import Link from "next/link";
 
+
 const GutscheinFormular = () => {
+
+  const handleSubmit = async (event) => {
+    event.preventDefault();
+
+    const data = {
+      vorname: event.target.vorname.value,
+      nachname: event.target.nachname.value,
+      geburtsdatum: event.target.geburtsdatum.value,
+      Kunden_BG_Nummer: event.target.Kunden_BG_Nummer.value,
+      anschrift: event.target.anschrift.value,
+      arbeitslos: event.target.arbeitslos.value,
+      jobscuhe: event.target.jobscuhe.value,
+      ALG1: event.target.ALG1.value,
+      jobsuche: event.target.jobsuche.value,
+      behorden: event.target.behorden.value,
+      bewerbung: event.target.bewerbung.value,
+      wohnungsuche: event.target.wohnungsuche.value,
+      beruf_wechseln: event.target.beruf_wechseln.value,
+      massnahme_teilnehmen: event.target.massnahme_teilnehmen.value,
+      massnahmen_interesse: event.target.massnahmen_interesse.value,
+      datenschutzerklärung: event.target.datenschutzerklärung.value,
+    };
+
+    let JSONdata = JSON.stringify(data);
+
+    const endpoint = '/api/gutscheinFormular';
+    const options = {
+      method: "POST",
+      headers: {
+        'Accept': "application/json, text/plain, */*",
+        "Content-Type": "application/json",
+      },
+      body: JSONdata,
+    };
+
+    const response = await fetch(endpoint, options).then((res) => {
+      if (res.status === 200) console.log('Response Succeeded!');
+    }).catch((err)  => console.log(err))
+
+    const result = await response.json();
+
+  }
   return (
     <Section>
       <Container>
@@ -24,34 +67,34 @@ const GutscheinFormular = () => {
           </p>
         </TextContainer>
         <FormContainer>
-          <form>
+          <form onSubmit={handleSubmit}>
             <label>
               Vorname
-              <input id="vorname" type={"text"} required name="Vorname" />
+              <input id="vorname" type={"text"} required name="vorname" />
             </label>
             <label htmlFor="nachname">
               Nachname
-              <input id="nachname" type={"text"} required name="Nachname" />
+              <input id="nachname" type={"text"} required name="nachname" />
             </label>
             <label htmlFor="geburtsdatum">
               Geburtsdatum
-              <input id="geburtsdatum" type={"date"} name="Geburtsdatum" />
+              <input id="geburtsdatum" type={"date"} name="geburtsdatum" />
             </label>
             <label htmlFor="kundenNummer">
               Kunden/BG-Nummer
               <input
                 id="kundenNummer"
                 type={"number"}
-                name="Kunden/BG-Nummer"
+                name="Kunden_BG_Nummer"
               />
             </label>
             <label htmlFor="anschrift">
               Anschrift
-              <input id="anschrift" type={"text"} name="Anschrift" />
+              <input id="anschrift" type={"text"} name="anschrift" />
             </label>
             <label htmlFor="email">
               E-mail-Adresse
-              <input id="email" type={"email"} required name="E-Mail-Adresse" />
+              <input id="email" type={"email"} required name="email" />
             </label>
 
             <div className="optionsContainer">
@@ -59,7 +102,7 @@ const GutscheinFormular = () => {
                 Sind Sie arbeitslos?
                 <select
                   placeholder="Wählen Sie eine Antwort"
-                  name="Sind Sie arbeitslos?"
+                  name="arbeitslos"
                   type={"select"}
                 >
                   <option value={"Ja"}>Ja</option>
@@ -69,7 +112,7 @@ const GutscheinFormular = () => {
 
               <label className="dropDown">
                 Suchen Sie Arbeit?
-                <select name="Suchen Sie Arbeit?" type={"select"}>
+                <select name="jobscuhe" type={"select"}>
                   <option value={"Ja"}>Ja</option>
                   <option value={"Nein"}>Nein</option>
                 </select>
@@ -77,7 +120,7 @@ const GutscheinFormular = () => {
 
               <label className="dropDown">
                 Bekommen Sie ALG I / ALG II?
-                <select name="Bekommen Sie ALG I / ALG II?" type={"select"}>
+                <select name="ALG1" type={"select"}>
                   <option value={"Ja"}>Ja</option>
                   <option value={"Nein"}>Nein</option>
                 </select>
@@ -85,10 +128,7 @@ const GutscheinFormular = () => {
 
               <label className="dropDown">
                 Benötigen Sie Unterstützung bei der Jobsuche?
-                <select
-                  name="Benötigen Sie Unterstützung bei der Jobsuche?"
-                  type={"select"}
-                >
+                <select name="jobsuche" type={"select"}>
                   <option value={"Ja"}>Ja</option>
                   <option value={"Nein"}>Nein</option>
                 </select>
@@ -96,10 +136,7 @@ const GutscheinFormular = () => {
 
               <label className="dropDown">
                 Benötigen Sie Unterstützung bei Behörden?
-                <select
-                  name="Benötigen Sie Unterstützung bei Behörden?"
-                  type={"select"}
-                >
+                <select name="behorden" type={"select"}>
                   <option value={"Ja"}>Ja</option>
                   <option value={"Nein"}>Nein</option>
                 </select>
@@ -107,10 +144,7 @@ const GutscheinFormular = () => {
 
               <label className="dropDown">
                 Benötigen Sie Hilfe bei Bewerbungen?
-                <select
-                  name="Benötigen Sie Hilfe bei Bewerbungen?"
-                  type={"select"}
-                >
+                <select name="bewerbung" type={"select"}>
                   <option value={"Ja"}>Ja</option>
                   <option value={"Nein"}>Nein</option>
                 </select>
@@ -118,7 +152,7 @@ const GutscheinFormular = () => {
 
               <label className="dropDown">
                 Suchen Sie eine Wohnung?
-                <select name="Suchen Sie eine Wohnung?" type={"select"}>
+                <select name="wohnungsuche" type={"select"}>
                   <option value={"Ja"}>Ja</option>
                   <option value={"Nein"}>Nein</option>
                 </select>
@@ -127,10 +161,7 @@ const GutscheinFormular = () => {
               <label className="dropDown">
                 Sie möchten Ihren Beruf wechseln, wissen aber nicht, in welche
                 Richtung Sie gehen sollen?
-                <select
-                  name="Sie möchten Ihren Beruf wechseln, wissen aber nicht, in welche Richtung Sie gehen sollen?"
-                  type={"select"}
-                >
+                <select name="beruf_wechseln" type={"select"}>
                   <option value={"Ja"}>Ja</option>
                   <option value={"Nein"}>Nein</option>
                 </select>
@@ -139,10 +170,7 @@ const GutscheinFormular = () => {
               <label className="dropDown">
                 Möchten Sie an einer Maßnahme teilnehmen, die Ihnen bei Ihren
                 Bedürfnissen hilft?
-                <select
-                  name="Möchten Sie an einer Maßnahme teilnehmen, die Ihnen bei Ihren Bedürfnissen hilft?"
-                  type={"select"}
-                >
+                <select name="massnahme_teilnehmen" type={"select"}>
                   <option value={"Ja"}>Ja</option>
                   <option value={"Nein"}>Nein</option>
                 </select>
@@ -152,7 +180,7 @@ const GutscheinFormular = () => {
             <label className="textarea">
               Welche Maßnahme interessiert Sie? Bitte schreiben Sie diese in das
               nachstehen Feld:
-              <textarea name="Welche Maßnahme interessiert Sie? Bitte schreiben Sie diese in das nachstehen Feld:" />
+              <textarea name="massnahmen_interesse" />
             </label>
 
             <label className="checkBoxContainer">
@@ -160,7 +188,7 @@ const GutscheinFormular = () => {
                 <input
                   className="checkbox"
                   type={"checkbox"}
-                  name="Datenschutzerklärung"
+                  name="datenschutzerklärung"
                   required
                 />
                 <p>

@@ -1,8 +1,6 @@
 import styled from "styled-components";
 import { device } from "../../../public/breakpoints";
 import React, { useState } from "react";
-import axios from "axios";
-import { useForm } from "react-hook-form";
 
 const MapSection = () => {
 
@@ -45,7 +43,6 @@ const MapSection = () => {
 
     // Get the response data from server as JSON.
     const result = await response.json()
-    alert(`This is the submited form data: ${result.data}`)
 
   }
 

@@ -18,9 +18,6 @@ import { useForm as mantineForm } from "@mantine/form";
 // components/ContactForm.js
 
 import React, { useState } from "react";
-import axios from "axios";
-import { useForm } from "react-hook-form";
-import { RepeatOneSharp } from "@mui/icons-material";
 
 const ContactFormDrawer = () => {
   
@@ -30,10 +27,10 @@ const ContactFormDrawer = () => {
     // Get data from form
     const data = {
       kursbezeichnung: event.target.kursbezeichnung.value,
-      vorname: event.targe.vorname.value,
+      vorname: event.target.vorname.value,
       nachname: event.target.nachname.value,
       email: event.target.email.value,
-      telefon: event.target.telefone.value,
+      telefon: event.target.telefon.value,
       geburtsdatum: event.target.geburtsdatum.value,
       anmerkung: event.target.anmerkung.value,
       termsOfService: event.target.termsOfService.value,
@@ -47,26 +44,37 @@ const ContactFormDrawer = () => {
 
     // Form request for sending data to the server
     const options = {
-      method: 'POST',
-      header: {
-        'Content-Type': 'application/json'
+      method: "POST",
+      headers: {
+        'Accept': "application/json, text/plain, */*",
+        "Content-Type": "application/json",
       },
       body: JSONdata,
-    }
+    };
 
     // send the data to api endpoint
-    const response = await fetch(endpoint, options)
+    const response = await fetch(endpoint, options).then(
+      (res) => {
+        if (res.status === 200) {
+          console.log('Response Suceeded');
+        }
+      }
+    ).catch(err => {
+      console.log(err);
+    })
 
     // get data from server
     const result = await response.json();
-    alert(result);
 
   }
   const id = useId();
 
   return (
     <Container>
-      <form style={{ display: "flex", flexDirection: "column", rowGap: 20 }}>
+      <form
+        onSubmit={handleSubmit}
+        style={{ display: "flex", flexDirection: "column", rowGap: 20 }}
+      >
         <TextInput
           name="kursbezeichnung"
           data-autoFocus
@@ -81,12 +89,12 @@ const ContactFormDrawer = () => {
           placeholder="Vorname"
           label="Vorname"
           withAsterisk
-          name="Vorname"
+          name="vorname"
         />
 
         <TextInput
           required
-          name="Nachname"
+          name="nachname"
           placeholder="Nachname"
           label="nachname"
           withAsterisk
@@ -97,7 +105,7 @@ const ContactFormDrawer = () => {
           withAsterisk
           label="email"
           placeholder="Ihre@email.com"
-          name="E-Mail"
+          name="email"
         />
 
         <Input.Wrapper id={id} label="Telefon" required>
