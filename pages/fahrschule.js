@@ -12,6 +12,7 @@ import {
   DeutschSection,
   RelatedCourses,
   UmschulungSection,
+  Header2,
 } from "../src/components/sections/index";
 import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
 import { getPages, getRelatedCourse } from "./api/services/index";
@@ -30,8 +31,7 @@ const Fahrschule = ({ pages, courses }) => {
       <Tooltip />
       <ScrollToTopButton />
       <MobileHeader />
-      <TopHeader />
-      <BottomHeader />
+      <Header2 />
       <TopBanner
         alt={page[12].featuredImage[0].fileName}
         image={page[12].featuredImage[0].url}

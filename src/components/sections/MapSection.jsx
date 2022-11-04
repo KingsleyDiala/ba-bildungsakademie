@@ -1,8 +1,10 @@
 import styled from "styled-components";
 import { device } from "../../../public/breakpoints";
 import React, { useState } from "react";
+import { Thankyou } from "../component";
 
 const MapSection = () => {
+  const [success, setSuccess] = useState(false)
 
   // Handles the submit event on form submit
   const handleSubmit = async (event) => {
@@ -40,12 +42,7 @@ const MapSection = () => {
         }
       }
     );
-
-    // Get the response data from server as JSON.
-    const result = await response.json()
-
   }
-
 
   return (
     <Section>
@@ -105,6 +102,7 @@ const MapSection = () => {
               value={`Einreichen`}
             />
           </form>
+          { success ? <Thankyou /> : null }
         </FormContainer>
       </Container>
     </Section>

@@ -16,6 +16,7 @@ import {
   Testimonial2,
   TopBanner,
   FeaturedCourses,
+  Header2,
 } from "../src/components/sections/index";
 import { getFeaturedCourses, getTestimonials } from "./api/services/index";
 import Meta from "../src/components/seo-Meta/seo-meta";
@@ -34,8 +35,7 @@ const About = ({ testimonies, courses }) => {
       />
       <Tooltip />
       <ScrollToTopButton />
-      <TopHeader />
-      <BottomHeader />
+      <Header2 />
       <MobileHeader />
       <TopBanner
         image={"/about.jpg"}

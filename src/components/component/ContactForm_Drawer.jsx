@@ -63,8 +63,6 @@ const ContactFormDrawer = () => {
       console.log(err);
     })
 
-    // get data from server
-    const result = await response.json();
 
   }
   const id = useId();

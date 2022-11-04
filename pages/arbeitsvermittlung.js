@@ -10,6 +10,7 @@ import {
   MobileHeader,
   ContactSection,
   ArbeitsvermittlungSection,
+  Header2,
 } from "../src/components/sections/index";
 import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
 import Meta from "../src/components/seo-Meta/seo-meta";
@@ -28,8 +29,7 @@ const Arbeitsvermittlung = ({ pages }) => {
       <Tooltip />
       <ScrollToTopButton />
       <MobileHeader />
-      <TopHeader />
-      <BottomHeader />
+      <Header2 />
       <TopBanner
         alt={pages[1].featuredImage[0].fileName}
         image={pages[1].featuredImage[0].url}

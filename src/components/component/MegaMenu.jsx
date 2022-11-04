@@ -5,20 +5,23 @@ import { Divider } from "@mui/material";
 import Link from "next/link";
 import { useRouter } from "next/router";
 
+// Icon
+import ArrowRightAltIcon from "@mui/icons-material/ArrowRightAlt";
+
 const MegaMenu = () => {
   const router = useRouter();
   const currentRoute = router.pathname;
   const path = router.asPath;
 
   return (
-    <Box className="megaMenu">
+    <Box className="noPadding">
       <Container>
         <BoxLeft>
           <TopContainer>
             <Categories>
-              <h6>KATEGORIEN</h6>
+              <h6>DEUTSCH</h6>
 
-              <Link href={"/kategorie/[kategorie]"} as={`/kategorie/deutsch`}>
+              <Link href={"/kurs/[slug]"} as={"/kurs/deutsch-in-der-pflege"}>
                 <a
                   className={
                     currentRoute === "/deutsch"
@@ -26,37 +29,46 @@ const MegaMenu = () => {
                       : "inActive link kurse"
                   }
                 >
-                  Deutsch
+                  Detusch in der Pflege
                 </a>
               </Link>
               <Divider />
-              <Link href={"/kategorie/[kategorie]"} as={`/kategorie/englisch`}>
-                <a>Englisch</a>
+              <Link
+                href={"/kurs/[slug]"}
+                as={`/kurs/deutsch-im-beruf-industrie`}
+              >
+                <a>Deutsch im Beruf Industrie</a>
               </Link>
               <Divider />
-              <Link href={"/kategorie/[kategorie]"} as={`/kategorie/coaching`}>
-                <a>Coaching</a>
+              <Link href={"/kurs/[slug]"} as={`/kurs/deutsch-im-beruf-bau`}>
+                <a>Deutsch im Beruf Bau</a>
+              </Link>
+              <Divider />
+              <Link href={"/kurs/[slug]"} as={`/kurs/vermittlung`}>
+                <a>Jobbezogenes Deutsch</a>
               </Link>
               <Divider />
               <Link
                 href={"/kategorie/[kategorie]"}
-                as={`/kategorie/geschaftlich`}
+                as={`/kategorie/deutsch`}
               >
-                <a>Geschäftlich</a>
-              </Link>
-              <Divider />
-              <Link
-                href={"/kategorie/[kategorie]"}
-                as={`/kategorie/vermittlung`}
-              >
-                <a>Vermittlung</a>
+                <div
+                  style={{
+                    display: "flex",
+                    justifyContent: "space-between",
+                    alignItems: "center",
+                  }}
+                >
+                  <a>Alle Angebote</a>
+                  <ArrowRightAltIcon />
+                </div>
               </Link>
             </Categories>
 
             <Categories>
-              <h6>KATEGORIEN</h6>
+              <h6>ENGLISCH</h6>
 
-              <Link href={"/kategorie/[kategorie]"} as={`/kategorie/coaching`}>
+              <Link href={"/kurs/[slug]"} as={`/kurs/englisch-fur-logistik`}>
                 <a
                   className={
                     path === "/kategorie/coaching"
@@ -64,14 +76,11 @@ const MegaMenu = () => {
                       : "inActive link kurse"
                   }
                 >
-                  Maßnahme
+                  Englisch für Logistik
                 </a>
               </Link>
               <Divider />
-              <Link
-                href={"/kategorie/[kategorie]"}
-                as={`/kategorie/fahrschule`}
-              >
+              <Link href={"/kurs/[slug]"} as={`/kurs/englisch-fur-meetings`}>
                 <a
                   className={
                     path === "/kategorie/fahrschule"
@@ -79,13 +88,25 @@ const MegaMenu = () => {
                       : "inActive link kurse"
                   }
                 >
-                  Fahrschule
+                  Eglisch für Meetings
+                </a>
+              </Link>
+              <Divider />
+              <Link href={"/kurs/[slug]"} as={`/kurs/technisches-englisch`}>
+                <a
+                  className={
+                    path === "/kategorie/weiterbildung"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  Technishes English
                 </a>
               </Link>
               <Divider />
               <Link
-                href={"/kategorie/[kategorie]"}
-                as={`/kategorie/weiterbildung`}
+                href={"/kurs/[slug]"}
+                as={`/kurs/englisch-fur-prasentation`}
               >
                 <a
                   className={
@@ -94,14 +115,11 @@ const MegaMenu = () => {
                       : "inActive link kurse"
                   }
                 >
-                  Weiterbildung
+                  Englisch für Präsentation
                 </a>
               </Link>
               <Divider />
-              <Link
-                href={"/kategorie/[kategorie]"}
-                as={`/kategorie/aktivierungscenter`}
-              >
+              <Link href={"/kategories/[kategorie]"} as={`/kategorie/englisch`}>
                 <a
                   className={
                     path === "/kategorie/aktivierungscenter"
@@ -109,30 +127,17 @@ const MegaMenu = () => {
                       : "inActive link kurse"
                   }
                 >
-                  Aktivierungscenter
+                  <div
+                    style={{
+                      display: "flex",
+                      justifyContent: "space-between",
+                      alignItems: "center",
+                    }}
+                  >
+                    <a>Alle Angebote</a>
+                    <ArrowRightAltIcon />
+                  </div>
                 </a>
-              </Link>
-            </Categories>
-            <Categories>
-              <h6>HIGHLIGHTS</h6>
-              <Link href={"/kurs/[kurs]"} as={`/kurs/bewerbungstraining`}>
-                <a>Bewerbungstraining</a>
-              </Link>
-              <Divider />
-              <Link href={"/kurs/[kurs]"} as={`/kurs/motivations-coaching`}>
-                <a>Motivationscoaching</a>
-              </Link>
-              <Divider />
-              <Link href={"/weiterbildung"}>
-                <a>Weiterbildung</a>
-              </Link>
-              <Divider />
-              <Link href={"/umschulung"}>
-                <a>Umschulung</a>
-              </Link>
-              <Divider />
-              <Link href={"/bildungsgutschein"}>
-                <a>Bildungsgutschein</a>
               </Link>
             </Categories>
           </TopContainer>
@@ -167,14 +172,12 @@ export default MegaMenu;
 
 // =================== STYLED COMPONENTS =====================
 const Box = styled.div`
-  width: 850px;
+  width: 730px;
   height: fit-content;
-  padding-top: 20px;
   border-radius: 15px;
-  position: absolute;
-  animation: swipeInRight 0.3s;
-  top: 1rem;
-  right: -400px;
+  position: relative;
+  cursor: default;
+  /* animation: swipeInRight 0.3s; */
 
   @keyframes swipeInRight {
     from {
@@ -237,7 +240,7 @@ const TopContainer = styled.div`
   }
 `;
 const Categories = styled.div`
-  width: 150px;
+  width: 250px;
   display: flex;
   flex-direction: column;
   justify-content: center;
