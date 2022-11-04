@@ -1,7 +1,6 @@
 import styled from "styled-components";
 import { device } from "../../../public/breakpoints";
 import React, { useState } from "react";
-import { Thankyou } from "../component";
 
 const MapSection = () => {
   const [success, setSuccess] = useState(false)
@@ -102,7 +101,6 @@ const MapSection = () => {
               value={`Einreichen`}
             />
           </form>
-          { success ? <Thankyou /> : null }
         </FormContainer>
       </Container>
     </Section>

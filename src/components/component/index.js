@@ -18,7 +18,6 @@ export { default as MobileDrawer } from './MobileDrawer';
 export { default as BigCourseCard } from './BigCourseCard';
 export { default as EventCard } from './EventCard';
 export { default as MegaMenuLarge } from './MegaMenuLarge';
-export { default as ThankYou } from './Thankyou';
 export { default as WeiterbildungenMenu } from "./WeiterbildungenMenu";
 export { default as VermittlungenMenu } from "./VermittlungenMenu";
 export { default as UmschulungenMenu } from "./UmschulungenMenu";
