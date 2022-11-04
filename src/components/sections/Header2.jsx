@@ -21,6 +21,9 @@ import {
   UilEnvelope,
 } from "@iconscout/react-unicons";
 
+// Icon
+import ArrowRightAltIcon from "@mui/icons-material/ArrowRightAlt";
+
 // Maintne packages
 import { Transition, Paper, Button } from "@mantine/core";
 import { useClickOutside } from "@mantine/hooks";
@@ -144,21 +147,6 @@ const BottomHeader = () => {
                         <div className="category">
                           <ul className="categoryUl">
                             <li>
-                              <Link href={'/kurse'}>
-                                <div
-                                  style={{
-                                    width: "100%",
-                                    display: "flex",
-                                    alignItems: "center",
-                                    justifyContent: "space-between",
-                                  }}
-                                >
-                                  Alle Agebote <ChevronRightIcon />
-                                </div>
-                              </Link>
-                            </li>
-                            <Divider orientation="horizontal" flexItem />
-                            <li>
                               <Sprachen />
                             </li>
                             <Divider orientation="horizontal" flexItem />
@@ -188,6 +176,21 @@ const BottomHeader = () => {
                             <Divider />
                             <li>
                               <Existenzgrundung />
+                            </li>
+                            <Divider />
+                            <li>
+                              <Link href={"/kurse"}>
+                                <div
+                                  style={{
+                                    width: "100%",
+                                    display: "flex",
+                                    alignItems: "center",
+                                    justifyContent: "space-between",
+                                  }}
+                                >
+                                  Alle Agebote <ChevronRightIcon />
+                                </div>
+                              </Link>
                             </li>
                           </ul>
                         </div>
