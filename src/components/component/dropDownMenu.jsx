@@ -5,8 +5,9 @@ import { Divider } from "@mui/material";
 import Link from "next/link";
 import { useRouter } from "next/router";
 
+const router = useRouter();
+
 const dropDownMenu = () => {
-  const router = useRouter();
   const currentRoute = router.pathname;
   const path = router.asPath;
 

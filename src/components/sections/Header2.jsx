@@ -568,9 +568,9 @@ const NavContainer = styled.nav`
     }
   }
   & .active {
-    color: ${({ theme }) => theme.color.accent1};
+    color: ${({ theme }) => theme.color.secondary2};
     &:hover {
-      color: ${({ theme }) => theme.color.accent1};
+      color: ${({ theme }) => theme.color.secondary2};
     }
   }
 
