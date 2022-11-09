@@ -9,6 +9,7 @@ import {
   MiddleFooter,
   BottomFooter,
   FAQSection,
+  Header2,
 } from "../src/components/sections/index";
 import { getFaqs } from "./api/services/index";
 import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
@@ -24,8 +25,7 @@ const Faq = ({ faqs }) => {
       />
       <Tooltip />
       <ScrollToTopButton />
-      <TopHeader />
-      <BottomHeader />
+      <Header2 />
       <MobileHeader />
       <TopBanner
         text={"FAQs"}

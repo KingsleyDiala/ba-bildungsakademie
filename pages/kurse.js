@@ -9,6 +9,7 @@ import {
   CourseCatalogue,
   BottomFooter,
   MobileHeader,
+  Header2,
 } from "../src/components/sections/index";
 import { getCourses } from "./api/services/index";
 import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
@@ -24,8 +25,7 @@ const Courses = ({ courses }) => {
       />
       <Tooltip />
       <ScrollToTopButton />
-      <TopHeader />
-      <BottomHeader />
+      <Header2 />
       <MobileHeader />
       <TopBanner
         image={"/courses.jpg"}

@@ -1,6 +1,5 @@
-
 import styled from "styled-components";
-import { device } from "../../../public/breakpoints";
+import { Thankyou } from "./index";
 import {
   Textarea,
   Input,
@@ -20,7 +19,8 @@ import { useForm as mantineForm } from "@mantine/form";
 import React, { useState } from "react";
 
 const ContactFormDrawer = () => {
-  
+  const [success, setSuccess] = useState(false);
+
   const handleSubmit = async (event) => {
     event.preventDefault();
 
@@ -40,37 +40,43 @@ const ContactFormDrawer = () => {
     const JSONdata = JSON.stringify(data);
 
     // get endpoint
-    const endpoint = '/api/form'
+    const endpoint = "/api/form";
 
     // Form request for sending data to the server
     const options = {
       method: "POST",
       headers: {
-        'Accept': "application/json, text/plain, */*",
+        Accept: "application/json, text/plain, */*",
         "Content-Type": "application/json",
       },
       body: JSONdata,
     };
 
     // send the data to api endpoint
-    const response = await fetch(endpoint, options).then(
-      (res) => {
+    const response = await fetch(endpoint, options)
+      .then((res) => {
         if (res.status === 200) {
-          console.log('Response Suceeded');
+          event.target.kursbezeichnung.value = '';
+          event.target.vorname.value = "";
+          event.target.nachname.value = "";
+          event.target.email.value = "";
+          event.target.telefon.value = "";
+          event.target.geburtsdatum.value = "";
+          event.target.anmerkung.value = "";
+          event.target.termsOfService.value = "";
+          setSuccess(true);
+          console.log("Response Suceeded");
         }
-      }
-    ).catch(err => {
-      console.log(err);
-    })
-
-    // get data from server
-    const result = await response.json();
-
-  }
+      })
+      .catch((err) => {
+        console.log(err);
+      });
+  };
   const id = useId();
 
   return (
     <Container>
+      { success ? <Thankyou /> : null }
       <form
         onSubmit={handleSubmit}
         style={{ display: "flex", flexDirection: "column", rowGap: 20 }}

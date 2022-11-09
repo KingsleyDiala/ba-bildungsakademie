@@ -10,6 +10,7 @@ import {
   MobileHeader,
   CourseContentSection,
   RelatedCourses,
+  Header2,
 } from "../../../src/components/sections/index";
 import { gql, GraphQLClient } from "graphql-request";
 import { getCourses } from "../../api/services/index";
@@ -40,8 +41,7 @@ const Course = ({ courseDetails, courses }) => {
       />
       <Tooltip />
       <ScrollToTopButton />
-      <TopHeader />
-      <BottomHeader />
+      <Header2 />
       <MobileHeader />
       <TopBanner
         alt={course.featuredImage.fileName}

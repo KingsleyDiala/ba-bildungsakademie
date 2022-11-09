@@ -1,13 +1,17 @@
 import styled from "styled-components";
 import { device } from "../../../public/breakpoints";
 import React, { useState } from "react";
+import { Thankyou } from "../component";
+
 
 const MapSection = () => {
+  const [success, setSuccess] = useState(false)
 
   // Handles the submit event on form submit
   const handleSubmit = async (event) => {
     // Prevent window from reloading
     event.preventDefault();
+
 
     // Get data from from.
     const data = {
@@ -37,15 +41,15 @@ const MapSection = () => {
       (res) => {
         if (res.status === 200) {
           console.log('Response Succeeded!');
+          event.target.name.value = ''
+          event.target.email.value = ''
+          event.target.subject.value = ''
+          event.target.message.value = ''
+          setSuccess(true)
         }
       }
     );
-
-    // Get the response data from server as JSON.
-    const result = await response.json()
-
   }
-
 
   return (
     <Section>
@@ -70,42 +74,24 @@ const MapSection = () => {
           <form onSubmit={handleSubmit}>
             <label>
               Ihr Name <br />
-              <input
-                id="name"
-                type={"text"}
-                name="name"
-                required
-              />
+              <input id="name" type={"text"} name="name" required />
             </label>
             <label>
               Ihre Email <br />
-              <input
-                id="email"
-                type={"email"}
-                name="email"
-                required
-              />
+              <input id="email" type={"email"} name="email" required />
             </label>
             <label>
               Betreff <br />
-              <input
-                id="subject"
-                type={"text"}
-                name="subject"
-                required
-              />
+              <input id="subject" type={"text"} name="subject" required />
             </label>
             <label>
               Ihre Nachricht <br />
               <textarea name="message" required id="message" />
             </label>
-            <input
-              className="submit"
-              type={"submit"}
-              value={`Einreichen`}
-            />
+            <input className="submit" type={"submit"} value={`Einreichen`} />
           </form>
         </FormContainer>
+        { success ? <Thankyou /> : null } 
       </Container>
     </Section>
   );

@@ -1,3 +1,4 @@
+import { Thankyou } from '../../src/components/component';
 
 export default function (req, res) {
   let nodemailer = require('nodemailer');
@@ -35,5 +36,5 @@ export default function (req, res) {
       console.log(info);
     }
   })
-  res.status(200);
+  res.status(200).send(<Thankyou />);
 }

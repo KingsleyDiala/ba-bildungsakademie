@@ -10,6 +10,7 @@ import {
   CourseCatalogue,
   BottomFooter,
   MobileHeader,
+  Header2,
 } from "../../../src/components/sections/index";
 import { getCategory, getCategories } from "../../api/services/index";
 import {
@@ -21,8 +22,6 @@ import Meta from "../../../src/components/seo-Meta/seo-meta";
 const Kategorie = ({ categories }) => {
   const category = categories[0];
   const courses = categories[0].courses;
-  
-
 
   return (
     <>
@@ -33,8 +32,7 @@ const Kategorie = ({ categories }) => {
       />
       <Tooltip />
       <ScrollToTopButton />
-      <TopHeader />
-      <BottomHeader />
+      <Header2 />
       <MobileHeader />
       <TopBanner
         image={category.featuredImage.url}

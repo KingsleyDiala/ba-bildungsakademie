@@ -10,13 +10,13 @@ import {
   MobileHeader,
   ContactSection,
   UmschulungSection,
+  Header2,
 } from "../src/components/sections/index";
 import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
 import Meta from "../src/components/seo-Meta/seo-meta";
 import { getPages } from "./api/services/index";
 
 const BegleitungUndCoaching = ({ pages }) => {
-
   return (
     <>
       <Meta
@@ -27,8 +27,7 @@ const BegleitungUndCoaching = ({ pages }) => {
       <Tooltip />
       <ScrollToTopButton />
       <MobileHeader />
-      <TopHeader />
-      <BottomHeader />
+      <Header2 />
       <TopBanner
         alt={pages[10].featuredImage[0].fileName}
         image={pages[10].featuredImage[0].url}

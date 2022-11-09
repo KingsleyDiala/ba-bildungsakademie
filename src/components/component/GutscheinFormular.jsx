@@ -1,10 +1,11 @@
-import React from "react";
 import { device } from "../../../public/breakpoints";
 import styled from "styled-components";
 import Link from "next/link";
-
+import { Thankyou } from "../component/index";
+import { useState } from "react";
 
 const GutscheinFormular = () => {
+  const [success, setSuccess] = useState(false);
 
   const handleSubmit = async (event) => {
     event.preventDefault();
@@ -15,6 +16,7 @@ const GutscheinFormular = () => {
       geburtsdatum: event.target.geburtsdatum.value,
       Kunden_BG_Nummer: event.target.Kunden_BG_Nummer.value,
       anschrift: event.target.anschrift.value,
+      email: event.target.email.value,
       arbeitslos: event.target.arbeitslos.value,
       jobscuhe: event.target.jobscuhe.value,
       ALG1: event.target.ALG1.value,
@@ -30,26 +32,46 @@ const GutscheinFormular = () => {
 
     let JSONdata = JSON.stringify(data);
 
-    const endpoint = '/api/gutscheinFormular';
+    const endpoint = "/api/gutscheinFormular";
     const options = {
       method: "POST",
       headers: {
-        'Accept': "application/json, text/plain, */*",
+        Accept: "application/json, text/plain, */*",
         "Content-Type": "application/json",
       },
       body: JSONdata,
     };
 
-    const response = await fetch(endpoint, options).then((res) => {
-      if (res.status === 200) console.log('Response Succeeded!');
-    }).catch((err)  => console.log(err))
-
-    const result = await response.json();
-
-  }
+    const response = await fetch(endpoint, options)
+      .then((res) => {
+        if (res.status === 200) {
+          event.target.vorname.value = "";
+          event.target.nachname.value = "";
+          event.target.geburtsdatum.value = "";
+          event.target.Kunden_BG_Nummer.value = "";
+          event.target.anschrift.value = "";
+          event.target.email.value = "";
+          event.target.arbeitslos.value = "";
+          event.target.jobscuhe.value = "";
+          event.target.ALG1.value = "";
+          event.target.jobsuche.value = "";
+          event.target.behorden.value = "";
+          event.target.bewerbung.value = "";
+          event.target.wohnungsuche.value = "";
+          event.target.beruf_wechseln.value = "";
+          event.target.massnahme_teilnehmen.value = "";
+          event.target.massnahmen_interesse.value = "";
+          event.target.datenschutzerklärung.value = "";
+          setSuccess(true);
+          console.log("Response Succeeded!");
+        }
+      })
+      .catch((err) => console.log(err));
+  };
   return (
     <Section>
       <Container>
+        {success ? <Thankyou /> : null}
         <TextContainer>
           <p>
             Mit diesem Formular erfahren Sie, ob Sie einen Aktivierungs- und

@@ -38,5 +38,5 @@ export default function (req, res) {
       console.log(info);
     }
   });
-  res.status(200);
+  res.status(200).send();
 };

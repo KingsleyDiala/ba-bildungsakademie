@@ -1,0 +1,8 @@
+export { default as Sprachen } from './Sprachen'
+export { default as Umschulungen } from './Umschulungen'
+export { default as Fahrschule } from './Fahrschule'
+export { default as Vermittlungen } from './Vermittlungen'
+export { default as Weiterbildungen } from './Weiterbildungen'
+export { default as Aktivierungscenter } from './Aktivierungscenter'
+export { default as Coaching } from './Coaching'
+export { default as Existenzgrundung } from './Existenzgrundung'
