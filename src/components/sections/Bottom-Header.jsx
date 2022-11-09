@@ -1,16 +1,13 @@
 import Image from "next/image";
 import Link from "next/link";
-import React, { useState } from "react";
+import React from "react";
 import styled from "styled-components";
+import logo from "../../../public/assets/logo.png";
 import { device } from "../../../public/breakpoints";
 import { useRouter } from "next/router";
-import ChevronRightIcon from "@mui/icons-material/ChevronRight";
+import { MegaMenuLarge } from "../component/index";
 import { UilAngleDown } from "@iconscout/react-unicons";
 import { Divider } from "@mui/material";
-
-// Maintne packages
-import { Transition, Paper, Button } from "@mantine/core";
-import { useClickOutside } from "@mantine/hooks";
 
 // Drop down menu children with links
 const more = [
@@ -22,21 +19,10 @@ const more = [
 
 // ================= FUNCTIONAL COMPONENT ==============
 
-// Matine
-const scaleY = {
-  in: { opacity: 1, transform: "scaleY(1)" },
-  out: { opacity: 0, transform: "scaleY(0)" },
-  common: { transformOrigin: "top" },
-  transitionProperty: "transform, opacity",
-};
-
 const BottomHeader = () => {
   const router = useRouter();
   const currentRoute = router.pathname;
   const path = router.asPath;
-
-  const [opened, setOpened] = useState(false);
-  const clickOutsideRef = useClickOutside(() => setOpened(false));
 
   return (
     <Header>
@@ -84,114 +70,26 @@ const BottomHeader = () => {
               </Link>
             </li>
 
-            {/* =============== DROPDOWN ================ */}
-
             <li>
-              <div
-                style={{
-                  maxWidth: 300,
-                  position: "relative",
-                  display: "flex",
-                  justifyContent: "center",
-                  margin: "auto",
-                  borderRadius: 10,
-                }}
-              >
-                <div
-                  style={{ cursor: "pointer" }}
-                  onClick={() => setOpened(true)}
-                >
-                  BILDUNGSANGEBOTE
+              <>
+                <Link href={"/kurse"}>
+                  <a
+                    className={
+                      path === "/kurs/motivations-coaching"
+                        ? "active link kurse"
+                        : "inActive link kurse"
+                    }
+                  >
+                    <span>ANGEBOTE{<UilAngleDown className="icon" />}</span>
+                  </a>
+                </Link>
+                <div className="megaMenu">
+                  <MegaMenuLarge />
                 </div>
-                <Transition
-                  mounted={opened}
-                  transition={scaleY}
-                  duration={200}
-                  timingFunction="ease"
-                >
-                  {(styles) => (
-                    <Paper
-                      shadow="md"
-                      style={{
-                        ...styles,
-                        position: "absolute",
-                        top: 40,
-                        left: -50,
-                        right: 0,
-                        width: 250,
-                        borderRadius: 10,
-                      }}
-                      ref={clickOutsideRef}
-                    >
-                      <div className="category">
-                        <ul className="categoryUl">
-                          <li>
-                            <p>Sprachen</p>
-                            <ChevronRightIcon />
-                            {/* <p style={{ fontSize: "11px" }}>
-                              Für Arbeitssuchende & berufstätigen
-                            </p> */}
-                          </li>
-                          <Divider orientation="horizontal" flexItem />
-                          <li>
-                            <p>Weiterbildungen</p>
-                            <ChevronRightIcon />
-                            {/* <p style={{ fontSize: "11px" }}>
-                              Geförderte Weiterbildungen für Arbeitslose.
-                            </p> */}
-                          </li>
-                          <Divider />
-                          <li>
-                            <p>Vermittlungen</p>
-                            <ChevronRightIcon />
-                          </li>
-                          <Divider />
-                          <li>
-                            <p>Aktivierungscenter</p>
-                            <ChevronRightIcon />
-                          </li>
-                          <Divider />
-                          <li>
-                            <p>Fahrschule</p>
-                            <ChevronRightIcon />
-                            {/* <p style={{ fontSize: "11px" }}>
-                              Führerschein für alle Klassen
-                            </p> */}
-                          </li>
-                          <Divider />
-                          <li>
-                            <p>Umschulungen</p>
-                            <ChevronRightIcon />
-                            {/* <p style={{ fontSize: "11px" }}>
-                              Einen neuen Berufsabschluss erwerben.
-                            </p> */}
-                          </li>
-                          <Divider />
-                          <li>
-                            <p>Coaching</p>
-                            <ChevronRightIcon />
-                            {/* <p style={{ fontSize: "11px" }}>
-                              Potenziale erkennen und entfalten.
-                            </p> */}
-                          </li>
-                          <Divider />
-                          <li>
-                            <p>Existenzgründung</p>
-                            <ChevronRightIcon />
-                            {/* <p style={{ fontSize: "11px" }}>
-                              Potenziale erkennen und entfalten.
-                            </p> */}
-                          </li>
-                        </ul>
-                      </div>
-                    </Paper>
-                  )}
-                </Transition>
-              </div>
+              </>
             </li>
 
-            {/* ==================== END ================= */}
-            {/* <li>
+            <li>
               <Link href={"/beratung"}>
                 <a
                   className={
@@ -203,7 +101,7 @@ const BottomHeader = () => {
                   BERATUNG
                 </a>
               </Link>
-            </li> */}
+            </li>
 
             <li className="linkHover">
               <a
@@ -390,33 +288,6 @@ const Container = styled.section`
   display: flex;
   align-items: center;
   justify-content: space-between;
-  & .category {
-    padding: 10px 20px;
-    background-color: ${({ theme }) => theme.color.accent2};
-    border-radius: 10px;
-  }
-  & .categoryUl {
-    padding: 0;
-    justify-content: start;
-    display: block;
-    & li {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      cursor: pointer;
-      margin: 10px 0;
-      &:hover {
-        transform: none;
-        border: none;
-        padding: 0;
-        padding-left: 5px;
-        color: ${({ theme }) => theme.color.lightBlue};
-      }
-      &:active {
-        transform: scale(0.9);
-      }
-    }
-  }
   @media screen and (max-width: 1261px) {
     width: 90%;
   }

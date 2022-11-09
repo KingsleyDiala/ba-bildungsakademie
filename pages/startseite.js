@@ -16,8 +16,7 @@ import {
   BottomFooter,
   MobileHeader,
   HeroMobile,
-  Events,
-  Header2,
+  Events
 } from "../src/components/sections/index";
 import {
   getCourses,
@@ -40,7 +39,6 @@ const Home = ({ courses, testimonies, featuredCourses, events }) => {
       />
       <Tooltip />
       <ScrollToTopButton />
-      <Header2 />
       <MobileHeader />
       <HeroMobile />
       <BigHero />

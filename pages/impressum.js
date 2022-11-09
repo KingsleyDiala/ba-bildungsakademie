@@ -8,7 +8,6 @@ import {
   BottomFooter,
   MobileHeader,
   ImpressumSection,
-  Header2,
 } from "../src/components/sections/index";
 import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
 import Meta from "../src/components/seo-Meta/seo-meta";
@@ -24,7 +23,8 @@ const Impressum = () => {
       <MobileHeader />
       <Tooltip />
       <ScrollToTopButton />
-      <Header2 />
+      <TopHeader />
+      <BottomHeader />
       <TopBanner
         alt={"picture of a contact icons"}
         text={"Impressum"}

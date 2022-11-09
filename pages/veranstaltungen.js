@@ -9,7 +9,6 @@ import {
   MiddleFooter,
   BottomFooter,
   Events,
-  Header2,
 } from "../src/components/sections/index";
 import { getEvents } from "./api/services/index";
 import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
@@ -25,7 +24,8 @@ const Veranstaltungen = ({ events }) => {
       />
       <Tooltip />
       <ScrollToTopButton />
-      <Header2 />
+      <TopHeader />
+      <BottomHeader />
       <MobileHeader />
       <TopBanner
         text={"Veranstaltungen"}

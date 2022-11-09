@@ -3,7 +3,6 @@ import { device } from "../../../public/breakpoints";
 import React, { useState } from "react";
 
 const MapSection = () => {
-  const [success, setSuccess] = useState(false)
 
   // Handles the submit event on form submit
   const handleSubmit = async (event) => {
@@ -41,7 +40,12 @@ const MapSection = () => {
         }
       }
     );
+
+    // Get the response data from server as JSON.
+    const result = await response.json()
+
   }
+
 
   return (
     <Section>

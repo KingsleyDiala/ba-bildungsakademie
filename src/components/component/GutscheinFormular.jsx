@@ -44,6 +44,7 @@ const GutscheinFormular = () => {
       if (res.status === 200) console.log('Response Succeeded!');
     }).catch((err)  => console.log(err))
 
+    const result = await response.json();
 
   }
   return (

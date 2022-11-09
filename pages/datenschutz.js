@@ -8,7 +8,6 @@ import {
   MiddleFooter,
   BottomFooter,
   DatenschutzSection,
-  Header2,
 } from "../src/components/sections/index";
 import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
 import Meta from "../src/components/seo-Meta/seo-meta";
@@ -27,7 +26,8 @@ const PrivacyPolicy = ({ page }) => {
       <MobileHeader />
       <Tooltip />
       <ScrollToTopButton />
-      <Header2 />
+      <TopHeader />
+      <BottomHeader />
       <TopBanner
         alt={content.featuredImage[0].fileName}
         image={content.featuredImage[0].url}

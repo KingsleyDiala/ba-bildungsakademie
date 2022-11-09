@@ -8,7 +8,6 @@ import {
   MobileHeader,
   FeedbackHero,
   FeedbackSection,
-  Header2,
 } from "../src/components/sections/index";
 import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
 
@@ -18,7 +17,8 @@ const PrivacySettings = () => {
       <MobileHeader />
       <Tooltip />
       <ScrollToTopButton />
-      <Header2 />
+      <TopHeader />
+      <BottomHeader />
       <FeedbackHero />
       <FeedbackSection />
       <TopFooter />

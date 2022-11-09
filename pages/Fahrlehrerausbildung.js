@@ -10,7 +10,6 @@ import {
   MobileHeader,
   ContactSection,
   FahrlehrerAusbildungSection,
-  Header2,
 } from "../src/components/sections/index";
 import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
 import { getPages } from "./api/services/index";
@@ -27,7 +26,8 @@ export default function Fahrlehrerausbildung({ pages }) {
       <Tooltip />
       <ScrollToTopButton />
       <MobileHeader />
-      <Header2 />
+      <TopHeader />
+      <BottomHeader />
       <TopBanner
         alt={pages[3].featuredImage[0].fileName}
         image={pages[3].featuredImage[0].url}
@@ -41,7 +41,10 @@ export default function Fahrlehrerausbildung({ pages }) {
       <BottomFooter />
     </>
   );
-}
+};
+
+
+
 
 // Fetch pages data
 export const getStaticProps = async () => {

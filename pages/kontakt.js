@@ -10,7 +10,6 @@ import {
   ContactSection,
   MobileHeader,
   MapSection,
-  Header2,
 } from "../src/components/sections/index";
 import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
 import Meta from "../src/components/seo-Meta/seo-meta";
@@ -28,7 +27,8 @@ const Contact = () => {
       />
       <Tooltip />
       <ScrollToTopButton />
-      <Header2 />
+      <TopHeader />
+      <BottomHeader />
       <MobileHeader />
       <TopBanner
         image={"/call-center.jpg"}

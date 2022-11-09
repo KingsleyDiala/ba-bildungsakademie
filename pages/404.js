@@ -7,7 +7,6 @@ import {
   BottomFooter,
   FourSection,
   MobileHeader,
-  Header2,
 } from "../src/components/sections/index";
 
 const Four = () => {

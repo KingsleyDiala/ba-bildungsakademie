@@ -10,7 +10,6 @@ import {
   MobileHeader,
   ContactSection,
   WeiterbildungSection,
-  Header2,
 } from "../src/components/sections/index";
 import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
 import { getPages } from "./api/services/index";
@@ -27,7 +26,8 @@ const Weiterbildung = ({ pages }) => {
       <Tooltip />
       <ScrollToTopButton />
       <MobileHeader />
-      <Header2 />
+      <TopHeader />
+      <BottomHeader />
       <TopBanner
         alt={pages[6].featuredImage[0].fileName}
         image={pages[6].featuredImage[0].url}

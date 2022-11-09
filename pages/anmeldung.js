@@ -8,7 +8,6 @@ import {
   BottomFooter,
   MobileHeader,
   TopBanner,
-  Header2,
 } from "../src/components/sections/index";
 import {
   Tooltip,
@@ -28,7 +27,8 @@ const Anmeldung = () => {
       <Tooltip />
       <ScrollToTopButton />
       <MobileHeader />
-      <Header2 />
+      <TopHeader />
+      <BottomHeader />
       <TopBanner
         alt={"man registering for a seminar course"}
         image={"/assets/registration.jpg"}

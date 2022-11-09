@@ -10,7 +10,6 @@ import {
   MobileHeader,
   ContactSection,
   ConsultationSection,
-  Header2,
 } from "../src/components/sections/index";
 import { Tooltip, ScrollToTopButton } from "../src/components/component/index";
 import Meta from "../src/components/seo-Meta/seo-meta";
@@ -28,7 +27,8 @@ const Consultation = ({ pages }) => {
       <Tooltip />
       <ScrollToTopButton />
       <MobileHeader />
-      <Header2 />
+      <TopHeader />
+      <BottomHeader />
       <TopBanner
         alt={pages[0].featuredImage[0].fileName}
         image={pages[0].featuredImage[0].url}

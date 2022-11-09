@@ -31,8 +31,8 @@ const BigHero = () => {
 
   return (
     <Section>
-      {/* <UpHeader />
-      <BottomHeader /> */}
+      <UpHeader />
+      <BottomHeader />
       {/* {scroll.y > 140 ? <UpHeader /> : null}
       {scroll.y > 140 ? <BottomHeader /> : null} */}
 
@@ -485,7 +485,6 @@ export default BigHero;
 // ==================== STYLED COMPONENTS =====================
 
 const Section = styled.section`
-  top: 100px;
   overflow: hidden;
   width: 100%;
   height: 1000px;
