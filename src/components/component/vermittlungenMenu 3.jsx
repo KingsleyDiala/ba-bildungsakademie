@@ -1,0 +1,274 @@
+import React from "react";
+import styled from "styled-components";
+import Image from "next/image";
+import { Divider } from "@mui/material";
+import Link from "next/link";
+import { useRouter } from "next/router";
+
+// Icon
+import ArrowRightAltIcon from "@mui/icons-material/ArrowRightAlt";
+
+const VermittlungenMenu = () => {
+  const router = useRouter();
+  const currentRoute = router.pathname;
+  const path = router.asPath;
+
+  return (
+    <Box className="noPadding">
+      <Container>
+        <BoxLeft>
+          <TopContainer>
+            <Categories>
+              <h6>DEUTSCH</h6>
+
+              <Link href={"/kategorie/[kategorie]"} as={`/kategorie/deutsch`}>
+                <a
+                  className={
+                    currentRoute === "/deutsch"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  Detusch in der Pflege
+                </a>
+              </Link>
+              <Divider />
+              <Link href={"/kategorie/[kategorie]"} as={`/kategorie/englisch`}>
+                <a>Deutsch im Beruf Industrie</a>
+              </Link>
+              <Divider />
+              <Link href={"/kategorie/[kategorie]"} as={`/kategorie/coaching`}>
+                <a>Deutsch im Beruf Bau</a>
+              </Link>
+              <Divider />
+              <Link
+                href={"/kategorie/[kategorie]"}
+                as={`/kategorie/vermittlung`}
+              >
+                <a>Jobbezogenes Deutsch</a>
+              </Link>
+              <Divider />
+              <Link
+                href={"/kategorie/[kategorie]"}
+                as={`/kategorie/geschaftlich`}
+              >
+                <div
+                  style={{
+                    display: "flex",
+                    justifyContent: "space-between",
+                    alignItems: "center",
+                  }}
+                >
+                  <a>Alle Angebote</a>
+                  <ArrowRightAltIcon />
+                </div>
+              </Link>
+            </Categories>
+
+            <Categories>
+              <h6>ENGLISCH</h6>
+
+              <Link href={"/kategorie/[kategorie]"} as={`/kategorie/coaching`}>
+                <a
+                  className={
+                    path === "/kategorie/coaching"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  Englisch für Logistik
+                </a>
+              </Link>
+              <Divider />
+              <Link
+                href={"/kategorie/[kategorie]"}
+                as={`/kategorie/fahrschule`}
+              >
+                <a
+                  className={
+                    path === "/kategorie/fahrschule"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  Eglisch für Meetings
+                </a>
+              </Link>
+              <Divider />
+              <Link
+                href={"/kategorie/[kategorie]"}
+                as={`/kategorie/weiterbildung`}
+              >
+                <a
+                  className={
+                    path === "/kategorie/weiterbildung"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  Technishes English
+                </a>
+              </Link>
+              <Divider />
+              <Link
+                href={"/kategorie/[kategorie]"}
+                as={`/kategorie/weiterbildung`}
+              >
+                <a
+                  className={
+                    path === "/kategorie/weiterbildung"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  Englisch für Präsentation
+                </a>
+              </Link>
+              <Divider />
+              <Link
+                href={"/kategorie/[kategorie]"}
+                as={`/kategorie/aktivierungscenter`}
+              >
+                <a
+                  className={
+                    path === "/kategorie/aktivierungscenter"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  <div
+                    style={{
+                      display: "flex",
+                      justifyContent: "space-between",
+                      alignItems: "center",
+                    }}
+                  >
+                    <a>Alle Angebote</a>
+                    <ArrowRightAltIcon />
+                  </div>
+                </a>
+              </Link>
+            </Categories>
+          </TopContainer>
+          <BottomContainer>
+            <Image
+              alt="A photo of a smiling business woman making a phone call"
+              placeholder="blur"
+              blurDataURL="/assets/VermittlungenMenu2.jpg"
+              objectFit="cover"
+              layout="fill"
+              src={"/assets/VermittlungenMenu2.jpg"}
+            />
+          </BottomContainer>
+        </BoxLeft>
+        <BoxRight>
+          <div className="overlay"></div>
+          <Image
+            alt="smiling business woman"
+            objectFit="cover"
+            placeholder="blur"
+            blurDataURL={"/assets/VermittlungenMenu1.jpg"}
+            layout="fill"
+            src={"/assets/VermittlungenMenu1.jpg"}
+          />
+        </BoxRight>
+      </Container>
+    </Box>
+  );
+};
+
+export default VermittlungenMenu;
+
+// =================== STYLED COMPONENTS =====================
+const Box = styled.div`
+  width: 730px;
+  height: fit-content;
+  border-radius: 15px;
+  position: relative;
+  cursor: default;
+  /* animation: swipeInRight 0.3s; */
+
+  @keyframes swipeInRight {
+    from {
+      right: -500px;
+      opacity: 0;
+    }
+    to {
+      right: -400px;
+      opacity: 1;
+    }
+  }
+`;
+const Container = styled.div`
+  z-index: 10;
+  width: 100%;
+  height: fit-content;
+  padding: 30px;
+  position: relative;
+  display: flex;
+  column-gap: 2rem;
+  justify-content: center;
+  align-items: center;
+  background-color: ${({ theme }) => theme.color.accent2};
+  border-radius: 15px;
+`;
+const BoxLeft = styled.div`
+  width: 65%;
+  height: 100%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  row-gap: 2rem;
+`;
+const BoxRight = styled.div`
+  width: 32%;
+  height: 420px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+`;
+const TopContainer = styled.div`
+  display: flex;
+  column-gap: 1rem;
+  justify-content: space-between;
+  align-items: flex-start;
+  position: relative;
+  & h6 {
+    margin: 0 0 10px 0;
+  }
+  & a {
+    transition: all 0.4s ease;
+  }
+  & a:hover {
+    cursor: pointer;
+    padding-left: 10px;
+    color: ${({ theme }) => theme.color.lightBlue};
+    &:active {
+      transform: scale(0.8);
+    }
+  }
+`;
+const Categories = styled.div`
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  row-gap: 10px;
+`;
+const SubCategories = styled.div`
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  row-gap: 10px;
+  & p {
+    font-weight: 600;
+    margin-left: 0;
+  }
+`;
+const BottomContainer = styled.div`
+  position: relative;
+  width: 100%;
+  height: 140px;
+  overflow: hidden;
+  border-radius: 15px;
+`;
