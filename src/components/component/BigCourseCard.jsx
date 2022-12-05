@@ -8,12 +8,13 @@ import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
 import Link from "next/link";
 import CategoryIcon from "@mui/icons-material/Category";
 
+const StyledRating = styled(Rating)({
+  "& .MuiRating-iconFilled": {
+    color: "#9093a0",
+  },
+});
+
 const BigCourseCard = ({ index, course }) => {
-  const StyledRating = styled(Rating)({
-    "& .MuiRating-iconFilled": {
-      color: "#9093a0",
-    },
-  });
 
   return (
     <Item key={index}>
