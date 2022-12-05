@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "The Official Website of Ba Bildungsakademie GmbH",
   "private": true,
+  "licenses": "UNLICENSED",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -10,7 +11,7 @@
     "lint": "next lint"
   },
   "author": "Kingsley Diala",
-  "license": "Kingstine",
+  "license": "0BSD",
   "dependencies": {
     "@emotion/react": "^11.10.4",
     "@emotion/server": "^11.10.0",
@@ -56,5 +57,14 @@
   "devDependencies": {
     "eslint": "8.18.0",
     "eslint-config-next": "12.1.6"
-  }
+  },
+  "main": "next.config.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KingsleyDiala/ba-bildungsakademie.git"
+  },
+  "bugs": {
+    "url": "https://github.com/KingsleyDiala/ba-bildungsakademie/issues"
+  },
+  "homepage": "https://github.com/KingsleyDiala/ba-bildungsakademie#readme"
 }
