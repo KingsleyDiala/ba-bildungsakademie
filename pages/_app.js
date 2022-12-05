@@ -23,11 +23,13 @@ const theme = {
 }
 
 function MyApp({ Component, pageProps }) {
-  return (
+  
+  const getLayout = Component.getLayout || ((page) => page);
+
+  return getLayout(
     <ThemeProvider theme={theme}>
       <CssBaseline>
-          <Component {...pageProps} />
-        
+        <Component {...pageProps} />
       </CssBaseline>
     </ThemeProvider>
   );
