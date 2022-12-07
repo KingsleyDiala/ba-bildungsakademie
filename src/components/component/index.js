@@ -19,7 +19,7 @@ export { default as BigCourseCard } from './BigCourseCard';
 export { default as EventCard } from './EventCard';
 export { default as MegaMenuLarge } from './MegaMenuLarge';
 export { default as WeiterbildungenMenu } from "./WeiterbildungenMenu";
-export { default as VermittlungenMenu } from "./VermittlungenMenu";
+export { default as VermittlungenMenu } from './VermittlungenMenu';
 export { default as UmschulungenMenu } from "./UmschulungenMenu";
 export { default as FahrschuleMenu } from "./FahrschuleMenu";
 export { default as ExistenzgrundungMenu } from "./ExistenzgrundungMenu";
