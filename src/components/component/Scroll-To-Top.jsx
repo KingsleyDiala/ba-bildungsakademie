@@ -1,5 +1,4 @@
 import React from "react";
-import ScrollToTop from "react-scroll-up";
 import styled from "styled-components";
 import { UilAngleUp } from "@iconscout/react-unicons";
 import { useWindowScroll } from "@mantine/hooks";
