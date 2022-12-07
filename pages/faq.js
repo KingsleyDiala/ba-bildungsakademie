@@ -1,8 +1,6 @@
 import React from "react";
 import {
-  TopHeader,
   MobileHeader,
-  BottomHeader,
   TopBanner,
   Newsletter,
   TopFooter,

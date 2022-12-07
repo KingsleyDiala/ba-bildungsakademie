@@ -44,8 +44,8 @@ const MegaMenu = () => {
                 <a>Deutsch im Beruf Bau</a>
               </Link>
               <Divider />
-              <Link href={"/kurs/[slug]"} as={`/kurs/vermittlung`}>
-                <a>Jobbezogenes Deutsch</a>
+              <Link href={"/kurs/[slug]"} as={`/kurs/deutsch-im-beruf-logistik`}>
+                <a>Deutsch im Beruf Logistik</a>
               </Link>
               <Divider />
               <Link href={"/kategorie/[kategorie]"} as={`/kategorie/deutsch`}>
@@ -85,7 +85,7 @@ const MegaMenu = () => {
                       : "inActive link kurse"
                   }
                 >
-                  Eglisch für Meetings
+                  Englisch für Meetings
                 </a>
               </Link>
               <Divider />
@@ -97,7 +97,7 @@ const MegaMenu = () => {
                       : "inActive link kurse"
                   }
                 >
-                  Technishes English
+                  Technisches Englisch
                 </a>
               </Link>
               <Divider />
@@ -140,13 +140,13 @@ const MegaMenu = () => {
           </TopContainer>
           <BottomContainer>
             <Image
-              alt="A photo of a smiling business woman making a phone call"
+              alt="laughing-participants-of-language-course"
               placeholder="blur"
-              blurDataURL="/assets/menu/danke-thank-you-in-german-language-with-colored-s-2022-11-07-10-08-27-utc Large.jpeg"
+              blurDataURL="/assets/menu/laughing-participants-of-language-course-2021-08-26-15-43-45-utc Large.jpeg"
               objectFit="cover"
               layout="fill"
               src={
-                "/assets/menu/danke-thank-you-in-german-language-with-colored-s-2022-11-07-10-08-27-utc Large.jpeg"
+                "/assets/menu/laughing-participants-of-language-course-2021-08-26-15-43-45-utc Large.jpeg"
               }
             />
           </BottomContainer>
@@ -154,7 +154,7 @@ const MegaMenu = () => {
         <BoxRight>
           <div className="overlay"></div>
           <Image
-            alt="greetings-in-different-languages"
+            alt="educational-webinar-with-young-woman-teacher"
             objectFit="cover"
             placeholder="blur"
             blurDataURL={
