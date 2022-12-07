@@ -158,11 +158,11 @@ const MegaMenu = () => {
             objectFit="cover"
             placeholder="blur"
             blurDataURL={
-              "/assets/menu/greetings-in-different-languages-2022-11-02-16-34-35-utc Large.jpeg"
+              "/assets/menu/educational-webinar-with-young-woman-teacher-blogg-2022-11-15-21-40-10-utc Large.jpeg"
             }
             layout="fill"
             src={
-              "/assets/menu/greetings-in-different-languages-2022-11-02-16-34-35-utc Large.jpeg"
+              "/assets/menu/educational-webinar-with-young-woman-teacher-blogg-2022-11-15-21-40-10-utc Large.jpeg"
             }
           />
         </BoxRight>
