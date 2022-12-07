@@ -23,18 +23,19 @@ const theme = {
   },
 };
 
-function MyApp({ Component, pageProps: {session, ...pageProps} }) {
+function MyApp({ Component, pageProps: { session, ...pageProps } }) {
   const getLayout = Component.getLayout || ((page) => page);
 
-function MyApp({ Component, pageProps }) {
-  return (
-    <ThemeProvider theme={theme}>
-      <CssBaseline>
+  function MyApp({ Component, pageProps }) {
+    return (
+      <ThemeProvider theme={theme}>
+        <CssBaseline>
           <Component {...pageProps} />
         
-      </CssBaseline>
-    </ThemeProvider>
-  );
+        </CssBaseline>
+      </ThemeProvider>
+    );
+  }
 }
 
 export default MyApp;
