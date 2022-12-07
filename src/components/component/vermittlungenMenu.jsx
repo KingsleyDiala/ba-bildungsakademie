@@ -5,9 +5,6 @@ import { Divider } from "@mui/material";
 import Link from "next/link";
 import { useRouter } from "next/router";
 
-// Icon
-import ArrowRightAltIcon from "@mui/icons-material/ArrowRightAlt";
-
 const VermittlungenMenu = () => {
   const router = useRouter();
   const currentRoute = router.pathname;
@@ -19,9 +16,12 @@ const VermittlungenMenu = () => {
         <BoxLeft>
           <TopContainer>
             <Categories>
-              <h6>DEUTSCH</h6>
+              <h6>VERMITTLUNGEN</h6>
 
-              <Link href={"/kategorie/[kategorie]"} as={`/kategorie/deutsch`}>
+              <Link
+                href={"/kurs/[kurs]"}
+                as={`/kurs/vorbereitungslehrgang-fur-buromanagement-industriekaufmann`}
+              >
                 <a
                   className={
                     currentRoute === "/deutsch"
@@ -29,137 +29,15 @@ const VermittlungenMenu = () => {
                       : "inActive link kurse"
                   }
                 >
-                  Detusch in der Pflege
+                  Büromanagement für Industriekaufmamm/-frau
                 </a>
               </Link>
               <Divider />
-              <Link href={"/kategorie/[kategorie]"} as={`/kategorie/englisch`}>
-                <a>Deutsch im Beruf Industrie</a>
-              </Link>
-              <Divider />
-              <Link href={"/kategorie/[kategorie]"} as={`/kategorie/coaching`}>
-                <a>Deutsch im Beruf Bau</a>
-              </Link>
-              <Divider />
-              <Link
-                href={"/kategorie/[kategorie]"}
-                as={`/kategorie/vermittlung`}
-              >
-                <a>Jobbezogenes Deutsch</a>
-              </Link>
-              <Divider />
-              <Link
-                href={"/kategorie/[kategorie]"}
-                as={`/kategorie/geschaftlich`}
-              >
-                <div
-                  style={{
-                    display: "flex",
-                    justifyContent: "space-between",
-                    alignItems: "center",
-                  }}
-                >
-                  <a>Alle Angebote</a>
-                  <ArrowRightAltIcon />
-                </div>
-              </Link>
-            </Categories>
-
-            <Categories>
-              <h6>ENGLISCH</h6>
-
-              <Link href={"/kategorie/[kategorie]"} as={`/kategorie/coaching`}>
-                <a
-                  className={
-                    path === "/kategorie/coaching"
-                      ? "active link kurse"
-                      : "inActive link kurse"
-                  }
-                >
-                  Englisch für Logistik
-                </a>
-              </Link>
-              <Divider />
-              <Link
-                href={"/kategorie/[kategorie]"}
-                as={`/kategorie/fahrschule`}
-              >
-                <a
-                  className={
-                    path === "/kategorie/fahrschule"
-                      ? "active link kurse"
-                      : "inActive link kurse"
-                  }
-                >
-                  Eglisch für Meetings
-                </a>
-              </Link>
-              <Divider />
-              <Link
-                href={"/kategorie/[kategorie]"}
-                as={`/kategorie/weiterbildung`}
-              >
-                <a
-                  className={
-                    path === "/kategorie/weiterbildung"
-                      ? "active link kurse"
-                      : "inActive link kurse"
-                  }
-                >
-                  Technishes English
-                </a>
-              </Link>
-              <Divider />
-              <Link
-                href={"/kategorie/[kategorie]"}
-                as={`/kategorie/weiterbildung`}
-              >
-                <a
-                  className={
-                    path === "/kategorie/weiterbildung"
-                      ? "active link kurse"
-                      : "inActive link kurse"
-                  }
-                >
-                  Englisch für Präsentation
-                </a>
-              </Link>
-              <Divider />
-              <Link
-                href={"/kategorie/[kategorie]"}
-                as={`/kategorie/aktivierungscenter`}
-              >
-                <a
-                  className={
-                    path === "/kategorie/aktivierungscenter"
-                      ? "active link kurse"
-                      : "inActive link kurse"
-                  }
-                >
-                  <div
-                    style={{
-                      display: "flex",
-                      justifyContent: "space-between",
-                      alignItems: "center",
-                    }}
-                  >
-                    <a>Alle Angebote</a>
-                    <ArrowRightAltIcon />
-                  </div>
-                </a>
+              <Link href={"/kurs/[kurs]"} as={`/kurs/fahrlehrerausbildung`}>
+                <a>Fahrlehrerausbildung</a>
               </Link>
             </Categories>
           </TopContainer>
-          <BottomContainer>
-            <Image
-              alt="A photo of a smiling business woman making a phone call"
-              placeholder="blur"
-              blurDataURL="/assets/VermittlungenMenu2.jpg"
-              objectFit="cover"
-              layout="fill"
-              src={"/assets/VermittlungenMenu2.jpg"}
-            />
-          </BottomContainer>
         </BoxLeft>
         <BoxRight>
           <div className="overlay"></div>
@@ -167,9 +45,9 @@ const VermittlungenMenu = () => {
             alt="smiling business woman"
             objectFit="cover"
             placeholder="blur"
-            blurDataURL={"/assets/VermittlungenMenu1.jpg"}
+            blurDataURL={"/assets/megaMenu1.jpg"}
             layout="fill"
-            src={"/assets/VermittlungenMenu1.jpg"}
+            src={"/assets/megaMenu1.jpg"}
           />
         </BoxRight>
       </Container>
@@ -181,7 +59,7 @@ export default VermittlungenMenu;
 
 // =================== STYLED COMPONENTS =====================
 const Box = styled.div`
-  width: 730px;
+  width: 460px;
   height: fit-content;
   border-radius: 15px;
   position: relative;
@@ -203,12 +81,12 @@ const Container = styled.div`
   z-index: 10;
   width: 100%;
   height: fit-content;
-  padding: 30px;
+  padding: 20px;
   position: relative;
   display: flex;
   column-gap: 2rem;
   justify-content: center;
-  align-items: center;
+  align-items: flex-start;
   background-color: ${({ theme }) => theme.color.accent2};
   border-radius: 15px;
 `;
@@ -221,8 +99,8 @@ const BoxLeft = styled.div`
   row-gap: 2rem;
 `;
 const BoxRight = styled.div`
-  width: 32%;
-  height: 420px;
+  width: 270px;
+  height: 300px;
   position: relative;
   overflow: hidden;
   border-radius: 15px;
@@ -249,7 +127,7 @@ const TopContainer = styled.div`
   }
 `;
 const Categories = styled.div`
-  width: 250px;
+  width: 200px;
   display: flex;
   flex-direction: column;
   justify-content: center;
