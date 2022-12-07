@@ -7,6 +7,7 @@ import "slick-carousel/slick/slick-theme.css";
 // eslint-disable-next-line
 import "swiper/css/bundle";
 import CssBaseline from "@mui/material/CssBaseline";
+import { SessionProvider } from "next-auth/react";
 
 // ================== GLOBAL THEME ==============
 const theme = {
@@ -22,15 +23,17 @@ const theme = {
   },
 };
 
-function MyApp({ Component, pageProps }) {
+function MyApp({ Component, pageProps: {session, ...pageProps} }) {
   const getLayout = Component.getLayout || ((page) => page);
 
   return getLayout(
-    <ThemeProvider theme={theme}>
-      <CssBaseline>
-        <Component {...pageProps} />
-      </CssBaseline>
-    </ThemeProvider>
+    <SessionProvider session={session}>
+      <ThemeProvider theme={theme}>
+        <CssBaseline>
+          <Component {...pageProps} />
+        </CssBaseline>
+      </ThemeProvider>
+    </SessionProvider>
   );
 }
 
