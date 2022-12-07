@@ -48,10 +48,7 @@ const MegaMenu = () => {
                 <a>Jobbezogenes Deutsch</a>
               </Link>
               <Divider />
-              <Link
-                href={"/kategorie/[kategorie]"}
-                as={`/kategorie/deutsch`}
-              >
+              <Link href={"/kategorie/[kategorie]"} as={`/kategorie/deutsch`}>
                 <div
                   style={{
                     display: "flex",
@@ -145,22 +142,28 @@ const MegaMenu = () => {
             <Image
               alt="A photo of a smiling business woman making a phone call"
               placeholder="blur"
-              blurDataURL="/assets/megaMenu2.jpg"
+              blurDataURL="/assets/menu/danke-thank-you-in-german-language-with-colored-s-2022-11-07-10-08-27-utc Large.jpeg"
               objectFit="cover"
               layout="fill"
-              src={"/assets/megaMenu2.jpg"}
+              src={
+                "/assets/menu/danke-thank-you-in-german-language-with-colored-s-2022-11-07-10-08-27-utc Large.jpeg"
+              }
             />
           </BottomContainer>
         </BoxLeft>
         <BoxRight>
           <div className="overlay"></div>
           <Image
-            alt="smiling business woman"
+            alt="greetings-in-different-languages"
             objectFit="cover"
             placeholder="blur"
-            blurDataURL={"/assets/megaMenu1.jpg"}
+            blurDataURL={
+              "/assets/menu/greetings-in-different-languages-2022-11-02-16-34-35-utc Large.jpeg"
+            }
             layout="fill"
-            src={"/assets/megaMenu1.jpg"}
+            src={
+              "/assets/menu/greetings-in-different-languages-2022-11-02-16-34-35-utc Large.jpeg"
+            }
           />
         </BoxRight>
       </Container>

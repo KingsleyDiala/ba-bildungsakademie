@@ -42,12 +42,16 @@ const VermittlungenMenu = () => {
         <BoxRight>
           <div className="overlay"></div>
           <Image
-            alt="smiling business woman"
+            alt="shot-of-an-attractive-young-businesswoman-sitting"
             objectFit="cover"
             placeholder="blur"
-            blurDataURL={"/assets/megaMenu1.jpg"}
+            blurDataURL={
+              "/assets/menu/shot-of-an-attractive-young-businesswoman-sitting-2022-10-07-21-21-48-utc Large.jpeg"
+            }
             layout="fill"
-            src={"/assets/megaMenu1.jpg"}
+            src={
+              "/assets/menu/shot-of-an-attractive-young-businesswoman-sitting-2022-10-07-21-21-48-utc Large.jpeg"
+            }
           />
         </BoxRight>
       </Container>

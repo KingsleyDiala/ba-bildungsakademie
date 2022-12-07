@@ -33,9 +33,7 @@ const ExistenzgrundungMenu = () => {
                 </a>
               </Link>
               <Divider />
-              <Link
-                href={"//stabilisierung-in-eine-beschaftigung"}
-              >
+              <Link href={"//stabilisierung-in-eine-beschaftigung"}>
                 <a>Stabilisierung einer Beschäftigung</a>
               </Link>
               <Divider />
@@ -45,12 +43,16 @@ const ExistenzgrundungMenu = () => {
         <BoxRight>
           <div className="overlay"></div>
           <Image
-            alt="smiling business woman"
+            alt="smiling-african-business-trainer-teaching-students"
             objectFit="cover"
             placeholder="blur"
-            blurDataURL={"/assets/megaMenu1.jpg"}
+            blurDataURL={
+              "/assets/menu/smiling-african-business-trainer-teaching-students-2021-09-24-03-50-59-utc Large.jpeg"
+            }
             layout="fill"
-            src={"/assets/megaMenu1.jpg"}
+            src={
+              "/assets/menu/smiling-african-business-trainer-teaching-students-2021-09-24-03-50-59-utc Large.jpeg"
+            }
           />
         </BoxRight>
       </Container>

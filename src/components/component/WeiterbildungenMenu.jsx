@@ -52,12 +52,16 @@ const WeiterbildungenMenu = () => {
         <BoxRight>
           <div className="overlay"></div>
           <Image
-            alt="smiling business woman"
+            alt="portrait-of-mature-woman-attending-adult-education"
             objectFit="cover"
             placeholder="blur"
-            blurDataURL={"/assets/megaMenu1.jpg"}
+            blurDataURL={
+              "/assets/menu/portrait-of-mature-woman-attending-adult-education-2021-08-26-16-13-53-utc Large.jpeg"
+            }
             layout="fill"
-            src={"/assets/megaMenu1.jpg"}
+            src={
+              "/assets/menu/portrait-of-mature-woman-attending-adult-education-2021-08-26-16-13-53-utc Large.jpeg"
+            }
           />
         </BoxRight>
       </Container>

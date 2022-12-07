@@ -75,12 +75,16 @@ const FahrschuleMenu = () => {
         <BoxRight>
           <div className="overlay"></div>
           <Image
-            alt="smiling business woman"
+            alt="happy-smile-girl-in-a-new-car-with-keys-in-her"
             objectFit="cover"
             placeholder="blur"
-            blurDataURL={"/assets/megaMenu1.jpg"}
+            blurDataURL={
+              "/assets/menu/happy-smile-girl-in-a-new-car-with-keys-in-her-han-2022-09-21-03-57-52-utc Large.jpeg"
+            }
             layout="fill"
-            src={"/assets/megaMenu1.jpg"}
+            src={
+              "/assets/menu/happy-smile-girl-in-a-new-car-with-keys-in-her-han-2022-09-21-03-57-52-utc Large.jpeg"
+            }
           />
         </BoxRight>
       </Container>

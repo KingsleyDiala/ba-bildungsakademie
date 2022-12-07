@@ -71,12 +71,16 @@ const MegaMenu = () => {
         <BoxRight>
           <div className="overlay"></div>
           <Image
-            alt="smiling business woman"
+            alt="cheerful-business-coach-putting-sticky-notes-on-wh"
             objectFit="cover"
             placeholder="blur"
-            blurDataURL={"/assets/megaMenu1.jpg"}
+            blurDataURL={
+              "/assets/menu/cheerful-business-coach-putting-sticky-notes-on-wh-2022-11-02-03-53-52-utc Large.jpeg"
+            }
             layout="fill"
-            src={"/assets/megaMenu1.jpg"}
+            src={
+              "/assets/menu/cheerful-business-coach-putting-sticky-notes-on-wh-2022-11-02-03-53-52-utc Large.jpeg"
+            }
           />
         </BoxRight>
       </Container>
