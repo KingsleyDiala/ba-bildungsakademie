@@ -61,12 +61,16 @@ const UmschulungenMenu = () => {
         <BoxRight>
           <div className="overlay"></div>
           <Image
-            alt="smiling business woman"
+            alt="young-smiling-asian-woman-student-elearning-online"
             objectFit="cover"
             placeholder="blur"
-            blurDataURL={"/assets/megaMenu1.jpg"}
+            blurDataURL={
+              "/assets/menu/young-smiling-asian-woman-student-elearning-online-2022-08-17-15-16-06-utc Large.jpeg"
+            }
             layout="fill"
-            src={"/assets/megaMenu1.jpg"}
+            src={
+              "/assets/menu/young-smiling-asian-woman-student-elearning-online-2022-08-17-15-16-06-utc Large.jpeg"
+            }
           />
         </BoxRight>
       </Container>

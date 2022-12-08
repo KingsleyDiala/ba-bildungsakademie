@@ -44,14 +44,11 @@ const MegaMenu = () => {
                 <a>Deutsch im Beruf Bau</a>
               </Link>
               <Divider />
-              <Link href={"/kurs/[slug]"} as={`/kurs/vermittlung`}>
-                <a>Jobbezogenes Deutsch</a>
+              <Link href={"/kurs/[slug]"} as={`/kurs/deutsch-im-beruf-logistik`}>
+                <a>Deutsch im Beruf Logistik</a>
               </Link>
               <Divider />
-              <Link
-                href={"/kategorie/[kategorie]"}
-                as={`/kategorie/deutsch`}
-              >
+              <Link href={"/kategorie/[kategorie]"} as={`/kategorie/deutsch`}>
                 <div
                   style={{
                     display: "flex",
@@ -88,7 +85,7 @@ const MegaMenu = () => {
                       : "inActive link kurse"
                   }
                 >
-                  Eglisch für Meetings
+                  Englisch für Meetings
                 </a>
               </Link>
               <Divider />
@@ -100,7 +97,7 @@ const MegaMenu = () => {
                       : "inActive link kurse"
                   }
                 >
-                  Technishes English
+                  Technisches Englisch
                 </a>
               </Link>
               <Divider />
@@ -143,24 +140,30 @@ const MegaMenu = () => {
           </TopContainer>
           <BottomContainer>
             <Image
-              alt="A photo of a smiling business woman making a phone call"
+              alt="laughing-participants-of-language-course"
               placeholder="blur"
-              blurDataURL="/assets/megaMenu2.jpg"
+              blurDataURL="/assets/menu/laughing-participants-of-language-course-2021-08-26-15-43-45-utc Large.jpeg"
               objectFit="cover"
               layout="fill"
-              src={"/assets/megaMenu2.jpg"}
+              src={
+                "/assets/menu/laughing-participants-of-language-course-2021-08-26-15-43-45-utc Large.jpeg"
+              }
             />
           </BottomContainer>
         </BoxLeft>
         <BoxRight>
           <div className="overlay"></div>
           <Image
-            alt="smiling business woman"
+            alt="educational-webinar-with-young-woman-teacher"
             objectFit="cover"
             placeholder="blur"
-            blurDataURL={"/assets/megaMenu1.jpg"}
+            blurDataURL={
+              "/assets/menu/educational-webinar-with-young-woman-teacher-blogg-2022-11-15-21-40-10-utc Large.jpeg"
+            }
             layout="fill"
-            src={"/assets/megaMenu1.jpg"}
+            src={
+              "/assets/menu/educational-webinar-with-young-woman-teacher-blogg-2022-11-15-21-40-10-utc Large.jpeg"
+            }
           />
         </BoxRight>
       </Container>

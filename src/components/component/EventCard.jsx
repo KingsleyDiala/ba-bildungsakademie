@@ -10,6 +10,13 @@ import CalendarMonthIcon from "@mui/icons-material/CalendarMonth";
 import { Divider } from "@mantine/core";
 import Link from "next/link";
 
+
+const StyledRating = styled(Rating)({
+  "& .MuiRating-iconFilled": {
+    color: "#9093a0",
+  },
+});
+
 const EventCard = ({ event }) => {
 
   let date = new Date(event.dateAndTime);
@@ -21,11 +28,6 @@ const EventCard = ({ event }) => {
   };
   
 
-  const StyledRating = styled(Rating)({
-    "& .MuiRating-iconFilled": {
-      color: "#9093a0",
-    },
-  });
 
   return (
     <Container>

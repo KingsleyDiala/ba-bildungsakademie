@@ -1,7 +1,5 @@
 import React from "react";
 import {
-  TopHeader,
-  BottomHeader,
   TopFooter,
   MiddleFooter,
   BottomFooter,
@@ -13,9 +11,8 @@ import {
 const Four = () => {
   return (
     <>
-      <TopHeader />
+      <Header2 />
       <MobileHeader />
-      <BottomHeader />
       <FourSection />
       <TopFooter />
       <MiddleFooter />
