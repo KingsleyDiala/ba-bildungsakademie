@@ -48,5 +48,6 @@ export const getStaticProps = async () => {
 
   return {
     props: { faqs },
+    revalidate: 1,
   };
 };

@@ -129,6 +129,7 @@ export const getStaticProps = async ({ params }) => {
 
   return {
     props: { courseDetails: course, courses: courses },
+    revalidate: 1,
   };
 };
 

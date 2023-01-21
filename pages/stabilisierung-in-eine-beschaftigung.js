@@ -53,5 +53,6 @@ export const getStaticProps = async () => {
 
   return {
     props: pages,
+    revalidate: 1,
   };
 };

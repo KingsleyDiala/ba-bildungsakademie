@@ -41,10 +41,7 @@ export default function Fahrlehrerausbildung({ pages }) {
       <BottomFooter />
     </>
   );
-};
-
-
-
+}
 
 // Fetch pages data
 export const getStaticProps = async () => {
@@ -52,5 +49,6 @@ export const getStaticProps = async () => {
 
   return {
     props: pages,
+    revalidate: 1,
   };
 };

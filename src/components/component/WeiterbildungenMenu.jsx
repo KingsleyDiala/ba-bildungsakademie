@@ -36,8 +36,11 @@ const WeiterbildungenMenu = () => {
                 </a>
               </Link>
               <Divider />
-              <Link href={"/kurs/[kurs]"} as={`/kurs/fahrlehrerausbildung`}>
-                <a>Fahrlehrerausbildung</a>
+              <Link
+                href={"/kurs/[kurs]"}
+                as={`/kurs/fahrschulbetriebswirtschaft-bwl`}
+              >
+                <a>Fahrschulbetriebswirtschaft</a>
               </Link>
               <Divider />
               <Link
@@ -45,6 +48,23 @@ const WeiterbildungenMenu = () => {
                 as={`/kurs/lkw-fuhrerschein-schnellkurs-c-ce`}
               >
                 <a>LKW-Führerschein</a>
+              </Link>
+              <Divider />
+              <Link href={"/kurs/[kurs]"} as={`/kurs/fortbildung-bus-bkrfqg`}>
+                <a>Fortbildung Bus BKrFQG</a>
+              </Link>
+              <Divider />
+              <Link href={"/kategorie/[kategorie]"} as={`/kategorie/weiterbildung`}>
+                <div
+                  style={{
+                    display: "flex",
+                    justifyContent: "space-between",
+                    alignItems: "center",
+                  }}
+                >
+                  <a>Alle Angebote</a>
+                  <ArrowRightAltIcon />
+                </div>
               </Link>
             </Categories>
           </TopContainer>

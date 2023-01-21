@@ -70,5 +70,6 @@ export const getStaticProps = async () => {
       testimonies: testimonies,
       courses: featuredCourses,
     },
+    revalidate: 1,
   };
 };

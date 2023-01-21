@@ -48,6 +48,7 @@ export const getFeaturedCourses = async () => {
         locales: de_DE
         where: { featured: true }
         orderBy: createdAt_DESC
+        first: 1000
       ) {
         courseHeading
         slug
@@ -78,7 +79,7 @@ export const getTestimonials = async () => {
 
   const query = gql`
     query {
-      testimonies(locales: de_DE) {
+      testimonies(locales: de_DE, first: 1000) {
         name
         id
         rating

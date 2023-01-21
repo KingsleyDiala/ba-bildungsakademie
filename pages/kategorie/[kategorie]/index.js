@@ -56,6 +56,7 @@ export async function getStaticProps({ params }) {
 
   return {
     props: categories,
+    revalidate: 1,
   };
 }
 
