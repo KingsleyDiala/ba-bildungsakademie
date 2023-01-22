@@ -103,6 +103,20 @@ const BottomHeader = () => {
                 </Link>
               </li>
 
+              <li>
+                <Link href={"/uber-uns"}>
+                  <a
+                    className={
+                      currentRoute === "/uber-uns"
+                        ? "active link"
+                        : "inActive link"
+                    }
+                  >
+                    ÜBER UNS
+                  </a>
+                </Link>
+              </li>
+
               {/* =============== DROPDOWN ================ */}
 
               <li>
@@ -203,20 +217,6 @@ const BottomHeader = () => {
               {/* ==================== END ================= */}
 
               <li>
-                <Link href={"/uber-uns"}>
-                  <a
-                    className={
-                      currentRoute === "/uber-uns"
-                        ? "active link"
-                        : "inActive link"
-                    }
-                  >
-                    ÜBER UNS
-                  </a>
-                </Link>
-              </li>
-
-              <li>
                 <Link href={"/veranstaltungen"}>
                   <a
                     className={
@@ -283,6 +283,14 @@ const BottomHeader = () => {
                   </div>
                 </div>
               </li> */}
+
+              <li>
+                <Link passHref href={"http://www.ba-fahrschule.de"}>
+                  <a target={"_blank"} rel="noopener noreferrer">
+                    FAHRSCHULE
+                  </a>
+                </Link>
+              </li>
 
               <li>
                 <Link href={"/kontakt"}>
@@ -430,15 +438,16 @@ const TopContainer = styled.section`
   }
 `
 const BottomContainer = styled.section`
-  height: 50px;
+  height: fit-content;
   width: 100%;
   display: flex;
   justify-content: center;
   align-items: center;
+  padding: 12px 0;
   background-color: ${({ theme }) => theme.color.secondary};
   & .container {
     width: 80%;
-    max-width: 1232px;
+    max-width: 1400px;
     height: 100%;
     display: flex;
     align-items: center;
@@ -467,8 +476,8 @@ const BottomContainer = styled.section`
         }
       }
     }
-    @media screen and (max-width: 1261px) {
-      width: 90%;
+    @media screen and (max-width: 1421px) {
+      width: 95%;
     }
   }
 `;
@@ -527,7 +536,7 @@ const RightContainer = styled.div`
       transform: scale(0.8);
     }
 
-    @media ${device.laptop} {
+    @media screen and (max-width: 1211px) {
       display: none;
     }
   }

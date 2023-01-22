@@ -408,6 +408,7 @@ export default BottomHeader;
 
 // ==================== STYLED COMPONENTS =====================
 const Header = styled.section`
+  display: none;
   transition: all 1s ease;
   width: 100%;
   height: 80px;
@@ -440,8 +441,8 @@ const Header = styled.section`
   }
 `;
 const Container = styled.section`
-  width: 80%;
-  max-width: 1232px;
+  width: 90%;
+  max-width: 1400px;
   height: 100%;
   display: flex;
   align-items: center;
