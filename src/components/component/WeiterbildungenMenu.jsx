@@ -33,7 +33,7 @@ const WeiterbildungenMenu = () => {
                       : "inActive link kurse"
                   }
                 >
-                  Büromanagement für Indeustriekaufmann/-frau
+                  Pflegehelfer
                 </a>
               </Link>
               <Divider />
@@ -54,16 +54,17 @@ const WeiterbildungenMenu = () => {
               <Divider />
               <Link
                 href={"/kurs/[kurs]"}
-                as={`/kurs/lkw-fuhrerschein-schnellkurs-c-ce`}
+                as={`/kurs/servicekraftfahrer-in-inkl-fahrerlaubnis-b`}
               >
                 <a
                   className={
-                    currentRoute === "/kurs/lkw-fuhrerschein-schnellkurs-c-ce"
+                    currentRoute ===
+                    "/kurs/servicekraftfahrer-in-inkl-fahrerlaubnis-b"
                       ? "active link kurse"
                       : "inActive link kurse"
                   }
                 >
-                  LKW-Führerschein
+                  Servicekraftfahrer
                 </a>
               </Link>
               <Divider />

@@ -14,10 +14,10 @@ const RelatedCourses = ({ relatedCourses, title }) => {
   const autoplay = React.useRef(Autoplay({ delay: 5000 }));
   return (
     <>
-      {relatedCourses.length === 0 ? null : (
+      {relatedCourses.length === 0 || !relatedCourses ? null : (
         <Section>
           <Container>
-            <h4>{title}</h4>
+            <h4>{title ? title : null}</h4>
             <Carousel
               className="carouselContainer"
               withIndicators

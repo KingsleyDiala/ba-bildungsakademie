@@ -3,11 +3,10 @@ import { device } from "../../../public/breakpoints";
 import styled from "styled-components";
 
 const ConsultationSection = ({ content }) => {
-  console.log(content.content);
   const data = content.content.html;
   try {
     const text = JSON.parse(data);
-    console.log(text);
+
   } catch (err) {
     console.error(err);
   }

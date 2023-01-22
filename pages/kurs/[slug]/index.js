@@ -1,7 +1,5 @@
 import React from "react";
 import {
-  TopHeader,
-  BottomHeader,
   Newsletter,
   TopFooter,
   MiddleFooter,
@@ -24,8 +22,7 @@ import Meta from "../../../src/components/seo-Meta/seo-meta";
 const Course = ({ courseDetails, courses }) => {
   const course = courseDetails.courses[0];
   const coursesArray = courses.courses;
-  // console.log(course.id);
-  // console.log(coursesArray[0].id);
+
   const relatedCourses = coursesArray.filter((item) => {
     return (
       item.categories[0].name[0] === course.categories[0].name[0] &&
@@ -49,14 +46,16 @@ const Course = ({ courseDetails, courses }) => {
         text={course.courseHeading}
       />
       <CourseContentSection
-        content={course}
-        alt={course.featuredImage.fileName}
-        image={course.featuredImage.url}
+        content={course ? course : null}
+        alt={
+          course.featuredImage.fileName ? course.featuredImage.fileName : null
+        }
+        image={course.featuredImage.url ? course.featuredImage.url : null}
         categories={course.categories}
       />
       <RelatedCourses
         title={"Ähnliche Titel"}
-        relatedCourses={relatedCourses}
+        relatedCourses={relatedCourses ? relatedCourses : null}
       />
       <Newsletter />
       <TopFooter />

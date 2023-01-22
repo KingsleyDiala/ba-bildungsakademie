@@ -7,7 +7,7 @@ import { useRouter } from "next/router";
 import ChevronRightIcon from "@mui/icons-material/ChevronRight";
 import { UilAngleDown } from "@iconscout/react-unicons";
 import { Divider } from "@mui/material";
-import { MegaMenu } from "../component";
+
 
 // Import category menu components
 import { Sprachen, Fahrschule, Aktivierungscenter, Existenzgrundung, Umschulungen, Vermittlungen, Weiterbildungen, Coaching } from "../util";
@@ -395,7 +395,7 @@ export default BottomHeader;
 const Header = styled.section`
   transition: all 1s ease;
   width: 100%;
-  height: 120px;
+  height: fit-content;
   display: grid;
   place-items: center;
   position: fixed;
@@ -443,7 +443,7 @@ const BottomContainer = styled.section`
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 12px 0;
+  padding: 13px 0;
   background-color: ${({ theme }) => theme.color.secondary};
   & .container {
     width: 80%;

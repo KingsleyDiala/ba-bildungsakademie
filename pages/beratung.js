@@ -17,7 +17,7 @@ import Meta from "../src/components/seo-Meta/seo-meta";
 import { getPages } from "./api/services/index";
 
 const Consultation = ({ pages }) => {
-  console.log(pages[0]);
+
   return (
     <>
       <Meta

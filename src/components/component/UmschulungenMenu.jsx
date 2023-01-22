@@ -23,12 +23,12 @@ const UmschulungenMenu = () => {
 
               <Link
                 href={"/kurs/[kurs]"}
-                as={`/kurs/kaufmann-frau-fur-buromanagement-ihk`}
+                as={`/kurs/eu-mobile-pflegekraft-mit-fuehrerschein-klasse-b`}
               >
                 <a
                   className={
                     currentRoute ===
-                    "/kurs/kaufmann-frau-fur-buromanagement-ihk"
+                    "/kurs/eu-mobile-pflegekraft-mit-fuehrerschein-klasse-b"
                       ? "active link kurse"
                       : "inActive link kurse"
                   }

@@ -29,7 +29,7 @@ const AktivierungscenterMenu = () => {
                       : "inActive link kurse"
                   }
                 >
-                  Motivationscaoching
+                  Berufliche Aktivierung
                 </a>
               </Link>
               <Divider />
@@ -74,9 +74,33 @@ const AktivierungscenterMenu = () => {
                   >
                     Begleitung & Coaching
                   </a>
+                </div>
+              </Link>
+              <Divider />
+              <Link
+                href={"/kategorie/[kategorie]"}
+                as={`/kategorie/aktivierungscenter`}
+              >
+                <div
+                  style={{
+                    display: "flex",
+                    justifyContent: "space-between",
+                    alignItems: "center",
+                  }}
+                >
+                  <a
+                    className={
+                      currentRoute === "/begleitung-und-coaching"
+                        ? "active link kurse"
+                        : "inActive link kurse"
+                    }
+                  >
+                    Alle Angebote
+                  </a>
                   <ArrowRightAltIcon />
                 </div>
               </Link>
+              <Divider />
             </Categories>
 
             <Categories>
@@ -106,6 +130,18 @@ const AktivierungscenterMenu = () => {
                   }
                 >
                   Stabilisierung einer Beschäftigung
+                </a>
+              </Link>
+              <Divider />
+              <Link href={"/stabilisierung-in-eine-beschaftigung"}>
+                <a
+                  className={
+                    path === "/stabilisierung-in-eine-beschaftigung"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  Vorbereitung im Bewerbungsprozess
                 </a>
               </Link>
               <Divider />
