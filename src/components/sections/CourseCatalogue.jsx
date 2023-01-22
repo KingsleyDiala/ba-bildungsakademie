@@ -4,7 +4,7 @@ import CourseCard from "../component/Course-Card";
 import ReactPaginate from "react-paginate";
 import { ArrowLeft, ArrowRight, CategorySelect } from "../component";
 import { device } from "../../../public/breakpoints";
-import BigCourseCard from "../component";
+import { BigCourseCard } from '../component/index'
 
 const CourseCatalogue = ({ courses, itemsPerPage = 12 }) => {
   // Store all course 

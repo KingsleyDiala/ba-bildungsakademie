@@ -8,11 +8,19 @@ import ChevronRightIcon from "@mui/icons-material/ChevronRight";
 import { UilAngleDown } from "@iconscout/react-unicons";
 import { Divider } from "@mui/material";
 
-
 // Import category menu components
-import { Sprachen, Fahrschule, Aktivierungscenter, Existenzgrundung, Umschulungen, Vermittlungen, Weiterbildungen, Coaching } from "../util";
+import {
+  Sprachen,
+  Fahrschule,
+  Aktivierungscenter,
+  Existenzgrundung,
+  Umschulungen,
+  Vermittlungen,
+  Weiterbildungen,
+  Coaching,
+} from "../util";
 
-// MUI 
+// MUI
 import {
   UilFacebookF,
   UilLinkedin,
@@ -407,8 +415,6 @@ const Header = styled.section`
 
   @media screen and (max-width: 1261px) {
     height: fit-content;
-    padding: 10px 0;
-    max-height: 110px;
   }
   @media ${device.tablet} {
     display: none;
@@ -436,14 +442,13 @@ const TopContainer = styled.section`
     width: 80%;
     max-width: 1232px;
   }
-`
+`;
 const BottomContainer = styled.section`
-  height: fit-content;
+  height: 50px;
   width: 100%;
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 13px 0;
   background-color: ${({ theme }) => theme.color.secondary};
   & .container {
     width: 80%;
@@ -479,6 +484,10 @@ const BottomContainer = styled.section`
     @media screen and (max-width: 1421px) {
       width: 95%;
     }
+  }
+  @media screen and (max-width: 940px) {
+    height: fit-content;
+    padding: 10px 0;
   }
 `;
 const LogoContainer = styled.div`

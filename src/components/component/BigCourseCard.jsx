@@ -1,7 +1,6 @@
 import styled from "styled-components";
 import { device } from "../../../public/breakpoints";
 import Image from "next/image";
-import { style } from "@mui/system";
 import Rating from "@mui/material/Rating";
 import StarIcon from "@mui/icons-material/Star";
 import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
