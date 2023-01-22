@@ -51,22 +51,6 @@ const FahrschuleMenu = () => {
                 </a>
               </Link>
               <Divider />
-              <Link
-                href={"/kurs/[kurs]"}
-                as={`/kurs/vorbereitungslehrgang-fur-buromanagement-industriekaufmann`}
-              >
-                <a
-                  className={
-                    currentRoute ===
-                    "/kurs/vorbereitungslehrgang-fur-buromanagement-industriekaufmann"
-                      ? "active link kurse"
-                      : "inActive link kurse"
-                  }
-                >
-                  Büromanagement Industriekaufmann/frau
-                </a>
-              </Link>
-              <Divider />
               <Link href={"/kurs/[kurs]"} as={`/kurs/fahrlehrerausbildung`}>
                 <a
                   className={

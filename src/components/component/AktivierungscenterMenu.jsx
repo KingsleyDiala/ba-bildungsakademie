@@ -108,16 +108,16 @@ const AktivierungscenterMenu = () => {
 
               <Link
                 href={"/kurs/[kurs]"}
-                as={`/kurs/deutsch-bei-der-arbeit-gastfreundschaft`}
+                as={`/kurs/eu-berufskraftfahrer-in-im-personenverkehr`}
               >
                 <a
                   className={
-                    path === "/kurs/deutsch-bei-der-arbeit-gastfreundschaft"
+                    path === "/kurs/eu-berufskraftfahrer-in-im-personenverkehr"
                       ? "active link kurse"
                       : "inActive link kurse"
                   }
                 >
-                  Aktivierungsmaßnahme Gastronomie
+                  EU Berufskraftfahrer*in im Personenverkehr
                 </a>
               </Link>
               <Divider />
@@ -133,15 +133,15 @@ const AktivierungscenterMenu = () => {
                 </a>
               </Link>
               <Divider />
-              <Link href={"/stabilisierung-in-eine-beschaftigung"}>
+              <Link href={"/kurs/aktivierungsmassnahme-gastronomie"}>
                 <a
                   className={
-                    path === "/stabilisierung-in-eine-beschaftigung"
+                    path === "/kurs/aktivierungsmassnahme-gastronomie"
                       ? "active link kurse"
                       : "inActive link kurse"
                   }
                 >
-                  Vorbereitung im Bewerbungsprozess
+                  Aktivierungs MN – Gastronomie
                 </a>
               </Link>
               <Divider />

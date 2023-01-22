@@ -51,7 +51,7 @@ const Existenzgrundung = () => {
             style={{
               ...styles,
               position: "absolute",
-              top: -420,
+              top: -360,
               left: 230,
               right: 0,
               height: 120,

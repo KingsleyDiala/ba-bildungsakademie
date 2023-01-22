@@ -193,10 +193,6 @@ const BottomHeader = () => {
                             </li>
                             <Divider />
                             <li>
-                              <Coaching />
-                            </li>
-                            <Divider />
-                            <li>
                               <Existenzgrundung />
                             </li>
                             <Divider />
