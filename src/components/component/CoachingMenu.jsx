@@ -24,7 +24,7 @@ const MegaMenu = () => {
               <Link href={"/kurs/[kurs]"} as={`/kurs/single-coaching`}>
                 <a
                   className={
-                    currentRoute === "/deutsch"
+                    currentRoute === "/kurs/single-coaching"
                       ? "active link kurse"
                       : "inActive link kurse"
                   }
@@ -34,11 +34,27 @@ const MegaMenu = () => {
               </Link>
               <Divider />
               <Link href={"/kurs/[kurs]"} as={`/kurs/bewerbungstraining`}>
-                <a>Bewerbungstraining</a>
+                <a
+                  className={
+                    currentRoute === "/kurs/bewerbungstraining"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  Bewerbungstraining
+                </a>
               </Link>
               <Divider />
               <Link href={"/kurs/[kurs]"} as={`/kurs/motivations-coaching`}>
-                <a>Motivations-Coaching</a>
+                <a
+                  className={
+                    currentRoute === "/kurs/motivations-coaching"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  Motivations-Coaching
+                </a>
               </Link>
               <Divider />
               <Link href={"/kurs/[kurs]"} as={`/kurs/fahrlehrerausbildung`}>
@@ -49,7 +65,15 @@ const MegaMenu = () => {
                     alignItems: "center",
                   }}
                 >
-                  <a>Fahrlehrerausbildung</a>
+                  <a
+                    className={
+                      currentRoute === "/kurs/fahrlehrerausbildung"
+                        ? "active link kurse"
+                        : "inActive link kurse"
+                    }
+                  >
+                    Fahrlehrerausbildung
+                  </a>
                 </div>
               </Link>
               <Divider />
@@ -61,7 +85,15 @@ const MegaMenu = () => {
                     alignItems: "center",
                   }}
                 >
-                  <a>Alle Angebote</a>
+                  <a
+                    className={
+                      currentRoute === "/kategorie/coaching"
+                        ? "active link kurse"
+                        : "inActive link kurse"
+                    }
+                  >
+                    Alle Angebote
+                  </a>
                   <ArrowRightAltIcon />
                 </div>
               </Link>

@@ -27,7 +27,8 @@ const WeiterbildungenMenu = () => {
               >
                 <a
                   className={
-                    currentRoute === "/deutsch"
+                    currentRoute ===
+                    "/kurs/vorbereitungslehrgang-fur-buromanagement-industriekaufmann"
                       ? "active link kurse"
                       : "inActive link kurse"
                   }
@@ -40,21 +41,48 @@ const WeiterbildungenMenu = () => {
                 href={"/kurs/[kurs]"}
                 as={`/kurs/fahrschulbetriebswirtschaft-bwl`}
               >
-                <a>Fahrschulbetriebswirtschaft</a>
+                <a
+                  className={
+                    currentRoute === "/kurs/fahrschulbetriebswirtschaft-bwl"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  Fahrschulbetriebswirtschaft
+                </a>
               </Link>
               <Divider />
               <Link
                 href={"/kurs/[kurs]"}
                 as={`/kurs/lkw-fuhrerschein-schnellkurs-c-ce`}
               >
-                <a>LKW-Führerschein</a>
+                <a
+                  className={
+                    currentRoute === "/kurs/lkw-fuhrerschein-schnellkurs-c-ce"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  LKW-Führerschein
+                </a>
               </Link>
               <Divider />
               <Link href={"/kurs/[kurs]"} as={`/kurs/fortbildung-bus-bkrfqg`}>
-                <a>Fortbildung Bus BKrFQG</a>
+                <a
+                  className={
+                    currentRoute === "/kurs/fortbildung-bus-bkrfqg"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  Fortbildung Bus BKrFQG
+                </a>
               </Link>
               <Divider />
-              <Link href={"/kategorie/[kategorie]"} as={`/kategorie/weiterbildung`}>
+              <Link
+                href={"/kategorie/[kategorie]"}
+                as={`/kategorie/weiterbildung`}
+              >
                 <div
                   style={{
                     display: "flex",
@@ -62,7 +90,15 @@ const WeiterbildungenMenu = () => {
                     alignItems: "center",
                   }}
                 >
-                  <a>Alle Angebote</a>
+                  <a
+                    className={
+                      currentRoute === "/kategorie/weiterbildung"
+                        ? "active link kurse"
+                        : "inActive link kurse"
+                    }
+                  >
+                    Alle Angebote
+                  </a>
                   <ArrowRightAltIcon />
                 </div>
               </Link>

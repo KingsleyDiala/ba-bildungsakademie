@@ -27,7 +27,8 @@ const UmschulungenMenu = () => {
               >
                 <a
                   className={
-                    currentRoute === "/deutsch"
+                    currentRoute ===
+                    "/kurs/kaufmann-frau-fur-buromanagement-ihk"
                       ? "active link kurse"
                       : "inActive link kurse"
                   }
@@ -37,7 +38,15 @@ const UmschulungenMenu = () => {
               </Link>
               <Divider />
               <Link href={"/kurs/[kurs]"} as={`/kurs/fahrlehrerausbildung`}>
-                <a> Fahrlehrerausbildung </a>
+                <a
+                  className={
+                    currentRoute === "/kurs/fahrlehrerausbildung"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  Fahrlehrerausbildung
+                </a>
               </Link>
               <Divider />
               <Link
@@ -51,7 +60,15 @@ const UmschulungenMenu = () => {
                     alignItems: "center",
                   }}
                 >
-                  <a>Alle Angebote</a>
+                  <a
+                    className={
+                      currentRoute === "/kategorie/umschulung"
+                        ? "active link kurse"
+                        : "inActive link kurse"
+                    }
+                  >
+                    Alle Angebote
+                  </a>
                   <ArrowRightAltIcon />
                 </div>
               </Link>

@@ -24,7 +24,8 @@ const VermittlungenMenu = () => {
               >
                 <a
                   className={
-                    currentRoute === "/deutsch"
+                    currentRoute ===
+                    "/kurs/vorbereitungslehrgang-fur-buromanagement-industriekaufmann"
                       ? "active link kurse"
                       : "inActive link kurse"
                   }
@@ -34,7 +35,15 @@ const VermittlungenMenu = () => {
               </Link>
               <Divider />
               <Link href={"/kurs/[kurs]"} as={`/kurs/fahrlehrerausbildung`}>
-                <a>Fahrlehrerausbildung</a>
+                <a
+                  className={
+                    currentRoute === "/kurs/fahrlehrerausbildung"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  Fahrlehrerausbildung
+                </a>
               </Link>
             </Categories>
           </TopContainer>

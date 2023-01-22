@@ -27,7 +27,7 @@ const FahrschuleMenu = () => {
               >
                 <a
                   className={
-                    currentRoute === "/deutsch"
+                    currentRoute === "/kurs/lkw-fuhrerschein-schnellkurs-c-ce"
                       ? "active link kurse"
                       : "inActive link kurse"
                   }
@@ -40,18 +40,43 @@ const FahrschuleMenu = () => {
                 href={"/kurs/[kurs]"}
                 as={`/kurs/fahrschulbetriebswirtschaft-bwl`}
               >
-                <a>Fahrschulbetriebswirtschaft</a>
+                <a
+                  className={
+                    currentRoute === "/kurs/fahrschulbetriebswirtschaft-bwl"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  Fahrschulbetriebswirtschaft
+                </a>
               </Link>
               <Divider />
               <Link
                 href={"/kurs/[kurs]"}
                 as={`/kurs/vorbereitungslehrgang-fur-buromanagement-industriekaufmann`}
               >
-                <a>Büromanagement Industriekaufmann/frau</a>
+                <a
+                  className={
+                    currentRoute ===
+                    "/kurs/vorbereitungslehrgang-fur-buromanagement-industriekaufmann"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  Büromanagement Industriekaufmann/frau
+                </a>
               </Link>
               <Divider />
               <Link href={"/kurs/[kurs]"} as={`/kurs/fahrlehrerausbildung`}>
-                <a>Fahrlehrerausbildung</a>
+                <a
+                  className={
+                    currentRoute === "/kurs/fahrlehrerausbildung"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  Fahrlehrerausbildung
+                </a>
               </Link>
               <Divider />
               <Link
@@ -65,7 +90,15 @@ const FahrschuleMenu = () => {
                     alignItems: "center",
                   }}
                 >
-                  <a>Alle Angebote</a>
+                  <a
+                    className={
+                      currentRoute === "/kategorie/fahrschule"
+                        ? "active link kurse"
+                        : "inActive link kurse"
+                    }
+                  >
+                    Alle Angebote
+                  </a>
                   <ArrowRightAltIcon />
                 </div>
               </Link>

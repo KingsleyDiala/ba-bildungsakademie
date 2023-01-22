@@ -24,7 +24,7 @@ const MegaMenu = () => {
               <Link href={"/kurs/[slug]"} as={"/kurs/deutsch-in-der-pflege"}>
                 <a
                   className={
-                    currentRoute === "/deutsch"
+                    currentRoute === "/kurs/deutsch-in-der-pflege"
                       ? "active link kurse"
                       : "inActive link kurse"
                   }
@@ -37,15 +37,42 @@ const MegaMenu = () => {
                 href={"/kurs/[slug]"}
                 as={`/kurs/deutsch-im-beruf-industrie`}
               >
-                <a>Deutsch im Beruf Industrie</a>
+                <a
+                  className={
+                    path === "/kurs/deutsch-im-beruf-industrie"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  Deutsch im Beruf Industrie
+                </a>
               </Link>
               <Divider />
               <Link href={"/kurs/[slug]"} as={`/kurs/deutsch-im-beruf-bau`}>
-                <a>Deutsch im Beruf Bau</a>
+                <a
+                  className={
+                    path === "/kurs/deutsch-im-beruf-bau"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  Deutsch im Beruf Bau
+                </a>
               </Link>
               <Divider />
-              <Link href={"/kurs/[slug]"} as={`/kurs/deutsch-im-beruf-logistik`}>
-                <a>Deutsch im Beruf Logistik</a>
+              <Link
+                href={"/kurs/[slug]"}
+                as={`/kurs/deutsch-im-beruf-logistik`}
+              >
+                <a
+                  className={
+                    path === "/kurs/deutsch-im-beruf-logistik"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  Deutsch im Beruf Logistik
+                </a>
               </Link>
               <Divider />
               <Link href={"/kategorie/[kategorie]"} as={`/kategorie/deutsch`}>
@@ -68,7 +95,7 @@ const MegaMenu = () => {
               <Link href={"/kurs/[slug]"} as={`/kurs/englisch-fur-logistik`}>
                 <a
                   className={
-                    path === "/kategorie/coaching"
+                    path === "/kurs/englisch-fur-logistik"
                       ? "active link kurse"
                       : "inActive link kurse"
                   }
@@ -80,7 +107,7 @@ const MegaMenu = () => {
               <Link href={"/kurs/[slug]"} as={`/kurs/englisch-fur-meetings`}>
                 <a
                   className={
-                    path === "/kategorie/fahrschule"
+                    path === "/kurs/englisch-fur-meetings"
                       ? "active link kurse"
                       : "inActive link kurse"
                   }
@@ -92,7 +119,7 @@ const MegaMenu = () => {
               <Link href={"/kurs/[slug]"} as={`/kurs/technisches-englisch`}>
                 <a
                   className={
-                    path === "/kategorie/weiterbildung"
+                    path === "/kurs/technisches-englisch"
                       ? "active link kurse"
                       : "inActive link kurse"
                   }
@@ -107,7 +134,7 @@ const MegaMenu = () => {
               >
                 <a
                   className={
-                    path === "/kategorie/weiterbildung"
+                    path === "/kurs/englisch-fur-prasentation"
                       ? "active link kurse"
                       : "inActive link kurse"
                   }

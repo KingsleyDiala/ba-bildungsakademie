@@ -126,7 +126,17 @@ const BottomHeader = () => {
                       <div className="category">
                         <ul className="categoryUl">
                           <li>
-                            <p>Sprachen</p>
+                            <p
+                              className={
+                                currentRoute === "/kategorie/sprachen" ||
+                                currentRoute === "/kategorie/deutsch" ||
+                                currentRoute === "/kategorie/englisch"
+                                  ? "active link kurse"
+                                  : "inActive link kurse"
+                              }
+                            >
+                              Sprachen
+                            </p>
                             <ChevronRightIcon />
                             {/* <p style={{ fontSize: "11px" }}>
                               Für Arbeitssuchende & berufstätigen
@@ -134,7 +144,15 @@ const BottomHeader = () => {
                           </li>
                           <Divider orientation="horizontal" flexItem />
                           <li>
-                            <p>Weiterbildungen</p>
+                            <p
+                              className={
+                                currentRoute === "/kategorie/weiterbildung"
+                                  ? "active link kurse"
+                                  : "inActive link kurse"
+                              }
+                            >
+                              Weiterbildungen
+                            </p>
                             <ChevronRightIcon />
                             {/* <p style={{ fontSize: "11px" }}>
                               Geförderte Weiterbildungen für Arbeitslose.
@@ -142,7 +160,15 @@ const BottomHeader = () => {
                           </li>
                           <Divider />
                           <li>
-                            <p>Vermittlungen</p>
+                            <p
+                              className={
+                                currentRoute === "/kategorie/vermittlungen"
+                                  ? "active link kurse"
+                                  : "inActive link kurse"
+                              }
+                            >
+                              Vermittlungen
+                            </p>
                             <ChevronRightIcon />
                           </li>
                           <Divider />
@@ -152,7 +178,15 @@ const BottomHeader = () => {
                           </li>
                           <Divider />
                           <li>
-                            <p>Fahrschule</p>
+                            <p
+                              className={
+                                currentRoute === "/kategorie/fahrschule"
+                                  ? "active link kurse"
+                                  : "inActive link kurse"
+                              }
+                            >
+                              Fahrschule
+                            </p>
                             <ChevronRightIcon />
                             {/* <p style={{ fontSize: "11px" }}>
                               Führerschein für alle Klassen
@@ -160,7 +194,15 @@ const BottomHeader = () => {
                           </li>
                           <Divider />
                           <li>
-                            <p>Umschulungen</p>
+                            <p
+                              className={
+                                currentRoute === "/kategorie/umschulungen"
+                                  ? "active link kurse"
+                                  : "inActive link kurse"
+                              }
+                            >
+                              Umschulungen
+                            </p>
                             <ChevronRightIcon />
                             {/* <p style={{ fontSize: "11px" }}>
                               Einen neuen Berufsabschluss erwerben.
@@ -168,7 +210,15 @@ const BottomHeader = () => {
                           </li>
                           <Divider />
                           <li>
-                            <p>Coaching</p>
+                            <p
+                              className={
+                                currentRoute === "/kategorie/coaching"
+                                  ? "active link kurse"
+                                  : "inActive link kurse"
+                              }
+                            >
+                              Coaching
+                            </p>
                             <ChevronRightIcon />
                             {/* <p style={{ fontSize: "11px" }}>
                               Potenziale erkennen und entfalten.
@@ -176,7 +226,15 @@ const BottomHeader = () => {
                           </li>
                           <Divider />
                           <li>
-                            <p>Existenzgründung</p>
+                            <p
+                              className={
+                                currentRoute === "//kategorie/existenzgrundung"
+                                  ? "active link kurse"
+                                  : "inActive link kurse"
+                              }
+                            >
+                              Existenzgründung
+                            </p>
                             <ChevronRightIcon />
                             {/* <p style={{ fontSize: "11px" }}>
                               Potenziale erkennen und entfalten.
@@ -265,9 +323,7 @@ const BottomHeader = () => {
                   currentRoute === "/faq" ||
                   currentRoute === "/anmeldung" ||
                   currentRoute === "/datenschutz" ||
-                  currentRoute === "/impressum" ||
-                  currentRoute === "/veranstaltungen" ||
-                  currentRoute === "/beratung"
+                  currentRoute === "/impressum"
                     ? "active link"
                     : "inActive link"
                 }
@@ -476,9 +532,9 @@ const NavContainer = styled.section`
     }
   }
   & .active {
-    color: ${({ theme }) => theme.color.lightBlue};
+    color: ${({ theme }) => theme.color.lightBlue} !important;
     &:hover {
-      color: ${({ theme }) => theme.color.lightBlue};
+      color: ${({ theme }) => theme.color.lightBlue} !important;
     }
   }
 

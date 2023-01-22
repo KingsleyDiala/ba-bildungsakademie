@@ -15,7 +15,6 @@ const StyledRating = styled(Rating)({
 });
 
 const BigCourseCard = ({ index, course }) => {
-
   return (
     <Item key={index}>
       <Link href={"/kurs/[slug]"} as={`/kurs/${course.slug}`}>
@@ -50,7 +49,7 @@ const BigCourseCard = ({ index, course }) => {
             {<CategoryIcon />} {course.categories[0].name}
           </p>
         </Link>
-        <h6>{course.courseDate ? course.courseDate : "Sofort"}</h6>
+        <h6>{course.courseDate ? course.courseDate : "Ab sofort"}</h6>
         <StyledRating
           size="medium"
           readOnly
@@ -109,7 +108,7 @@ const ImageContainer = styled.div`
   height: 45%;
   border-radius: 10px;
   overflow: hidden;
-  transition: all .5s ease;
+  transition: all 0.5s ease;
   & .overlay {
     position: absolute;
     width: 100%;
@@ -117,7 +116,7 @@ const ImageContainer = styled.div`
     top: 0;
     left: 0;
     background-color: ${({ theme }) => theme.color.secondary2};
-    opacity: .1;
+    opacity: 0.1;
   }
   & img {
     transition: all 1s ease;
@@ -153,7 +152,7 @@ const TextContainer = styled.div`
     opacity: 0.8;
   }
   & .category {
-    transition: all .3s ease;
+    transition: all 0.3s ease;
     opacity: 1;
     color: ${({ theme }) => theme.color.secondary2};
     &:hover {

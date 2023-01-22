@@ -24,7 +24,7 @@ const AktivierungscenterMenu = () => {
               <Link href={"/kurs/[kurs]"} as={`/kurs/motivations-coaching`}>
                 <a
                   className={
-                    currentRoute === "/deutsch"
+                    currentRoute === "/kurs/motivations-coaching"
                       ? "active link kurse"
                       : "inActive link kurse"
                   }
@@ -34,11 +34,27 @@ const AktivierungscenterMenu = () => {
               </Link>
               <Divider />
               <Link href={"/kurs/[kurs]"} as={`/kurs/bewerbungstraining`}>
-                <a>Bewerbungstraining</a>
+                <a
+                  className={
+                    currentRoute === "/kurs/bewerbungstraining"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  Bewerbungstraining
+                </a>
               </Link>
               <Divider />
               <Link href={"/job-coaching"}>
-                <a>Job Coaching</a>
+                <a
+                  className={
+                    currentRoute === "/job-coaching"
+                      ? "active link kurse"
+                      : "inActive link kurse"
+                  }
+                >
+                  Job Coaching
+                </a>
               </Link>
               <Divider />
               <Link href={"/begleitung-und-coaching"}>
@@ -49,7 +65,15 @@ const AktivierungscenterMenu = () => {
                     alignItems: "center",
                   }}
                 >
-                  <a>Begleitung & Coaching</a>
+                  <a
+                    className={
+                      currentRoute === "/begleitung-und-coaching"
+                        ? "active link kurse"
+                        : "inActive link kurse"
+                    }
+                  >
+                    Begleitung & Coaching
+                  </a>
                   <ArrowRightAltIcon />
                 </div>
               </Link>
@@ -64,7 +88,7 @@ const AktivierungscenterMenu = () => {
               >
                 <a
                   className={
-                    path === "/kategorie/coaching"
+                    path === "/kurs/deutsch-bei-der-arbeit-gastfreundschaft"
                       ? "active link kurse"
                       : "inActive link kurse"
                   }
@@ -73,12 +97,10 @@ const AktivierungscenterMenu = () => {
                 </a>
               </Link>
               <Divider />
-              <Link
-                href={"/stabilisierung-in-eine-beschaftigung"}
-              >
+              <Link href={"/stabilisierung-in-eine-beschaftigung"}>
                 <a
                   className={
-                    path === "/kategorie/fahrschule"
+                    path === "/stabilisierung-in-eine-beschaftigung"
                       ? "active link kurse"
                       : "inActive link kurse"
                   }

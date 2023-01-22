@@ -23,7 +23,7 @@ const MegaMenuLarge = () => {
               <Link href={"/kategorie/[kategorie]"} as={`/kategorie/deutsch`}>
                 <a
                   className={
-                    currentRoute === "/deutsch"
+                    currentRoute === "/kategorie/deutsch"
                       ? "active link kurse"
                       : "inActive link kurse"
                   }
@@ -33,7 +33,7 @@ const MegaMenuLarge = () => {
               </Link>
               <Divider />
               <Link href={"/kategorie/[kategorie]"} as={`/kategorie/englisch`}>
-                <a 
+                <a
                   className={
                     path === "/kategorie/englisch"
                       ? "active link kurse"
@@ -259,7 +259,7 @@ const MegaMenuLarge = () => {
                 </a>
               </Link>
               <Divider />
-              <Link href={"/bildungsgutschein"}>
+              <Link href={"/kurs/fahrlehrerausbildung"}>
                 <a
                   className={
                     path === "/kurs/fahrlehrerausbildung"

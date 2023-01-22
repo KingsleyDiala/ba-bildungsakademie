@@ -197,7 +197,7 @@ export const getCategory = async (slug) => {
           fileName
           url
         }
-        courses {
+        courses(last: 1000, orderBy: publishedAt_DESC) {
           courseHeading
           slug
           excerpt
@@ -230,7 +230,7 @@ export const getCategories = async () => {
 
   const query = gql`
     query {
-      categories(locales: de_DE, first: 1000) {
+      categories(last: 1000, locales: de_DE) {
         name
         slug
       }
