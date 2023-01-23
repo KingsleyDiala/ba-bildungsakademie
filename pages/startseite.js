@@ -18,6 +18,8 @@ import {
   HeroMobile,
   Events,
   Header2,
+  TeacherStudent,
+  Categories
 } from "../src/components/sections/index";
 import {
   getCourses,
@@ -44,6 +46,8 @@ const Home = ({ courses, testimonies, featuredCourses, events }) => {
       <MobileHeader />
       <HeroMobile />
       <BigHero />
+      <TeacherStudent />
+      <Categories />
       <FeaturedCourses courses={featuredCourses.courses} />
       <CourseGrid2 courses={courses.courses} />
       <AboutSection />

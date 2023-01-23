@@ -27,6 +27,7 @@ const FeaturedCourses = ({ courses }) => {
           onMouseLeave={autoplay.current.reset}
           breakpoints={[
             { maxWidth: "md", slideSize: "50%" },
+            { maxWidth: 768, slideSize: "40%", slideGap: 'sm' },
             { maxWidth: "sm", slideSize: "100%", slideGap: "md" },
           ]}
           loop

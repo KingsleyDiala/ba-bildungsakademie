@@ -65,6 +65,12 @@ const Container = styled.div`
       transform: scale(1.05);
     }
   }
+  @media screen and (max-width: 768px) {
+    width: 95%;
+  }
+  @media screen and (max-width: 500px) {
+    width: 100%;
+  }
 `;
 const TextContainer = styled.div`
   color: ${({ theme }) => theme.color.primary};

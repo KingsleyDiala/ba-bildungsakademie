@@ -5,7 +5,7 @@ import { device } from "../../../public/breakpoints";
 import { ContactFormDrawer } from "./index";
 import Link from "next/link";
 
-const ContactModal = () => {
+const ContactModal = ({style}) => {
   const [opened, setOpened] = useState(false);
   const theme = useMantineTheme();
 
@@ -39,7 +39,7 @@ const ContactModal = () => {
         </p>
         <ContactFormDrawer />
       </Modal>
-      <Button onClick={() => setOpened(true)}>Jetzt anmelden!</Button>
+      <Button style={style} onClick={() => setOpened(true)}>Jetzt anmelden!</Button>
     </>
   );
 };
