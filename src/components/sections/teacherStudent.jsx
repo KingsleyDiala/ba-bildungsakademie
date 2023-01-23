@@ -83,6 +83,7 @@ const Container = styled.div`
   padding: 150px 0 100px 0;
   & h4 {
     margin: 0;
+    color: ${({ theme }) => theme.color.secondary};
   }
   & h5 {
     margin: 0;

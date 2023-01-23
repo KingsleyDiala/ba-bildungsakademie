@@ -40,9 +40,10 @@ const Container = styled.div`
     font-size: 1.6rem;
     margin-top: 1rem;
     cursor: pointer;
-    transition: all .4s ease;
+    transition: all 0.4s ease;
+    color: ${({ theme }) => theme.color.secondary2};
     &:hover {
-      color: ${({ theme }) => theme.color.secondary2};
+      color: ${({ theme }) => theme.color.secondary};
     }
   }
   @media screen and (max-width: 766px) {
