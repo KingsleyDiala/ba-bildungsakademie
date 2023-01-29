@@ -63,27 +63,24 @@ const FahrschuleMenu = () => {
                 </a>
               </Link> */}
               <Divider />
-              <Link passHref href={"https://www.ba-fahrschule.de"}>
-                <div
-                  style={{
-                    display: "flex",
-                    justifyContent: "space-between",
-                    alignItems: "center",
-                  }}
-                >
-                  <a
-                    className={
-                      currentRoute === "/kategorie/fahrschule"
-                        ? "active link kurse"
-                        : "inActive link kurse"
-                    }
-                    target={"_blank"}
-                    rel="noopener noreferrer"
+              <Link
+                passHref
+                href={
+                  "https://www.ba-fahrschule.de/index.php/fuehrerscheinklassen"
+                }
+              >
+                <a target={"_blank"} rel="noopener noreferrer">
+                  <div
+                    style={{
+                      display: "flex",
+                      justifyContent: "space-between",
+                      alignItems: "center",
+                    }}
                   >
                     Alle Angebote
-                  </a>
-                  <ArrowRightAltIcon />
-                </div>
+                    <ArrowRightAltIcon />
+                  </div>
+                </a>
               </Link>
               <Divider />
             </Categories>

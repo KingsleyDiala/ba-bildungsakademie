@@ -13,13 +13,14 @@ const Websites = () => {
       <Container>
         {/* ==================== BILDUNGSAKADEMIE ==================== */}
         <Item>
-          <Link style={{cursor: 'pointer'}} href={"/startseite"}>
+          <Link href={"/startseite"}>
             <TopContainer
               style={{
                 backgroundImage: "url(/assets/slider-2.jpg)",
                 backgroundPosition: "center",
                 backgroundRepeat: "no-repeat",
                 backgroundSize: "cover",
+                cursor: 'pointer'
               }}
             >
               <OverLay
