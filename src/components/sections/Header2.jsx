@@ -388,8 +388,15 @@ const BottomHeader = () => {
                 <UilFacebookF size={20} />
               </a>
             </Link>
-            <Link href={'#'}>
-              <UilLinkedin size={20} />
+            <Link
+              passHref
+              href={
+                "https://www.linkedin.com/company/ba-english-communication-training-gmbh/"
+              }
+            >
+              <a target={'_blank'} rel='noopener noreferrer'>
+                <UilLinkedin size={20} />
+              </a>
             </Link>
             <Link
               passHref

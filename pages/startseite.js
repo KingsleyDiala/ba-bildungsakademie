@@ -48,7 +48,6 @@ const Home = ({ courses, testimonies, featuredCourses, events }) => {
       <BigHero />
       <FeaturedCourses courses={featuredCourses.courses} />
       <Categories />
-      <TeacherStudent />
       <CourseGrid2 courses={courses.courses} />
       <AboutSection />
       <OurMethod />
@@ -63,6 +62,7 @@ const Home = ({ courses, testimonies, featuredCourses, events }) => {
       <Testimonial2 testimonies={testimonies.testimonies} />
       <ContactSection />
       <CallToAction />
+      <TeacherStudent />
       <Newsletter />
       <TopFooter />
       <MiddleFooter />
