@@ -69,7 +69,7 @@ const Categories = () => {
                 title={"Vermittlung"}
                 text={"2 + Angebote verfügbar"}
                 src={"/assets/icons/vermittlung.png"}
-                as="/kategorie/vermittlungen"
+                as="/kategorie/arbeitsvermittlung"
                 href={"/kategorie/[kategorie]"}
               />
             </Carousel.Slide>
