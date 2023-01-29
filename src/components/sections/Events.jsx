@@ -66,7 +66,7 @@ const Section = styled.section`
   }
 `;
 const Container = styled.div`
-  padding: 100px 0;
+  padding: 100px 0 50px 0;
   max-width: 1140px;
   width: 80%;
   height: fit-content;

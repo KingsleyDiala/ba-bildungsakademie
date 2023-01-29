@@ -60,9 +60,9 @@ const Home = ({ courses, testimonies, featuredCourses, events }) => {
         itemNumber={4}
       />
       <Testimonial2 testimonies={testimonies.testimonies} />
-      <CallToAction />
       <ContactSection />
       <TeacherStudent />
+      <CallToAction />
       <Newsletter />
       <TopFooter />
       <MiddleFooter />
