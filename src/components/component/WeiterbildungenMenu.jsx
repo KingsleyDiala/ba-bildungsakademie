@@ -37,10 +37,13 @@ const WeiterbildungenMenu = () => {
                 </a>
               </Link>
               <Divider />
-              <Link href={"/kurs/[kurs]"} as={`/kurs/fortbildung-lkw-bkrfqg`}>
+              <Link
+                href={"/kurs/[kurs]"}
+                as={`/kurs/fortbildung-bkrfqg-modul-95`}
+              >
                 <a
                   className={
-                    currentRoute === "/kurs/fortbildung-lkw-bkrfqg"
+                    currentRoute === "/kurs/fortbildung-bkrfqg-modul-95"
                       ? "active link kurse"
                       : "inActive link kurse"
                   }
