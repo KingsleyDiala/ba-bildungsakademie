@@ -77,7 +77,7 @@ const Container = styled.div`
   display: flex;
   flex-direction: column;
   row-gap: 1rem;
-  padding: 100px 0 50px 0;
+  padding: 200px 0 50px 0;
   & h4 {
     margin: 0;
     color: ${({ theme }) => theme.color.secondary};

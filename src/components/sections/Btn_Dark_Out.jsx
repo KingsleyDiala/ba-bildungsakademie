@@ -1,13 +1,14 @@
 import React from 'react'
 import styled from 'styled-components';
+import Link from 'next/link';
 
-const BtnDarkOutline = ({ text }) => {
+const BtnDarkOutline = ({ text, link }) => {
 
   return (
     <Container>
-      {text}
+      <Link href={link}>{text}</Link>
     </Container>
-  )
+  );
 }
 
 export default BtnDarkOutline;
