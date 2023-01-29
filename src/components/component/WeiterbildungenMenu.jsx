@@ -133,7 +133,7 @@ export default WeiterbildungenMenu;
 
 // =================== STYLED COMPONENTS =====================
 const Box = styled.div`
-  width: 460px;
+  width: 500px;
   height: fit-content;
   border-radius: 15px;
   position: relative;
@@ -165,7 +165,7 @@ const Container = styled.div`
   border-radius: 15px;
 `;
 const BoxLeft = styled.div`
-  width: 65%;
+  width: 70%;
   height: 100%;
   position: relative;
   display: flex;
@@ -201,7 +201,7 @@ const TopContainer = styled.div`
   }
 `;
 const Categories = styled.div`
-  width: 200px;
+  width: 250px;
   display: flex;
   flex-direction: column;
   justify-content: center;

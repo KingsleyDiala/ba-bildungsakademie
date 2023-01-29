@@ -383,9 +383,24 @@ const BottomHeader = () => {
           <RightContainer>
             <Link href={"/kontakt"}> Kontakt </Link>
             <Link href={"/impressum"}>Impressum</Link>
-            <UilFacebookF size={20} />
-            <UilLinkedin size={20} />
-            <UilWhatsapp size={20} />
+            <Link passHref href={"https://www.facebook.com/BABildungsakademie"}>
+              <a target={"_blank"} rel="noopner noreferrer">
+                <UilFacebookF size={20} />
+              </a>
+            </Link>
+            <Link href={'#'}>
+              <UilLinkedin size={20} />
+            </Link>
+            <Link
+              passHref
+              href={
+                "https://l.facebook.com/l.php?u=https%3A%2F%2Fapi.whatsapp.com%2Fsend%3Fphone%3D%252B4915151198222%26fbclid%3DIwAR0rj0TBr56kdV0gUzHk3Celxzspe-IHNheKgasM9mRhIusZ9nNCiOTli98&h=AT3VPj3S4WXw_aITkV-GLXtsiIYfKraO751wOrbE6DeZXuckzrxc-UuOVIqaZw16X_TjOMoMA_F7TnxveYbOKlixyzkvV7N9IgU0kgNQCuRkaPkR7Fx6ks-eiWvY0w64h9U-ZAZsyfJzC-75ZcREjWCwZdM"
+              }
+            >
+              <a target={"_blank"} rel="noopener noreferrer">
+                <UilWhatsapp size={20} />
+              </a>
+            </Link>
           </RightContainer>
         </div>
       </BottomContainer>

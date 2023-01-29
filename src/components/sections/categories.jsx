@@ -131,7 +131,7 @@ const Container = styled.div`
   display: flex;
   flex-direction: column;
   row-gap: 1rem;
-  padding: 0px 0 0px 0;
+  padding: 100px 0 0px 0;
   & h4 {
     margin: 0;
   }

@@ -46,9 +46,9 @@ const Home = ({ courses, testimonies, featuredCourses, events }) => {
       <MobileHeader />
       <HeroMobile />
       <BigHero />
-      <TeacherStudent />
-      <Categories />
       <FeaturedCourses courses={featuredCourses.courses} />
+      <Categories />
+      <TeacherStudent />
       <CourseGrid2 courses={courses.courses} />
       <AboutSection />
       <OurMethod />

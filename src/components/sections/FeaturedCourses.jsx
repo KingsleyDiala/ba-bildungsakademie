@@ -54,6 +54,7 @@ export default FeaturedCourses;
 
 // ======================== STYLED COMPONENTS =================
 const Section = styled.section`
+  padding-top: 50px;
   width: 100%;
   height: fit-content;
   display: flex;

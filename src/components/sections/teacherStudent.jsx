@@ -50,8 +50,8 @@ const TeacherStudent = () => {
             </ImageContainer>
             <h4>Möchten Sie hier lernen?</h4>
             <p>
-              Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed di
-              nonumy eirmod tempor invidunt ut labore et dolore magn aliq erat.
+              Wir sind ein globales Team mit einer Philosophie, die leidenschaftliche Menschen ermutigt, Spaß zu haben und kreativ zu
+              sein.
             </p>
             <ContactModal style={style}>Kontaktaufnahme</ContactModal>
           </Box>
@@ -77,7 +77,7 @@ const Container = styled.div`
   display: flex;
   flex-direction: column;
   row-gap: 1rem;
-  padding: 150px 0 100px 0;
+  padding: 100px 0 50px 0;
   & h4 {
     margin: 0;
     color: ${({ theme }) => theme.color.secondary};
