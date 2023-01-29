@@ -18,33 +18,30 @@ const VermittlungenMenu = () => {
             <Categories>
               <h6>VERMITTLUNGEN</h6>
 
-              <Link
-                href={"/kurs/[kurs]"}
-                as={`/kurs/vorbereitungslehrgang-fur-buromanagement-industriekaufmann`}
-              >
+              <Link href={"/job-coaching"}>
                 <a
                   className={
-                    currentRoute ===
-                    "/kurs/vorbereitungslehrgang-fur-buromanagement-industriekaufmann"
+                    currentRoute === "/job-coaching"
                       ? "active link kurse"
                       : "inActive link kurse"
                   }
                 >
-                  Büromanagement für Industriekaufmamm/-frau
+                  Job Coaching
                 </a>
               </Link>
               <Divider />
-              <Link href={"/kurs/[kurs]"} as={`/kurs/fahrlehrerausbildung`}>
+              <Link href={"/stabilisierung-in-eine-beschaftigung"}>
                 <a
                   className={
-                    currentRoute === "/kurs/fahrlehrerausbildung"
+                    currentRoute === "/stabilisierung-in-eine-beschaftigung"
                       ? "active link kurse"
                       : "inActive link kurse"
                   }
                 >
-                  Fahrlehrerausbildung
+                  Stabilisierung einer Beschäftigung
                 </a>
               </Link>
+              <Divider />
             </Categories>
           </TopContainer>
         </BoxLeft>

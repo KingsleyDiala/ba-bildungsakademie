@@ -33,18 +33,6 @@ const ExistenzgrundungMenu = () => {
                 </a>
               </Link>
               <Divider />
-              <Link href={"/stabilisierung-in-eine-beschaftigung"}>
-                <a
-                  className={
-                    currentRoute === "/stabilisierung-in-eine-beschaftigung"
-                      ? "active link kurse"
-                      : "inActive link kurse"
-                  }
-                >
-                  Stabilisierung einer Beschäftigung
-                </a>
-              </Link>
-              <Divider />
             </Categories>
           </TopContainer>
         </BoxLeft>

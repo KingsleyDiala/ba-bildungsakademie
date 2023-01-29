@@ -13,32 +13,34 @@ const Websites = () => {
       <Container>
         {/* ==================== BILDUNGSAKADEMIE ==================== */}
         <Item>
-          <TopContainer
-            style={{
-              backgroundImage: "url(/assets/slider-2.jpg)",
-              backgroundPosition: "center",
-              backgroundRepeat: "no-repeat",
-              backgroundSize: "cover",
-            }}
-          >
-            <OverLay
+          <Link style={{cursor: 'pointer'}} href={"/startseite"}>
+            <TopContainer
               style={{
-                background:
-                  "linear-gradient(90deg, rgba(28, 181, 224, .5) 0%, rgba(0, 8, 81, .5) 100%)",
+                backgroundImage: "url(/assets/slider-2.jpg)",
+                backgroundPosition: "center",
+                backgroundRepeat: "no-repeat",
+                backgroundSize: "cover",
               }}
             >
-              <h5>Bildungsakademie</h5>
-            </OverLay>
-            <ImageContainer className="hover">
-              <Image
-                width={160}
-                height={60}
-                objectFit="contain"
-                alt="Bildungsakademie Logo"
-                src={"/assets/BALogo.png"}
-              />
-            </ImageContainer>
-          </TopContainer>
+              <OverLay
+                style={{
+                  background:
+                    "linear-gradient(90deg, rgba(28, 181, 224, .5) 0%, rgba(0, 8, 81, .5) 100%)",
+                }}
+              >
+                <h5>Bildungsakademie</h5>
+              </OverLay>
+              <ImageContainer className="hover">
+                <Image
+                  width={160}
+                  height={60}
+                  objectFit="contain"
+                  alt="Bildungsakademie Logo"
+                  src={"/assets/BALogo.png"}
+                />
+              </ImageContainer>
+            </TopContainer>
+          </Link>
 
           <BottomContainer>
             <h4> Bildungsakademie</h4>
@@ -67,12 +69,12 @@ const Websites = () => {
                 </Link>
               </ContainerLeft>
               <ContainerRight>
-                <Link as={'/kurs/sprache'} href={"kurs/[slug"}>
+                <Link as={"/kurs/sprache"} href={"kurs/[slug"}>
                   <p>
                     <ArrowRightIcon /> Sprache
                   </p>
                 </Link>
-                <Link href={'/fahrschule'} >
+                <Link href={"/fahrschule"}>
                   <p>
                     <ArrowRightIcon /> Fahrschule
                   </p>
@@ -112,32 +114,36 @@ const Websites = () => {
 
         {/* ==================== FAHRSCHULE ==================== */}
         <Item style={{ backgroundColor: "#d6fbf6" }}>
-          <TopContainer
-            style={{
-              backgroundImage: "url(/assets/hero3.jpeg)",
-              backgroundPosition: "center",
-              backgroundRepeat: "no-repeat",
-              backgroundSize: "cover",
-            }}
-          >
-            <OverLay
-              style={{
-                background:
-                  "linear-gradient(90deg, rgba(0, 210, 255, .5) 0%, rgba(0, 201, 255, .5) 100%)",
-              }}
-            >
-              <h5>Fahrshcule</h5>
-            </OverLay>
-            <ImageContainer className="hover">
-              <Image
-                width={160}
-                height={60}
-                objectFit="contain"
-                alt="Fahrschule Logo"
-                src={"/assets/Logo BA FS.png"}
-              />
-            </ImageContainer>
-          </TopContainer>
+          <Link passHref href={"https://www.ba-fahrschule.de"}>
+            <a target={"_blank"} rel="noopener noreferrer">
+              <TopContainer
+                style={{
+                  backgroundImage: "url(/assets/hero3.jpeg)",
+                  backgroundPosition: "center",
+                  backgroundRepeat: "no-repeat",
+                  backgroundSize: "cover",
+                }}
+              >
+                <OverLay
+                  style={{
+                    background:
+                      "linear-gradient(90deg, rgba(0, 210, 255, .5) 0%, rgba(0, 201, 255, .5) 100%)",
+                  }}
+                >
+                  <h5>Fahrshcule</h5>
+                </OverLay>
+                <ImageContainer className="hover">
+                  <Image
+                    width={160}
+                    height={60}
+                    objectFit="contain"
+                    alt="Fahrschule Logo"
+                    src={"/assets/Logo BA FS.png"}
+                  />
+                </ImageContainer>
+              </TopContainer>
+            </a>
+          </Link>
 
           <BottomContainer>
             <h4> BA Fahrschule </h4>
@@ -191,32 +197,36 @@ const Websites = () => {
 
         {/* ==================== PFLEGE ==================== */}
         <Item style={{ backgroundColor: "#fcecf0" }}>
-          <TopContainer
-            style={{
-              backgroundImage: "url('/assets/hero mobile4.jpg')",
-              backgroundPosition: "center",
-              backgroundRepeat: "no-repeat",
-              backgroundSize: "cover",
-            }}
-          >
-            <OverLay
-              style={{
-                background:
-                  "linear-gradient(90deg, rgba(252, 70, 107, .5) 0%, rgba(63, 94, 251, .5) 100%)",
-              }}
-            >
-              <h5>Pflege</h5>
-            </OverLay>
-            <ImageContainer className="hover">
-              <Image
-                width={160}
-                height={60}
-                objectFit="contain"
-                alt="Fahrschule Logo"
-                src={"/assets/BA Pflege Logo.png"}
-              />
-            </ImageContainer>
-          </TopContainer>
+          <Link passHref href={"https://www.ba-pflege.de"}>
+            <a target={"_blank"} rel="noopener noreferrer">
+              <TopContainer
+                style={{
+                  backgroundImage: "url('/assets/hero mobile4.jpg')",
+                  backgroundPosition: "center",
+                  backgroundRepeat: "no-repeat",
+                  backgroundSize: "cover",
+                }}
+              >
+                <OverLay
+                  style={{
+                    background:
+                      "linear-gradient(90deg, rgba(252, 70, 107, .5) 0%, rgba(63, 94, 251, .5) 100%)",
+                  }}
+                >
+                  <h5>Pflege</h5>
+                </OverLay>
+                <ImageContainer className="hover">
+                  <Image
+                    width={160}
+                    height={60}
+                    objectFit="contain"
+                    alt="Fahrschule Logo"
+                    src={"/assets/BA Pflege Logo.png"}
+                  />
+                </ImageContainer>
+              </TopContainer>
+            </a>
+          </Link>
 
           <BottomContainer>
             <h4>BA Pflege</h4>

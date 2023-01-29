@@ -21,7 +21,7 @@ const FahrschuleMenu = () => {
             <Categories>
               <h6>FAHRSCHULE</h6>
 
-              <Link
+              {/* <Link
                 href={"/kurs/[kurs]"}
                 as={`/kurs/lkw-fuhrerschein-schnellkurs-c-ce`}
               >
@@ -61,12 +61,9 @@ const FahrschuleMenu = () => {
                 >
                   Fahrlehrerausbildung
                 </a>
-              </Link>
+              </Link> */}
               <Divider />
-              <Link
-                href={"/kategorie/[kategorie]"}
-                as={`/kategorie/fahrschule`}
-              >
+              <Link passHref href={"https://www.ba-fahrschule.de"}>
                 <div
                   style={{
                     display: "flex",
@@ -80,12 +77,15 @@ const FahrschuleMenu = () => {
                         ? "active link kurse"
                         : "inActive link kurse"
                     }
+                    target={"_blank"}
+                    rel="noopener noreferrer"
                   >
                     Alle Angebote
                   </a>
                   <ArrowRightAltIcon />
                 </div>
               </Link>
+              <Divider />
             </Categories>
           </TopContainer>
         </BoxLeft>

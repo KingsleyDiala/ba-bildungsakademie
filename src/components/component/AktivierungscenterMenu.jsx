@@ -104,7 +104,7 @@ const AktivierungscenterMenu = () => {
             </Categories>
 
             <Categories>
-              <h6>MAßNAHMEN</h6>
+              <h6>COACHING</h6>
 
               <Link
                 href={"/kurs/[kurs]"}
@@ -121,7 +121,7 @@ const AktivierungscenterMenu = () => {
                 </a>
               </Link>
               <Divider />
-              <Link href={"/stabilisierung-in-eine-beschaftigung"}>
+              {/* <Link href={"/stabilisierung-in-eine-beschaftigung"}>
                 <a
                   className={
                     path === "/stabilisierung-in-eine-beschaftigung"
@@ -132,7 +132,7 @@ const AktivierungscenterMenu = () => {
                   Stabilisierung einer Beschäftigung
                 </a>
               </Link>
-              <Divider />
+              <Divider /> */}
               <Link href={"/kurs/aktivierungsmassnahme-gastronomie"}>
                 <a
                   className={

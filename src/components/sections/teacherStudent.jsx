@@ -34,10 +34,7 @@ const TeacherStudent = () => {
               />
             </ImageContainer>
             <h4>Möchten Sie hier unterrichten?</h4>
-            <p>
-              Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed di
-              nonumy eirmod tempor invidunt ut labore et dolore magn aliq erat.
-            </p>
+            <p>Werden Sie einer unserer kompetenten Ausbilder bundesweit.</p>
             <Link href={"/kontakt"}>
               <TeacherButton>Kontaktaufnahme</TeacherButton>
             </Link>

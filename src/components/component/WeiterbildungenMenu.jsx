@@ -23,32 +23,29 @@ const WeiterbildungenMenu = () => {
 
               <Link
                 href={"/kurs/[kurs]"}
-                as={`/kurs/vorbereitungslehrgang-fur-buromanagement-industriekaufmann`}
+                as={`/kurs/beschleunigte-grundqualifikation-lkw`}
               >
                 <a
                   className={
                     currentRoute ===
-                    "/kurs/vorbereitungslehrgang-fur-buromanagement-industriekaufmann"
+                    "/kurs/beschleunigte-grundqualifikation-lkw"
                       ? "active link kurse"
                       : "inActive link kurse"
                   }
                 >
-                  Pflegehelfer
+                  Beschleunigte Grundqualifikation - LKW
                 </a>
               </Link>
               <Divider />
-              <Link
-                href={"/kurs/[kurs]"}
-                as={`/kurs/fahrschulbetriebswirtschaft-bwl`}
-              >
+              <Link href={"/kurs/[kurs]"} as={`/kurs/fortbildung-lkw-bkrfqg`}>
                 <a
                   className={
-                    currentRoute === "/kurs/fahrschulbetriebswirtschaft-bwl"
+                    currentRoute === "/kurs/fortbildung-lkw-bkrfqg"
                       ? "active link kurse"
                       : "inActive link kurse"
                   }
                 >
-                  Fahrschulbetriebswirtschaft
+                  Fortbildung Lkw BKrFQG
                 </a>
               </Link>
               <Divider />
