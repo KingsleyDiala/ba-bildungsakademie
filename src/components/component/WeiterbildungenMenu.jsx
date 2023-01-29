@@ -48,7 +48,7 @@ const WeiterbildungenMenu = () => {
                       : "inActive link kurse"
                   }
                 >
-                  Fortbildung Lkw BKrFQG
+                  Fortbildung BKrFQG - Modul 95
                 </a>
               </Link>
               <Divider />
@@ -68,15 +68,18 @@ const WeiterbildungenMenu = () => {
                 </a>
               </Link>
               <Divider />
-              <Link href={"/kurs/[kurs]"} as={`/kurs/fortbildung-bus-bkrfqg`}>
+              <Link
+                href={"/kurs/[kurs]"}
+                as={`/kurs/lkw-fuhrerschein-schnellkurs-c-ce`}
+              >
                 <a
                   className={
-                    currentRoute === "/kurs/fortbildung-bus-bkrfqg"
+                    currentRoute === `/kurs/lkw-fuhrerschein-schnellkurs-c-ce`
                       ? "active link kurse"
                       : "inActive link kurse"
                   }
                 >
-                  Fortbildung Bus BKrFQG
+                  LKW-Führerschein Schnellkurs (C/CE)
                 </a>
               </Link>
               <Divider />
