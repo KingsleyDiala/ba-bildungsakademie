@@ -1,4 +1,3 @@
-import { height, padding, width } from "@mui/system";
 import React from "react";
 import CookieConsent from "react-cookie-consent";
 import styled from "styled-components";
@@ -14,7 +13,7 @@ const Cookies = () => {
         buttonText="Einverstanden"
         cookieName="ConsentToCookies"
         style={{
-          background: "#00062D",
+          background: "rgba(0, 6, 45, 1)",
           padding: "10px 30px",
         }}
         buttonStyle={{
@@ -28,7 +27,7 @@ const Cookies = () => {
         declineButtonStyle={{
           margin: "10px 10px 10px 0",
         }}
-        expires={7}
+        expires={30}
       >
         Wir verwenden Cookies, um unsere Website und unseren Service zu
         optimieren.
@@ -43,7 +42,6 @@ const Container = styled.div`
     padding: 15px 30px !important;
     width: 95% !important;
     height: fit-content;
-    top: 90%;
     left: 50%;
     transform: translate(2%, 0%);
     border-radius: 60px;
@@ -65,9 +63,9 @@ const Container = styled.div`
       margin-bottom: 2%;
       width: 95% !important;
       height: fit-content;
-      top: 50%;
       left: 50%;
-      transform: translate(3%, 90%);
+      transform: translate(3%, 0%);
+      padding: 15px 20px !important;
     }
   }
 `;
