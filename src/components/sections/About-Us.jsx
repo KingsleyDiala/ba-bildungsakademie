@@ -11,17 +11,24 @@ const AboutSection = () => {
         <LeftContainer>
           <h3> Über uns </h3>
           <p className="top">
-            Die BA Bildungsakademie hat Ausbilder in ganz Deutschland. Unser
-            Netzwerk an kompetenten Sprachtrainern macht uns zu einem starken
-            und bundesweiten Partner für Sie. Unser Ziel ist es, Ihnen die
-            Weiterbildung in Ihrem Unternehmen so einfach wie möglich zu machen
-            und wie Sie Ihre Sprachkenntnisse am besten verbessern können.
+            BA Bildungsakademie GmbH ist ein AZAV und ISO 9001 zertifizierte
+            Bildungsinstitut, das sich auf die Aktivierung von
+            Langzeitarbeitslosen, Arbeitssuchenden und Personen, die einen neuen
+            Beruf ergreifen wollen, konzentriert. In unserer Bildungsakademie
+            haben wir eine Fahrschulabteilung, in der wir Teilnehmer für die
+            Logistikbranche qualifizieren. In der Fahrschulabteilung der BA
+            Bildungsakademie GmbH bilden wir Teilnehmer aus, die die Logistik
+            Qualifizierungsmaßnahmen mit die Folgen Führerscheine erwerben
+            möchten:
           </p>
 
           <p className="bottom">
-            Wir haben Erfahrung mit Menschen aus allen Berufsgruppen und daher
-            die richtigen Fähigkeiten, um Sie professionell und individuell
-            durch einen bestimmten Kurs zu führen.
+            Klasse B und BE, Klasse C und CE, Klasse A - alle A-Klassen,
+            Gabelstapler, Kran etc.
+          </p>
+          <p className="bottom">
+            Die BA Bildungsakademie GmbH verfügt über Qualifizierungsmaßnahmen,
+            die Führerscheine für relevante Berufe beinhalten.
           </p>
         </LeftContainer>
 

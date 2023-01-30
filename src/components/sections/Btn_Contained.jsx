@@ -4,10 +4,10 @@ import Link from 'next/link';
 
 const BtnContained = ({ link, text }) => {
   return (
-    <Container>
-      <Link href={link}>{text}</Link>
-    </Container>
-  )
+    <Link href={link}>
+      <Container>{text}</Container>
+    </Link>
+  );
 }
 
 export default BtnContained;

@@ -27,11 +27,10 @@ import styled from 'styled-components';
 const BtnOutlined = ({ text, link }) => {
 
   return (
-    <Container>
-      <Link href={link}>{text}</Link>
-      
-    </Container>
-  )
+    <Link href={link}>
+      <Container>{text}</Container>
+    </Link>
+  );
 }
 
 export default BtnOutlined;

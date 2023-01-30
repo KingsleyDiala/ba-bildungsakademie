@@ -16,16 +16,17 @@ const OurMethod = () => {
         <LeftContainer>
           <h3> Unsere Lehrmethode </h3>
           <p className="top">
-            Wir bemühen uns, das Sprachenlernen zu einem schöneren,
-            unterhaltsameren und interaktiveren Prozess zu machen.
+            Wollen Sie voller Selbstbewusstsein Ihre eigenen Ideen in die Tat
+            umsetzen und genau das tun, was Ihnen Spaß macht und dabei auch noch
+            Geld verdienen?
           </p>
           <p className="bottom">
-            Die BA Bildungsakademie ist die richtige Institution für Sie. Wir
-            bieten Ihnen eine maßgeschneiderte Sprachausbildung, die sich
-            ausschließlich an Ihre individuellen und geschäftlichen Bedürfnisse
-            anpasst ist. Unsere langjährigen Erfahrungen im Training und
-            Coaching von nicht-muttersprachlichen englischen und
-            deutschsprachigen Fachkräften machen unseren Erfolg aus.
+            Unsere Lehrmethoden gestalten sich individuell und Sie werden
+            persönlich von unserem kompetenten Team auf Ihrem Weg begleitet.
+            Egal, ob Sie sich beruflich weiterqualifizieren wollen oder eine
+            Umschulung als Sprungbrett für Ihre berufliche Zukunft nutzen
+            möchten.Besuchen Sie unsere Bildungsakademie und lassen Sie sich
+            beraten.
           </p>
 
           <BtnDarkOutline link={"/uber-uns"} text={"Mehr Erfahren"} />
