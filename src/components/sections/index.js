@@ -52,3 +52,4 @@ export { default as TeacherStudent } from "./teacherStudent";
 export { default as BtnDarkOutline } from "./Btn_Dark_Out";
 export { default as BtnContained } from "./Btn_Contained";
 export { default as Categories } from "./categories";
+export { default as Cookies } from "./Cookies";

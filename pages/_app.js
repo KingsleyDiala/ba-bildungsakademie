@@ -5,6 +5,7 @@ import "slick-carousel/slick/slick-theme.css";
 // eslint-disable-next-line
 import "swiper/css/bundle";
 import CssBaseline from '@mui/material/CssBaseline';
+import { Cookies } from '../src/components/sections';
 
 
 
@@ -26,8 +27,8 @@ function MyApp({ Component, pageProps }) {
   return (
     <ThemeProvider theme={theme}>
       <CssBaseline>
+        <Cookies />
           <Component {...pageProps} />
-        
       </CssBaseline>
     </ThemeProvider>
   );
