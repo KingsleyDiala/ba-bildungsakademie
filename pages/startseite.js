@@ -73,7 +73,7 @@ const Home = ({ courses, testimonies, featuredCourses, events }) => {
 
 export default Home;
 
-export async function getStaticProps() {
+export async function getServerSideProps() {
   const courses = (await getCourses()) || [];
   const testimonies = (await getTestimonials()) || [];
   const featuredCourses = (await getFeaturedCourses()) || [];
@@ -86,6 +86,5 @@ export async function getStaticProps() {
       featuredCourses: featuredCourses,
       events: events,
     },
-    revalidate: 1,
   };
 }

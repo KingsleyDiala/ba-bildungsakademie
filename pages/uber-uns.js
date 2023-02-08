@@ -61,7 +61,7 @@ export default About;
 
 // ==================== FETCH DATA FROM API =============
 
-export const getStaticProps = async () => {
+export const getServerSideProps = async () => {
   const testimonies = (await getTestimonials()) || [];
   const featuredCourses = (await getFeaturedCourses()) || [];
 

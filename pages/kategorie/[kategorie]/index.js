@@ -48,7 +48,7 @@ const Kategorie = ({ categories }) => {
 
 export default Kategorie;
 
-export async function getStaticProps({ params }) {
+export async function getServerSideProps({ params }) {
   const slug = params.kategorie;
   const categories = (await getCategory(slug)) || [];
 

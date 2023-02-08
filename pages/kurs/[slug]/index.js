@@ -121,7 +121,7 @@ const getCourseDetails = async (slug) => {
 //   };
 // };
 
-export const getStaticProps = async ({ params }) => {
+export const getServerSideProps = async ({ params }) => {
   const slug = params.slug;
   const course = (await getCourseDetails(slug)) || [];
   const courses = (await getCourses()) || [];

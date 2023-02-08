@@ -43,7 +43,7 @@ export default Faq;
 
 // ==================== FETCH DATA FROM API =============
 
-export const getStaticProps = async () => {
+export const getServerSideProps = async () => {
   const faqs = (await getFaqs()) || [];
 
   return {
