@@ -10,7 +10,6 @@ import CalendarMonthIcon from "@mui/icons-material/CalendarMonth";
 import { Divider } from "@mantine/core";
 import Link from "next/link";
 
-
 const StyledRating = styled(Rating)({
   "& .MuiRating-iconFilled": {
     color: "#9093a0",
@@ -18,7 +17,6 @@ const StyledRating = styled(Rating)({
 });
 
 const EventCard = ({ event }) => {
-
   let date = new Date(event.dateAndTime);
   const options = {
     weekday: "long",
@@ -26,8 +24,6 @@ const EventCard = ({ event }) => {
     month: "numeric",
     day: "numeric",
   };
-  
-
 
   return (
     <Container>
@@ -42,7 +38,7 @@ const EventCard = ({ event }) => {
         />
       </FirstContainer>
       <SecondContainer>
-        <Link href={"/kurs/[slug]"} as={`/kurs/${event.courses.slug}`}>
+        <Link href={`/kurs/${event.courses.slug}`}>
           <a>
             <h5>{event.eventName}</h5>
           </a>
@@ -58,7 +54,7 @@ const EventCard = ({ event }) => {
       </SecondContainer>
       <Divider className="divider" orientation="vertical" />
       <ThirdContainer>
-        <Link href={"/kurs/[slug]"} as={`/kurs/${event.courses.slug}`}>
+        <Link href={`/kurs/${event.courses.slug}`}>
           <a>
             <h4>{event.courses.courseHeading}</h4>
           </a>
@@ -83,9 +79,6 @@ const EventCard = ({ event }) => {
 };
 
 export default EventCard;
-
-
-
 
 // ================= STYLED COMPONENT ===================
 const Container = styled.div`
@@ -212,7 +205,7 @@ const ThirdContainer = styled.div`
   }
   & h4 {
     margin: 0 0 2rem 0;
-    transition: all .2s ease;
+    transition: all 0.2s ease;
     &:hover {
       color: ${({ theme }) => theme.color.secondary2};
     }

@@ -5,12 +5,10 @@ import { Divider } from "@mui/material";
 import Link from "next/link";
 import { useRouter } from "next/router";
 
-
 const MegaMenuLarge = () => {
   const router = useRouter();
   const currentRoute = router.pathname;
   const path = router.asPath;
-
 
   return (
     <Box className="megaMenu">
@@ -20,7 +18,7 @@ const MegaMenuLarge = () => {
             <Categories style={{ width: "150px" }}>
               <h6>KATEGORIEN</h6>
 
-              <Link href={"/kategorie/[kategorie]"} as={`/kategorie/deutsch`}>
+              <Link href={`/kategorie/deutsch`}>
                 <a
                   className={
                     currentRoute === "/kategorie/deutsch"
@@ -32,7 +30,7 @@ const MegaMenuLarge = () => {
                 </a>
               </Link>
               <Divider />
-              <Link href={"/kategorie/[kategorie]"} as={`/kategorie/englisch`}>
+              <Link href={`/kategorie/englisch`}>
                 <a
                   className={
                     path === "/kategorie/englisch"
@@ -44,7 +42,7 @@ const MegaMenuLarge = () => {
                 </a>
               </Link>
               <Divider />
-              <Link href={"/kategorie/[kategorie]"} as={`/kategorie/coaching`}>
+              <Link href={`/kategorie/coaching`}>
                 <a
                   className={
                     path === "/kategorie/coaching"
@@ -56,10 +54,7 @@ const MegaMenuLarge = () => {
                 </a>
               </Link>
               <Divider />
-              <Link
-                href={"/kategorie/[kategorie]"}
-                as={`/kategorie/geschaftlich`}
-              >
+              <Link href={`/kategorie/geschaftlich`}>
                 <a
                   className={
                     path === "/kategorie/geschaftlich"
@@ -71,10 +66,7 @@ const MegaMenuLarge = () => {
                 </a>
               </Link>
               <Divider />
-              <Link
-                href={"/kategorie/[kategorie]"}
-                as={`/kategorie/arbeitsvermittlung`}
-              >
+              <Link href={`/kategorie/arbeitsvermittlung`}>
                 <a
                   className={
                     path === "/kategorie/arbeitsvermittlung"
@@ -86,10 +78,7 @@ const MegaMenuLarge = () => {
                 </a>
               </Link>
               <Divider />
-              <Link
-                href={"/kategorie/[kategorie]"}
-                as={`/kategorie/weiterbildung`}
-              >
+              <Link href={`/kategorie/weiterbildung`}>
                 <a
                   className={
                     path === "/kategorie/weiterbildung"
@@ -101,10 +90,7 @@ const MegaMenuLarge = () => {
                 </a>
               </Link>
               <Divider />
-              <Link
-                href={"/kategorie/[kategorie]"}
-                as={`/kategorie/fahrschule`}
-              >
+              <Link href={`/kategorie/fahrschule`}>
                 <a
                   className={
                     path === "/kategorie/fahrschule"
@@ -120,7 +106,7 @@ const MegaMenuLarge = () => {
             <Categories style={{ width: "220px" }}>
               <h6>AKTIVIERUNGSCENTER</h6>
 
-              <Link href={"/kurs/[slug]"} as={`/kurs/motivations-coaching`}>
+              <Link href={`/kurs/motivations-coaching`}>
                 <a
                   className={
                     path === "/kurs/motivations-coaching"
@@ -132,7 +118,7 @@ const MegaMenuLarge = () => {
                 </a>
               </Link>
               <Divider />
-              <Link href={"/kurs/[slug]"} as={`/kurs/bewerbungstraining`}>
+              <Link href={`/kurs/bewerbungstraining`}>
                 <a
                   className={
                     path === "/kurs/bewerbungstraining"
@@ -156,10 +142,7 @@ const MegaMenuLarge = () => {
                 </a>
               </Link>
               <Divider />
-              <Link
-                href={"/kurs/[slug]"}
-                as={`/kurs/deutsch-bei-der-arbeit-gastfreundschaft`}
-              >
+              <Link href={`/kurs/deutsch-bei-der-arbeit-gastfreundschaft`}>
                 <a
                   className={
                     path === "/kurs/deutsch-bei-der-arbeit-gastfreundschaft"
@@ -199,7 +182,7 @@ const MegaMenuLarge = () => {
             {/* ======================= HIGHLIGHTS ===================== */}
             <Categories style={{ width: "200px" }}>
               <h6>HIGHLIGHTS</h6>
-              <Link href={"/kurs/[slug]"} as={`/kurs/bewerbungstraining`}>
+              <Link href={`/kurs/bewerbungstraining`}>
                 <a
                   className={
                     path === "/kurs/bewerbungstraining"
@@ -211,7 +194,7 @@ const MegaMenuLarge = () => {
                 </a>
               </Link>
               <Divider />
-              <Link href={"/kurs/[kurs]"} as={`/kurs/motivations-coaching`}>
+              <Link href={"/kurs/[kurs]"} href={`/kurs/motivations-coaching`}>
                 <a
                   className={
                     path === "/kurs/motivations-coaching"
@@ -271,10 +254,7 @@ const MegaMenuLarge = () => {
                 </a>
               </Link>
               <Divider />
-              <Link
-                href={"/kurs/[slug]"}
-                as={`/kurs/fahrschulbetriebswirtschaft-bwl`}
-              >
+              <Link href={`/kurs/fahrschulbetriebswirtschaft-bwl`}>
                 <a
                   className={
                     path === "/kurs/fahrschulbetriebswirtschaft-bwl"
@@ -408,11 +388,11 @@ export default MegaMenuLarge;
 const swipeInRight = keyframes`
   0% { right: -700px; opacity: 0}
   100% { right: -550px; opacity: 1;}
-`
+`;
 const swipeInRight2 = keyframes`
   0% { right: -400px; opacity: 0}
   100% { right: -200px; opacity: 1;}
-`
+`;
 const Box = styled.div`
   width: fit-content;
   height: fit-content;
@@ -440,7 +420,6 @@ const Container = styled.div`
   align-items: center;
   background-color: ${({ theme }) => theme.color.accent2};
   border-radius: 15px;
-
 `;
 const BoxLeft = styled.div`
   width: fit-content;

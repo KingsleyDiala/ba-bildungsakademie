@@ -111,15 +111,9 @@ const getCourseDetails = async (slug) => {
   return data;
 };
 
-// // Implementing getServerSideProps
-// export const getServerSideProps = async (pageContext) => {
-//   const slug = pageContext.query.kurs;
-//   const courses = (await getCourseDetails(slug)) || [];
 
-//   return {
-//     props: courses,
-//   };
-// };
+
+
 
 export const getServerSideProps = async ({ params }) => {
   const slug = params.slug;
@@ -128,19 +122,18 @@ export const getServerSideProps = async ({ params }) => {
 
   return {
     props: { courseDetails: course, courses: courses },
-    revalidate: 1,
   };
 };
 
-export const getStaticPaths = async () => {
-  const courses = (await getCourses()) || [];
-  const slugs = courses.courses.map((course) => course.slug);
-  const paths = slugs.map((slug) => ({ params: { slug: slug } }));
+// export const getStaticPaths = async () => {
+//   const courses = (await getCourses()) || [];
+//   const slugs = courses.courses.map((course) => course.slug);
+//   const paths = slugs.map((slug) => ({ params: { slug: slug } }));
 
-  return {
-    paths,
-    fallback: false,
-  };
-};
+//   return {
+//     paths,
+//     fallback: false,
+//   };
+// };
 
 // FUNCTION TO FETCH RELATED COURSES

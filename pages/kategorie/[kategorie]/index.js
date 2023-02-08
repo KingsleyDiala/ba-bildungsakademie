@@ -54,17 +54,16 @@ export async function getServerSideProps({ params }) {
 
   return {
     props: categories,
-    revalidate: 1,
   };
 }
 
-export const getStaticPaths = async () => {
-  const categories = (await getCategories()) || [];
-  const slugs = categories.categories.map((category) => category.slug);
-  const paths = slugs.map((slug) => ({ params: { kategorie: slug } }));
+// export const getStaticPaths = async () => {
+//   const categories = (await getCategories()) || [];
+//   const slugs = categories.categories.map((category) => category.slug);
+//   const paths = slugs.map((slug) => ({ params: { kategorie: slug } }));
 
-  return {
-    paths,
-    fallback: false,
-  };
-};
+//   return {
+//     paths,
+//     fallback: false,
+//   };
+// };

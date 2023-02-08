@@ -23,7 +23,7 @@ const FahrschuleMenu = () => {
 
               {/* <Link
                 href={"/kurs/[kurs]"}
-                as={`/kurs/lkw-fuhrerschein-schnellkurs-c-ce`}
+                href={`/kurs/lkw-fuhrerschein-schnellkurs-c-ce`}
               >
                 <a
                   className={
@@ -38,7 +38,7 @@ const FahrschuleMenu = () => {
               <Divider />
               <Link
                 href={"/kurs/[kurs]"}
-                as={`/kurs/fahrschulbetriebswirtschaft-bwl`}
+                href={`/kurs/fahrschulbetriebswirtschaft-bwl`}
               >
                 <a
                   className={
@@ -51,7 +51,7 @@ const FahrschuleMenu = () => {
                 </a>
               </Link>
               <Divider />
-              <Link href={"/kurs/[kurs]"} as={`/kurs/fahrlehrerausbildung`}>
+              <Link href={"/kurs/[kurs]"} href={`/kurs/fahrlehrerausbildung`}>
                 <a
                   className={
                     currentRoute === "/kurs/fahrlehrerausbildung"

@@ -16,7 +16,7 @@ const StyledRating = styled(Rating)({
 const BigCourseCard = ({ index, course }) => {
   return (
     <Item key={index}>
-      <Link href={"/kurs/[slug]"} as={`/kurs/${course.slug}`}>
+      <Link href={`/kurs/${course.slug}`}>
         <ImageContainer>
           <Image
             style={{ position: "relative" }}
@@ -32,8 +32,7 @@ const BigCourseCard = ({ index, course }) => {
       </Link>
       <TextContainer>
         <Link
-          href={"/kategorie/[kategorie]"}
-          as={`/kategorie/${course.categories[0].slug}`}
+          href={`/kategorie/${course.categories[0].slug}`}
         >
           <p
             className="category"
@@ -56,7 +55,7 @@ const BigCourseCard = ({ index, course }) => {
           defaultValue={5}
           icon={<StarIcon fontSize="inherit" />}
         />
-        <Link href={"/kurs/[slug]"} as={`/kurs/${course.slug}`}>
+        <Link href={`/kurs/${course.slug}`}>
           <a>
             <h4>{course.courseHeading}</h4>
           </a>
@@ -64,7 +63,7 @@ const BigCourseCard = ({ index, course }) => {
         <p>{course.excerpt.slice(0, 100)}...</p>
       </TextContainer>
       <Button>
-        <Link href={"/kurs/[slug]"} as={`/kurs/${course.slug}`}>
+        <Link href={`/kurs/${course.slug}`}>
           <a>
             <ArrowForwardIcon />
           </a>

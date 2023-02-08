@@ -22,8 +22,7 @@ const UmschulungenMenu = () => {
               <h6>UMSCHULUNGEN</h6>
 
               <Link
-                href={"/kurs/[kurs]"}
-                as={`/kurs/eu-mobile-pflegekraft-mit-fuehrerschein-klasse-b`}
+                href={`/kurs/eu-mobile-pflegekraft-mit-fuehrerschein-klasse-b`}
               >
                 <a
                   className={
@@ -37,7 +36,7 @@ const UmschulungenMenu = () => {
                 </a>
               </Link>
               <Divider />
-              <Link href={"/kurs/[kurs]"} as={`/kurs/fahrlehrerausbildung`}>
+              <Link href={`/kurs/fahrlehrerausbildung`}>
                 <a
                   className={
                     currentRoute === "/kurs/fahrlehrerausbildung"
@@ -50,8 +49,7 @@ const UmschulungenMenu = () => {
               </Link>
               <Divider />
               <Link
-                href={"/Kategorie/[Kategorie]"}
-                as={`/kategorie/umschulung`}
+                href={"/kategorie/umschulung"}
               >
                 <div
                   style={{

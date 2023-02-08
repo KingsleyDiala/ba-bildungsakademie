@@ -1,10 +1,9 @@
-import React from 'react'
-import styled from 'styled-components';
-import Image from 'next/image';
-import Link from 'next/link';
+import React from "react";
+import styled from "styled-components";
+import Image from "next/image";
+import Link from "next/link";
 
-const CategoryCard = ({ title, src, text, as, href }) => {
-
+const CategoryCard = ({ title, src, text, href }) => {
   return (
     <Container>
       <div>
@@ -16,16 +15,15 @@ const CategoryCard = ({ title, src, text, as, href }) => {
           src={src}
         />
       </div>
-      <Link href={href} as={as} >
+      <Link href={href}>
         <h4>{title}</h4>
       </Link>
       <p>{text}</p>
     </Container>
   );
-}
+};
 
 export default CategoryCard;
-
 
 const Container = styled.div`
   background-color: ${({ theme }) => theme.color.lightGray};

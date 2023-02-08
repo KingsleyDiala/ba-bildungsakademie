@@ -18,23 +18,38 @@ const CourseContentSection = ({ content }) => {
               <ClassIcon />
               <h6>Kategorie:</h6>
               <Link
-                href={"/kategorie/[kategorie]"}
-                as={`/kategorie/${content.categories[0].slug ? content.categories[0].slug : null}`}
+                href={`/kategorie/${
+                  content.categories[0].slug ? content.categories[0].slug : null
+                }`}
               >
-                <p>{content.categories[0].name ? content.categories[0].name : null}</p>
+                <p>
+                  {content.categories[0].name
+                    ? content.categories[0].name
+                    : null}
+                </p>
               </Link>
             </div>
           </TopContainer>
           <ImageContainer>
             <Image
-              alt={content.featuredImage.fileName ? content.featuredImage.fileName : null}
+              alt={
+                content.featuredImage.fileName
+                  ? content.featuredImage.fileName
+                  : null
+              }
               src={content.featuredImage.url ? content.featuredImage.url : null}
               layout="fill"
               objectFit="cover"
             />
           </ImageContainer>
           <TextContainer>
-            <RichText content={content.content[0].raw.children ? content.content[0].raw.children : null} />
+            <RichText
+              content={
+                content.content[0].raw.children
+                  ? content.content[0].raw.children
+                  : null
+              }
+            />
           </TextContainer>
         </ContentContainer>
         <WidgetContainer>

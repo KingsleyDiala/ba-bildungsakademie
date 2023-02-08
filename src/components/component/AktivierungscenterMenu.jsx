@@ -21,7 +21,7 @@ const AktivierungscenterMenu = () => {
             <Categories>
               <h6>COACHING</h6>
 
-              <Link href={"/kurs/[kurs]"} as={`/kurs/motivations-coaching`}>
+              <Link href={`/kurs/motivations-coaching`}>
                 <a
                   className={
                     currentRoute === "/kurs/motivations-coaching"
@@ -33,7 +33,7 @@ const AktivierungscenterMenu = () => {
                 </a>
               </Link>
               <Divider />
-              <Link href={"/kurs/[kurs]"} as={`/kurs/bewerbungstraining`}>
+              <Link href={`/kurs/bewerbungstraining`}>
                 <a
                   className={
                     currentRoute === "/kurs/bewerbungstraining"
@@ -78,8 +78,7 @@ const AktivierungscenterMenu = () => {
               </Link>
               <Divider />
               <Link
-                href={"/kategorie/[kategorie]"}
-                as={`/kategorie/aktivierungscenter`}
+                href={`/kategorie/aktivierungscenter`}
               >
                 <div
                   style={{
@@ -107,8 +106,7 @@ const AktivierungscenterMenu = () => {
               <h6>COACHING</h6>
 
               <Link
-                href={"/kurs/[kurs]"}
-                as={`/kurs/eu-berufskraftfahrer-in-im-personenverkehr`}
+                href={`/kurs/eu-berufskraftfahrer-in-im-personenverkehr`}
               >
                 <a
                   className={

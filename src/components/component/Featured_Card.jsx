@@ -21,9 +21,7 @@ const FeaturedCard = ({ course }) => {
         <h4> {course.courseHeading} </h4>
       </TextContainer>
       <ButtonContainer>
-        <Link href={"/kurs/[slug]"} as={`/kurs/${course.slug}`}>
-          Mehr lessen
-        </Link>
+        <Link href={`/kurs/${course.slug}`}>Mehr lessen</Link>
       </ButtonContainer>
     </Container>
   );
@@ -91,7 +89,7 @@ const ButtonContainer = styled.div`
     color: ${({ theme }) => theme.color.primary};
     border: 2px solid ${({ theme }) => theme.color.primary};
     border-radius: 10px;
-    transition: all .3s ease;
+    transition: all 0.3s ease;
   }
   & a:hover {
     background-color: ${({ theme }) => theme.color.primary};

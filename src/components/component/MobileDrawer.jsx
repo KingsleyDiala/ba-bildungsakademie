@@ -126,34 +126,22 @@ const MobileDrawer = () => {
               <Link href={"/kurse"}>
                 <a>{<CategoryIcon />} Alle</a>
               </Link>
-              <Link href={"/kategorie/[kategorie]"} as={`/kategorie/sprache`}>
+              <Link href={`/kategorie/sprache`}>
                 <a>{<CategoryIcon />} Sprache</a>
               </Link>
-              <Link href={"/kategorie/[kategorie]"} as={`/kategorie/coaching`}>
+              <Link href={`/kategorie/coaching`}>
                 <a>{<CategoryIcon />} Coaching</a>
               </Link>
-              <Link
-                href={"/kategorie/[kategorie]"}
-                as={`/kategorie/geschaftlich`}
-              >
+              <Link href={`/kategorie/geschaftlich`}>
                 <a>{<CategoryIcon />} Geschäftlich</a>
               </Link>
-              <Link
-                href={"/kategorie/[kategorie]"}
-                as={`/kategorie/vermittlung`}
-              >
+              <Link href={`/kategorie/vermittlung`}>
                 <a>{<CategoryIcon />} VERMITTLUNG</a>
               </Link>
-              <Link
-                href={"/kategorie/[kategorie]"}
-                as={`/kategorie/fahrschule`}
-              >
+              <Link href={`/kategorie/fahrschule`}>
                 <a>{<CategoryIcon />} Fahrschule</a>
               </Link>
-              <Link
-                href={"/kategorie/[kategorie]"}
-                as={`/kategorie/weiterbilung`}
-              >
+              <Link href={`/kategorie/weiterbilung`}>
                 <a>{<CategoryIcon />} Weiterbildung</a>
               </Link>
             </SubMenuContainer>

@@ -21,10 +21,7 @@ const WeiterbildungenMenu = () => {
             <Categories>
               <h6>WEITERBILDUNGEN</h6>
 
-              <Link
-                href={"/kurs/[kurs]"}
-                as={`/kurs/beschleunigte-grundqualifikation-lkw`}
-              >
+              <Link href={`/kurs/beschleunigte-grundqualifikation-lkw`}>
                 <a
                   className={
                     currentRoute ===
@@ -37,10 +34,7 @@ const WeiterbildungenMenu = () => {
                 </a>
               </Link>
               <Divider />
-              <Link
-                href={"/kurs/[kurs]"}
-                as={`/kurs/fortbildung-bkrfqg-modul-95`}
-              >
+              <Link href={`/kurs/fortbildung-bkrfqg-modul-95`}>
                 <a
                   className={
                     currentRoute === "/kurs/fortbildung-bkrfqg-modul-95"
@@ -52,10 +46,7 @@ const WeiterbildungenMenu = () => {
                 </a>
               </Link>
               <Divider />
-              <Link
-                href={"/kurs/[kurs]"}
-                as={`/kurs/servicekraftfahrer-in-inkl-fahrerlaubnis-b`}
-              >
+              <Link href={`/kurs/servicekraftfahrer-in-inkl-fahrerlaubnis-b`}>
                 <a
                   className={
                     currentRoute ===
@@ -70,7 +61,7 @@ const WeiterbildungenMenu = () => {
               <Divider />
               <Link
                 href={"/kurs/[kurs]"}
-                as={`/kurs/lkw-fuhrerschein-schnellkurs-c-ce`}
+                href={`/kurs/lkw-fuhrerschein-schnellkurs-c-ce`}
               >
                 <a
                   className={
@@ -83,10 +74,7 @@ const WeiterbildungenMenu = () => {
                 </a>
               </Link>
               <Divider />
-              <Link
-                href={"/kategorie/[kategorie]"}
-                as={`/kategorie/weiterbildung`}
-              >
+              <Link href={`/kategorie/weiterbildung`}>
                 <div
                   style={{
                     display: "flex",

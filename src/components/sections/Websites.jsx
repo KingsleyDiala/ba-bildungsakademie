@@ -20,7 +20,7 @@ const Websites = () => {
                 backgroundPosition: "center",
                 backgroundRepeat: "no-repeat",
                 backgroundSize: "cover",
-                cursor: 'pointer'
+                cursor: "pointer",
               }}
             >
               <OverLay
@@ -70,7 +70,7 @@ const Websites = () => {
                 </Link>
               </ContainerLeft>
               <ContainerRight>
-                <Link as={"/kurs/sprache"} href={"kurs/[slug"}>
+                <Link href={"/kurs/sprache"} href={"kurs/[slug"}>
                   <p>
                     <ArrowRightIcon /> Sprache
                   </p>

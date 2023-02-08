@@ -51,8 +51,7 @@ const Categories = () => {
                 title={"Aktivierungscenter"}
                 text={"6 + Angebote verfügbar"}
                 src={"/assets/icons/aktivierung.png"}
-                as="/kategorie/aktivierungscenter"
-                href={"/kategorie/[kategorie]"}
+                href="/kategorie/aktivierungscenter"
               />
             </Carousel.Slide>
             <Carousel.Slide>
@@ -60,8 +59,7 @@ const Categories = () => {
                 title={"Weiterbildung"}
                 text={"22 + Angebote verfügbar"}
                 src={"/assets/icons/weiterbildung.png"}
-                as="/kategorie/weiterbildung"
-                href={"/kategorie/[kategorie]"}
+                href="/kategorie/weiterbildung"
               />
             </Carousel.Slide>
             <Carousel.Slide>
@@ -69,8 +67,7 @@ const Categories = () => {
                 title={"Vermittlung"}
                 text={"2 + Angebote verfügbar"}
                 src={"/assets/icons/vermittlung.png"}
-                as="/kategorie/arbeitsvermittlung"
-                href={"/kategorie/[kategorie]"}
+                href="/kategorie/arbeitsvermittlung"
               />
             </Carousel.Slide>
             <Carousel.Slide>
@@ -78,8 +75,7 @@ const Categories = () => {
                 title={"Sprachen"}
                 text={"11 + Angebote verfügbar"}
                 src={"/assets/icons/sprache.png"}
-                as="/kategorie/sprache"
-                href={"/kategorie/[kategorie]"}
+                href="/kategorie/sprache"
               />
             </Carousel.Slide>
             <Carousel.Slide>
@@ -87,8 +83,7 @@ const Categories = () => {
                 title={"Fahrschule"}
                 text={"4 + Angebote verfügbar"}
                 src={"/assets/icons/fahrschule.png"}
-                as="/kategorie/fahrschule"
-                href={"/kategorie/[kategorie]"}
+                href="/kategorie/fahrschule"
               />
             </Carousel.Slide>
             <Carousel.Slide>
@@ -96,8 +91,7 @@ const Categories = () => {
                 title={"Umschulungen"}
                 text={"2 + Angebote verfügbar"}
                 src={"/assets/icons/umschulung.png"}
-                as="/kategorie/umschulung"
-                href={"/kategorie/[kategorie]"}
+                href="/kategorie/umschulung"
               />
             </Carousel.Slide>
             <Carousel.Slide>

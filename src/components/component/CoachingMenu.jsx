@@ -21,7 +21,7 @@ const MegaMenu = () => {
             <Categories>
               <h6>COACHING</h6>
 
-              <Link href={"/kurs/[kurs]"} as={`/kurs/single-coaching`}>
+              <Link  href={`/kurs/single-coaching`}>
                 <a
                   className={
                     currentRoute === "/kurs/single-coaching"
@@ -33,7 +33,7 @@ const MegaMenu = () => {
                 </a>
               </Link>
               <Divider />
-              <Link href={"/kurs/[kurs]"} as={`/kurs/bewerbungstraining`}>
+              <Link  href={`/kurs/bewerbungstraining`}>
                 <a
                   className={
                     currentRoute === "/kurs/bewerbungstraining"
@@ -45,7 +45,7 @@ const MegaMenu = () => {
                 </a>
               </Link>
               <Divider />
-              <Link href={"/kurs/[kurs]"} as={`/kurs/motivations-coaching`}>
+              <Link  href={`/kurs/motivations-coaching`}>
                 <a
                   className={
                     currentRoute === "/kurs/motivations-coaching"
@@ -57,7 +57,7 @@ const MegaMenu = () => {
                 </a>
               </Link>
               <Divider />
-              <Link href={"/kurs/[kurs]"} as={`/kurs/fahrlehrerausbildung`}>
+              <Link  href={`/kurs/fahrlehrerausbildung`}>
                 <div
                   style={{
                     display: "flex",
@@ -77,7 +77,7 @@ const MegaMenu = () => {
                 </div>
               </Link>
               <Divider />
-              <Link href={"/kategorie/[kategorie]"} as={`/kategorie/coaching`}>
+              <Link  href={`/kategorie/coaching`}>
                 <div
                   style={{
                     display: "flex",

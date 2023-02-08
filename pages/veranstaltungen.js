@@ -45,11 +45,10 @@ export default Veranstaltungen;
 
 // ==================== FETCH DATA FROM API =============
 
-export const getStaticProps = async () => {
+export const getServerSideProps = async () => {
   const events = (await getEvents()) || [];
 
   return {
     props: { events },
-    revalidate: 1,
   };
 };
