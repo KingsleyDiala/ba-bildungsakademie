@@ -91,6 +91,7 @@ const Testimonial = ({ testimonies }) => {
                         layout="fill"
                         src={item.photo.url}
                         objectFit="cover"
+                        alt="Picture of person"
                       />
                     </ImageContainer>
                     <h6> {item.name} </h6>

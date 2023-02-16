@@ -60,7 +60,6 @@ const WeiterbildungenMenu = () => {
               </Link>
               <Divider />
               <Link
-                href={"/kurs/[kurs]"}
                 href={`/kurs/lkw-fuhrerschein-schnellkurs-c-ce`}
               >
                 <a

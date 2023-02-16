@@ -1,5 +1,5 @@
 
-export default function (req, res) {
+export default function Form (req, res) {
   let nodemailer = require("nodemailer");
   const transporter = nodemailer.createTransport({
     port: 465,

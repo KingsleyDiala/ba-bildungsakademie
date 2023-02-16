@@ -1,6 +1,6 @@
 import { Thankyou } from '../../src/components/component';
 
-export default function (req, res) {
+export default function Contact (req, res) {
   let nodemailer = require('nodemailer');
   const transporter = nodemailer.createTransport({
     port: 465,

@@ -1,12 +1,13 @@
 import React from "react";
 import styled from "styled-components";
 import { device } from "../../../public/breakpoints";
+import Image from "next/image";
 
 const TopBanner = ({ text, image, alt }) => {
   return (
     <Section>
       <div className="img">
-        <img src={image} alt={alt} />
+        <Image  placeholder="blur" blurDataURL={image} src={image} alt={alt} />
       </div>
       <div className="gradient"></div>
       <Container>
@@ -48,7 +49,7 @@ const Section = styled.section`
       rgba(6, 27, 87, 1) 87%
     );
   }
-  & img {
+  & .img {
     width: 100%;
     height: 100%;
     object-fit: cover;

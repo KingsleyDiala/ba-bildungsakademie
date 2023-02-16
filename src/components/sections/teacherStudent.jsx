@@ -31,6 +31,7 @@ const TeacherStudent = () => {
                 blurDataURL="/assets/icons/teacher.png"
                 placeholder="blur"
                 src={"/assets/icons/teacher.png"}
+                alt={'Teacher'}
               />
             </ImageContainer>
             <h4>Möchten Sie hier unterrichten?</h4>
@@ -46,6 +47,7 @@ const TeacherStudent = () => {
                 blurDataURL="/assets/icons/teacher.png"
                 placeholder="blur"
                 src={"/assets/icons/student.png"}
+                alt='Student'
               />
             </ImageContainer>
             <h4>Möchten Sie hier lernen?</h4>

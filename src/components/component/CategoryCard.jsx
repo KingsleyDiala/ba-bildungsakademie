@@ -13,6 +13,7 @@ const CategoryCard = ({ title, src, text, href }) => {
           blurDataURL={src}
           placeholder={"blur"}
           src={src}
+          alt='Category icon'
         />
       </div>
       <Link href={href}>

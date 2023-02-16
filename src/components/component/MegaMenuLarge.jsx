@@ -194,7 +194,7 @@ const MegaMenuLarge = () => {
                 </a>
               </Link>
               <Divider />
-              <Link href={"/kurs/[kurs]"} href={`/kurs/motivations-coaching`}>
+              <Link href={`/kurs/motivations-coaching`}>
                 <a
                   className={
                     path === "/kurs/motivations-coaching"

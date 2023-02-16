@@ -135,7 +135,6 @@ const MegaMenu = () => {
               </Link>
               <Divider />
               <Link
-                href={"/kategories/[kategorie]"}
                 href={`/kategorie/englisch`}
               >
                 <a

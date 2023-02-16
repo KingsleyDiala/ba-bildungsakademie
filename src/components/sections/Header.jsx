@@ -5,13 +5,17 @@ import { device } from '../../../public/breakpoints';
 import HomeIcon from "@mui/icons-material/Home";
 import GroupsIcon from "@mui/icons-material/Groups";
 import PolicyIcon from "@mui/icons-material/Policy";
+import Image from 'next/image';
 
 const Header = () => {
   return (
     <Section>
       <Container>
         <LogoContainer>
-          <img
+          <Image
+            width='160px'
+            height={60}
+            objectFit='fill'
             src="https://media.graphassets.com/glNAkem7SIWgSFiEJ5ie?_gl=1*ljn4ch*_ga*NjMwNTM3MTYuMTY1Nzc4NjAzMA..*_ga_G6FYGSYGZ4*MTY2MzYxNTg4Ny4zOC4xLjE2NjM2MTYwMDUuMjEuMC4w"
             alt="Logo"
           />

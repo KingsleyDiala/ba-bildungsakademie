@@ -19,7 +19,6 @@ const VermittlungenMenu = () => {
               <h6>VERMITTLUNGEN</h6>
 
               <Link
-                href={"/kurs/[kurs]"}
                 href={`/kurs/vorbereitungslehrgang-fur-buromanagement-industriekaufmann`}
               >
                 <a
@@ -34,7 +33,7 @@ const VermittlungenMenu = () => {
                 </a>
               </Link>
               <Divider />
-              <Link href={"/kurs/[kurs]"} href={`/kurs/fahrlehrerausbildung`}>
+              <Link href={`/kurs/fahrlehrerausbildung`}>
                 <a
                   className={
                     currentRoute === "/kurs/fahrlehrerausbildung"

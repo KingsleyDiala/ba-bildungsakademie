@@ -70,7 +70,7 @@ const Websites = () => {
                 </Link>
               </ContainerLeft>
               <ContainerRight>
-                <Link href={"/kurs/sprache"} href={"kurs/[slug"}>
+                <Link href={"/kurs/sprache"} >
                   <p>
                     <ArrowRightIcon /> Sprache
                   </p>

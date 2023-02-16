@@ -1,4 +1,4 @@
-export default function (req, res) {
+export default function GutscheinFormular (req, res) {
   let nodemailer = require("nodemailer");
   const transporter = nodemailer.createTransport({
     port: 465,
