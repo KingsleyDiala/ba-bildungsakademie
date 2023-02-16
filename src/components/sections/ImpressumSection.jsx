@@ -55,7 +55,7 @@ const Impressum = ({ content }) => {
         </Box>
         <h6>Website Programmierung und Umsetzung</h6>
         <Box>
-          <p>BA Bildungsakademie</p>
+          <p>BA Bildungsakademie GmbH</p>
           <p>Stotternheimer str. 7</p>
           <p>99086, Erfurt</p>
           <p>Telefon: 0361/7898 8101</p>

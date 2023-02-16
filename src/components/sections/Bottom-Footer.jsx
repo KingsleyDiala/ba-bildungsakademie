@@ -7,7 +7,6 @@ const Footer = () => {
   return (
     <Section>
       <p>
-        {" "}
         Copyright BA Bildungsakademie GmbH © {year}. Alle Rechte vorbehalten{" "}
       </p>
     </Section>

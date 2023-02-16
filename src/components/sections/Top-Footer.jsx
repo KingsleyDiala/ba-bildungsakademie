@@ -44,7 +44,6 @@ const TopFooter = () => {
           <h5> Nützliche Links </h5>
           <Link href={"/datenschutz"}> Datenschutz </Link>
           <Link href={"/impressum"}> Impressum </Link>
-          <Link href={"/datenschutzeinstellungen"}>Datenschutzeinstellung</Link>
         </UsefulLinks>
       </Container>
     </Section>
