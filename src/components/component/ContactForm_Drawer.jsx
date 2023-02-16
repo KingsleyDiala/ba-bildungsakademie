@@ -12,7 +12,7 @@ import InputMask from "react-input-mask";
 import { useId } from "@mantine/hooks";
 import "dayjs/locale/de";
 import { DatePicker } from "@mantine/dates";
-import { useForm as mantineForm } from "@mantine/form";
+import { Autocomplete } from "@mantine/core";
 
 // components/ContactForm.js
 
@@ -76,11 +76,31 @@ const ContactFormDrawer = () => {
 
   return (
     <Container>
-      { success ? <Thankyou /> : null }
+      {success ? <Thankyou /> : null}
       <form
         onSubmit={handleSubmit}
         style={{ display: "flex", flexDirection: "column", rowGap: 20 }}
       >
+        <Autocomplete
+          label="Your favorite Rick and Morty character"
+          placeholder="Pick one"
+          data={[
+            { value: "Deutsch in der Pflege", group: "Sprachen" },
+            { value: "Deutsch im Beruf Industrie", group: "Sprachen" },
+            { value: "Deutsch im Beruf Bau", group: "Sprachen" },
+            { value: "Deutsch im Beruf Logistik", group: "Sprachen" },
+            { value: "Deutsch in der Pflege", group: "Sprachen" },
+            { value: "Deutsch in der Pflege", group: "Sprachen" },
+            { value: "Deutsch im Beruf Industrie", group: "Weiterbildung" },
+            { value: "Deutsch im Beruf Bau", group: "Vermittlung" },
+            {
+              value: "Deutsch im Beruf Logistik",
+              group: "Aktivierungscenter",
+            },
+            { value: "Summer", group: "Umschulungen" },
+            { value: "Summer", group: "Existenzgründung" },
+          ]}
+        />
         <TextInput
           name="kursbezeichnung"
           data-autoFocus

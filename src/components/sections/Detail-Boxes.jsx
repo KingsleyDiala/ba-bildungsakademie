@@ -12,12 +12,11 @@ const DetailBoxes = () => {
           <h6> Ausbildungsinhalte</h6>
           <h2> Ausbildungs-Programm </h2>
           <p>
-            Als Mitglied des Presseclubs der Universität Oxford haben wir Zugang
-            zu relevanten Schulungsressourcen, Nachrichten und Artikeln, die ein
-            vielfältiges Klassenzimmer für Sprachschüler bilden. Unsere
-            Lernenden erhalten Zugang zu Online-Aktivitäten in der Sprache, die
-            sie lernen, um ihr Wissen innerhalb und außerhalb des Klassenzimmers
-            zu verbessern und zu verinnerlichen.
+            Wir haben Zugang zu relevanten Schulungsressourcen, Nachrichten und
+            Artikeln, die ein vielfältiges Klassenzimmer für alle Arten von
+            Lernenden schaffen. Unsere Lernenden erhalten Zugang zu
+            Online-Aktivitäten in dem jeweiligen Kurs, um ihr Wissen innerhalb
+            und außerhalb des Klassenzimmers zu vertiefen und zu verinnerlichen.
           </p>
           <BtnContained link={"/kontakt"} text={"Kontakt"} />
         </LeftContainer>

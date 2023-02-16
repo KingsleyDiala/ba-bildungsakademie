@@ -39,7 +39,7 @@ const Impressum = ({ content }) => {
           </p>
           <p>USt. ID: DE815748199</p>
         </Box>
-        <h6>Aufsichtsbehörde</h6>
+        <h6>Zertifizierer</h6>
         <Box>
           <p>
             <strong>
@@ -55,12 +55,11 @@ const Impressum = ({ content }) => {
         </Box>
         <h6>Website Programmierung und Umsetzung</h6>
         <Box>
-          <p>BA Design</p>
-          <p>Kingsley Diala</p>
-          <p>Goethestr. 23a</p>
-          <p>99310 Arnstadt</p>
-          <p>Telefon: 017641775052</p>
-          <p>Email: dialakingsley2@gmail.com</p>
+          <p>BA Bildungsakademie</p>
+          <p>Stotternheimer str. 7</p>
+          <p>99086, Erfurt</p>
+          <p>Telefon: 0361/7898 8101</p>
+          <p>Email: service@ba-bildungsakademie.de</p>
         </Box>
         <h6>Streitschlichtung</h6>
         <Box>
