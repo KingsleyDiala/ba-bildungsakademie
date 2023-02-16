@@ -421,7 +421,7 @@ export default BottomHeader;
 const Header = styled.section`
   transition: all 1s ease;
   width: 100%;
-  height: fit-content;
+  height: 120px;
   display: grid;
   place-items: center;
   position: fixed;
@@ -432,7 +432,7 @@ const Header = styled.section`
   animation: slideDown 1s forwards;
 
   @media screen and (max-width: 1261px) {
-    height: fit-content;
+    height: 120px;
   }
   @media ${device.tablet} {
     display: none;
