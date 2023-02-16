@@ -13,6 +13,7 @@ import { useId } from "@mantine/hooks";
 import "dayjs/locale/de";
 import { DatePicker } from "@mantine/dates";
 import { Autocomplete } from "@mantine/core";
+import { Select } from "@mantine/core";
 
 // components/ContactForm.js
 
@@ -81,34 +82,202 @@ const ContactFormDrawer = () => {
         onSubmit={handleSubmit}
         style={{ display: "flex", flexDirection: "column", rowGap: 20 }}
       >
-        <Autocomplete
-          label="Your favorite Rick and Morty character"
-          placeholder="Pick one"
+        <Select
+          name="kursbezeichnung"
+          label="Wählen Sie einen Kurs aus"
+          placeholder="Wählen Sie eines"
           data={[
-            { value: "Deutsch in der Pflege", group: "Sprachen" },
-            { value: "Deutsch im Beruf Industrie", group: "Sprachen" },
-            { value: "Deutsch im Beruf Bau", group: "Sprachen" },
-            { value: "Deutsch im Beruf Logistik", group: "Sprachen" },
-            { value: "Deutsch in der Pflege", group: "Sprachen" },
-            { value: "Deutsch in der Pflege", group: "Sprachen" },
-            { value: "Deutsch im Beruf Industrie", group: "Weiterbildung" },
-            { value: "Deutsch im Beruf Bau", group: "Vermittlung" },
+            {
+              value: "Deutsch im Beruf Industrie",
+              label: "Deutsch im Beruf Industrie",
+              group: "Sprachen",
+            },
+            {
+              value: "Deutsch in der Pflege",
+              label: "Deutsch in der Pflege",
+              group: "Sprachen",
+            },
+            {
+              value: "Deutsch im Beruf Bau",
+              label: "Deutsch im Beruf Bau",
+              group: "Sprachen",
+            },
             {
               value: "Deutsch im Beruf Logistik",
+              label: "Deutsch im Beruf Logistik",
+              group: "Sprachen",
+            },
+            {
+              value: "Jobbezogenes Deutsch",
+              label: "Jobbezogenes Deutsch",
+              group: "Sprachen",
+            },
+            {
+              value: "Deutsch bei der Arbeit Gastfreundschaft",
+              label: "Deutsch bei der Arbeit Gastfreundschaft",
+              group: "Sprachen",
+            },
+            {
+              value: "Professionelles Englisch – Verhandlung",
+              label: "Professionelles Englisch – Verhandlung",
+              group: "Sprachen",
+            },
+            {
+              value: "Englisch für Präsentation",
+              label: "Englisch für Präsentation",
+              group: "Sprachen",
+            },
+            {
+              value: "Englisch für Verkauf und Einkauf",
+              label: "Englisch für Verkauf und Einkauf",
+              group: "Sprachen",
+            },
+            {
+              value: "Englisch für Meetings",
+              label: "Englisch für Meetings",
+              group: "Sprachen",
+            },
+            {
+              value: "Technisches Englisch",
+              label: "Technisches Englisch",
+              group: "Sprachen",
+            },
+            {
+              value: "Englisch für Logistik",
+              label: "Englisch für Logistik",
+              group: "Sprachen",
+            },
+            {
+              value: "Fortbildung BKrFQG - Modul 95",
+              label: "Fortbildung BKrFQG - Modul 95",
+              group: "Weiterbildung",
+            },
+            {
+              value:
+                "Berufskraftfahrer-Weiterbildung - Lkw BKrFQG - Schlüsselzahl „95“",
+              label:
+                "Berufskraftfahrer-Weiterbildung - Lkw BKrFQG - Schlüsselzahl „95“",
+              group: "Weiterbildung",
+            },
+            {
+              value: "EU mobile Pflegekraft mit Führerschein Klasse B",
+              label: "EU mobile Pflegekraft mit Führerschein Klasse B",
+              group: "Weiterbildung",
+            },
+            {
+              value: "EU Berufskraftfahrer*in im Personenverkehr",
+              label: "EU Berufskraftfahrer*in im Personenverkehr",
+              group: "Weiterbildung",
+            },
+            {
+              value: "Professionelles Englisch – Verhandlung",
+              label: "Professionelles Englisch – Verhandlung",
+              group: "Weiterbildung",
+            },
+            {
+              value: "Servicekraftfahrer*in (inkl. Fahrerlaubnisklasse B)",
+              label: "Servicekraftfahrer*in (inkl. Fahrerlaubnisklasse B)",
+              group: "Weiterbildung",
+            },
+            {
+              value: "Boten- und Kurierfahrer (inkl. Fahrerlaubnisklasse B)",
+              label: "Boten- und Kurierfahrer (inkl. Fahrerlaubnisklasse B)",
+              group: "Weiterbildung",
+            },
+            {
+              value:
+                "Beschleunigte Grundqualifikation BUS (gem.BKrFQG/ BKrFQV)",
+              label:
+                "Beschleunigte Grundqualifikation BUS (gem.BKrFQG/ BKrFQV)",
+              group: "Weiterbildung",
+            },
+            {
+              value:
+                "Beschleunigte Grundqualifikation LKW (gem.BKrFQG/ BKrFQV)",
+              label:
+                "Beschleunigte Grundqualifikation LKW (gem.BKrFQG/ BKrFQV)",
+              group: "Weiterbildung",
+            },
+            {
+              value:
+                "Vorbereitungslehrgang für Büromanagement, Industriekaufmann",
+              label:
+                "Vorbereitungslehrgang für Büromanagement, Industriekaufmann",
+              group: "Weiterbildung",
+            },
+            {
+              value: "LKW-Führerschein Schnellkurs (C/CE)",
+              label: "LKW-Führerschein Schnellkurs (C/CE)",
+              group: "Weiterbildung",
+            },
+            {
+              value: "Job Coaching",
+              label: "Job Coaching",
+              group: "Vermittlung",
+            },
+            {
+              value: "Stabilisierung einer Beschäftigung",
+              label: "Stabilisierung einer Beschäftigung",
+              group: "Vermittlung",
+            },
+            {
+              value: "Aktivierungsmaßnahme Gastronomie",
+              label: "Aktivierungsmaßnahme Gastronomie",
               group: "Aktivierungscenter",
             },
-            { value: "Summer", group: "Umschulungen" },
-            { value: "Summer", group: "Existenzgründung" },
+            {
+              value: "EU Berufskraftfahrer*in im Personenverkehr",
+              label: "EU Berufskraftfahrer*in im Personenverkehr",
+              group: "Aktivierungscenter",
+            },
+            {
+              value: "Existenzgründung",
+              label: "Existenzgründung",
+              group: "Aktivierungscenter",
+            },
+            {
+              value: "Bewerbungstraining",
+              label: "Bewerbungstraining",
+              group: "Aktivierungscenter",
+            },
+            {
+              value: "Single Coaching",
+              label: "Single Coaching",
+              group: "Aktivierungscenter",
+            },
+            {
+              value: "Motivations-Coaching",
+              label: "Motivations-Coaching",
+              group: "Aktivierungscenter",
+            },
+            {
+              value: "Kaufmann/-frau für Büromanagement (IHK)",
+              label: "Kaufmann/-frau für Büromanagement (IHK)",
+              group: "Umschulungen",
+            },
+            {
+              value: "Fahrlehrerausbildung",
+              label: "Fahrlehrerausbildung",
+              group: "Umschulungen",
+            },
+            {
+              value: "Existenzgrundung",
+              label: "Existenzgrundung",
+              group: "Existenzgründung",
+            },
           ]}
+          data-autoFocus
+          required
+          withAsterisk
         />
-        <TextInput
+        {/* <TextInput
           name="kursbezeichnung"
           data-autoFocus
           required
           placeholder="Kursbezeichnung"
           label="Kursbezeichnung"
           withAsterisk
-        />
+        /> */}
 
         <TextInput
           required
