@@ -6,8 +6,8 @@ import Image from "next/image";
 const TopBanner = ({ text, image, alt }) => {
   return (
     <Section>
-      <div className="img">
-        <Image  placeholder="blur" blurDataURL={image} src={image} alt={alt} />
+      <div >
+        <Image className="img" layout="fill" placeholder="blur" blurDataURL={image} src={image} alt={alt} />
       </div>
       <div className="gradient"></div>
       <Container>

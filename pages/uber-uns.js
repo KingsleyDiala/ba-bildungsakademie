@@ -69,7 +69,5 @@ export const getServerSideProps = async () => {
     props: {
       testimonies: testimonies,
       courses: featuredCourses,
-    },
-    revalidate: 1,
-  };
+    }  };
 };

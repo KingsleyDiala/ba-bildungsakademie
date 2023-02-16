@@ -48,6 +48,5 @@ export const getServerSideProps = async () => {
 
   return {
     props: { faqs },
-    revalidate: 1,
   };
 };
