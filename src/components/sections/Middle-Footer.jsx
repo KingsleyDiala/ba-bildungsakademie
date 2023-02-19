@@ -9,7 +9,6 @@ const MiddleFooter = () => {
       <Container>
         <Link href={"/datenschutz"}> Datenschutz </Link>
         <Link href={"/impressum"}> Impressum </Link>
-        <Link href={"/datenschutzeinstellungen"}> Datenschutzeinstellung </Link>
       </Container>
     </Section>
   );

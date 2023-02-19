@@ -190,3 +190,4 @@ p {
 .CourseCardTextContainer .css-1rw32go-MuiRating-root {
     color: ${({ theme }) => theme.color.secondary};
   } */
+

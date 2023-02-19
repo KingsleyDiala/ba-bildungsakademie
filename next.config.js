@@ -167,8 +167,12 @@ module.exports = {
       },
       {
         source: "/kurse/englisch-im-beruf-business-english.html",
-        destination:
-          "/englisch",
+        destination: "/englisch",
+        permanent: true,
+      },
+      {
+        source: "/arbeitsvermittlung/arbeitsvermittlungsgutschein.html",
+        destination: "/vermittlungsgutschein",
         permanent: true,
       },
     ];

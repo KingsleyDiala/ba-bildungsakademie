@@ -32,7 +32,7 @@ const Anmeldung = () => {
       <TopBanner
         alt={"man registering for a seminar course"}
         image={"/assets/registration.jpg"}
-        text={"Anmeldung"}
+        text={"Vermittlungsgutschein"}
       />
       <GutscheinFormular />
       <Newsletter />

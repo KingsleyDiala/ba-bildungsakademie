@@ -527,6 +527,7 @@ const TextContainer = styled.div`
   }
   & h1 {
     text-transform: uppercase;
+
   }
   @media ${device.laptop} {
     top: 35%;
