@@ -73,11 +73,6 @@ module.exports = {
         permanent: true,
       },
       {
-        source: "/arbeitsvermittlung/arbeitsvermittlungsgutschein.html",
-        destination: "/arbeitsvermittlung",
-        permanent: true,
-      },
-      {
         source: "/impressum.html",
         destination: "/impressum",
         permanent: true,
