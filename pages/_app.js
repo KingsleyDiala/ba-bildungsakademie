@@ -6,6 +6,7 @@ import "slick-carousel/slick/slick-theme.css";
 import "swiper/css/bundle";
 import CssBaseline from '@mui/material/CssBaseline';
 import { Cookies } from '../src/components/sections';
+import { Analytics } from '@vercel/analytics/react';
 
 
 
@@ -28,10 +29,11 @@ function MyApp({ Component, pageProps }) {
     <ThemeProvider theme={theme}>
       <CssBaseline>
         <Cookies />
-          <Component {...pageProps} />
+        <Component {...pageProps} />
+        <Analytics />
       </CssBaseline>
     </ThemeProvider>
   );
 }
 
-export default MyApp
+export default MyApp;
