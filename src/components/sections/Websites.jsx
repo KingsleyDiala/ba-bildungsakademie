@@ -157,7 +157,9 @@ const Websites = () => {
                   }
                 >
                   <a target={"_blank"} rel="noopener noreferrer">
-                    <ArrowRightIcon /> Klasse A
+                    <p>
+                      <ArrowRightIcon /> Klasse A
+                    </p>
                   </a>
                 </Link>
                 <Link
@@ -167,7 +169,9 @@ const Websites = () => {
                   }
                 >
                   <a target={"_blank"} rel="noopener noreferrer">
-                    <ArrowRightIcon /> Klasse B
+                    <p>
+                      <ArrowRightIcon /> Klasse B
+                    </p>
                   </a>
                 </Link>
               </ContainerLeft>
@@ -179,7 +183,9 @@ const Websites = () => {
                   }
                 >
                   <a target={"_blank"} rel="noopener noreferrer">
-                    <ArrowRightIcon /> Klasse C
+                    <p>
+                      <ArrowRightIcon /> Klasse C
+                    </p>
                   </a>
                 </Link>
                 <Link
@@ -189,7 +195,9 @@ const Websites = () => {
                   }
                 >
                   <a target={"_blank"} rel="noopener noreferrer">
-                    <ArrowRightIcon /> Klasse D
+                    <p>
+                      <ArrowRightIcon /> Klasse D
+                    </p>
                   </a>
                 </Link>
               </ContainerRight>
@@ -434,6 +442,7 @@ const BottomContainer = styled.div`
     align-items: center;
     cursor: pointer;
   }
+
   @media ${device.mobileL} {
     padding: 20px;
     & h4 {
