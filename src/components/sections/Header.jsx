@@ -13,9 +13,9 @@ const Header = () => {
       <Container>
         <LogoContainer>
           <Image
-            width='160px'
+            width="160px"
             height={60}
-            objectFit='fill'
+            objectFit="fill"
             src="https://media.graphassets.com/glNAkem7SIWgSFiEJ5ie?_gl=1*ljn4ch*_ga*NjMwNTM3MTYuMTY1Nzc4NjAzMA..*_ga_G6FYGSYGZ4*MTY2MzYxNTg4Ny4zOC4xLjE2NjM2MTYwMDUuMjEuMC4w"
             alt="Logo"
           />
@@ -24,27 +24,17 @@ const Header = () => {
         <Nav>
           <ul>
             <li>
-              <Link href={"/"}>
-                <>
-                  <HomeIcon />
-                  Startseite
-                </>
-              </Link>
+              <HomeIcon />
+              <Link href={"/"}>Startseite</Link>
             </li>
             <li>
-              <Link href={"/uber-uns"}>
-                <>
-                  <GroupsIcon />
-                  Über uns
-                </>
-              </Link>
+              <GroupsIcon />
+              <Link href={"/uber-uns"}>Über uns</Link>
             </li>
             <li>
+              <PolicyIcon />
               <Link href={"/impressum"}>
-                <>
-                  <PolicyIcon />
-                  Impressum
-                </>
+                Impressum
               </Link>
             </li>
           </ul>
