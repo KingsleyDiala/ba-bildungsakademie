@@ -70,7 +70,7 @@ const Websites = () => {
                 </Link>
               </ContainerLeft>
               <ContainerRight>
-                <Link href={"/kurs/sprache"} >
+                <Link href={"/kurs/sprache"}>
                   <p>
                     <ArrowRightIcon /> Sprache
                   </p>
@@ -150,27 +150,47 @@ const Websites = () => {
             <h4> BA Fahrschule </h4>
             <LinksContainer>
               <ContainerLeft>
-                <Link href={"/#"}>
-                  <p>
+                <Link
+                  passHref
+                  href={
+                    "https://www.ba-fahrschule.de/index.php/fuehrerscheinklassen"
+                  }
+                >
+                  <a target={"_blank"} rel="noopener noreferrer">
                     <ArrowRightIcon /> Klasse A
-                  </p>
+                  </a>
                 </Link>
-                <Link href={"/#"}>
-                  <p>
+                <Link
+                  passHref
+                  href={
+                    "https://www.ba-fahrschule.de/index.php/fuehrerscheinklassen"
+                  }
+                >
+                  <a target={"_blank"} rel="noopener noreferrer">
                     <ArrowRightIcon /> Klasse B
-                  </p>
+                  </a>
                 </Link>
               </ContainerLeft>
               <ContainerRight>
-                <Link href={"/#"}>
-                  <p>
+                <Link
+                  passHref
+                  href={
+                    "https://www.ba-fahrschule.de/index.php/fuehrerscheinklassen"
+                  }
+                >
+                  <a target={"_blank"} rel="noopener noreferrer">
                     <ArrowRightIcon /> Klasse C
-                  </p>
+                  </a>
                 </Link>
-                <Link href={"/#"}>
-                  <p>
+                <Link
+                  passHref
+                  href={
+                    "https://www.ba-fahrschule.de/index.php/fuehrerscheinklassen"
+                  }
+                >
+                  <a target={"_blank"} rel="noopener noreferrer">
                     <ArrowRightIcon /> Klasse D
-                  </p>
+                  </a>
                 </Link>
               </ContainerRight>
             </LinksContainer>
