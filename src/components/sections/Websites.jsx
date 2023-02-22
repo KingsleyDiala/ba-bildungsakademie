@@ -131,7 +131,7 @@ const Websites = () => {
                       "linear-gradient(90deg, rgba(0, 210, 255, .5) 0%, rgba(0, 201, 255, .5) 100%)",
                   }}
                 >
-                  <h5>Fahrshcule</h5>
+                  <h5>Fahrschule</h5>
                 </OverLay>
                 <ImageContainer className="hover">
                   <Image
