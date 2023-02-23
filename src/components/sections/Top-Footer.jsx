@@ -18,7 +18,7 @@ const TopFooter = () => {
               Stotternheimer str. 7, 99086 <br /> Erfurt Thüringen Germany
             </a>
           </p>
-          <a href="tel:+(+49-160%20944%20820%2049"> 0361/78988101 </a>
+          <a href="tel:+(+49-361/78988101"> 0361/78988101 </a>
           <a href="mailto:service@ba-bildungsakademie.de">
             service@ba-bildungsakademie.de
           </a>

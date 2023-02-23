@@ -31,7 +31,7 @@ const ContactSection = () => {
           <PhoneContainer>
             <UilPhoneVolume className="icon" />
             <h4> Kontakt </h4>
-            <a href="tel:+(+49-160%20944%20820%2049"> 0361/78988101 </a>
+            <a href="tel:+(+49-1361/78988101"> 0361/78988101 </a>
           </PhoneContainer>
 
           <EmailContainer>
