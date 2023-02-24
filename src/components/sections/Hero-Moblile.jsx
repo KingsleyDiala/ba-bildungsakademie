@@ -233,9 +233,11 @@ const TextBox = styled.div`
     margin-bottom: 30px;
     opacity: 0.8;
     font-size: 1.3rem;
+    margin-bottom: 3rem;
   }
   & h1 {
     text-transform: uppercase;
+    margin-bottom: 2rem;
   }
   @media ${device.tablet} {
     top: 20%;
@@ -251,7 +253,7 @@ const TextBox = styled.div`
     }
     & h1 {
       width: 80%;
-      font-size: 2.4rem;
+      font-size: 2rem;
     }
     & span {
       font-size: 3rem;
