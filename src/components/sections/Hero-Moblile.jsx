@@ -53,7 +53,7 @@ const HeroMobile = () => {
               </h1>
               <p>
                 Die BA Bildungsakademie GmbH ist eine Einrichtung, die sich um
-                die fachlichen und kommunikativen Belange von Privat- und
+                die fachlichen Belange von Privat- und
                 Geschäftsleuten kümmert.
               </p>
               <BtnOutlined
@@ -79,11 +79,11 @@ const HeroMobile = () => {
             <Gradient></Gradient>
             <TextBox>
               <h1>
-                <span>Wir sind Ihre</span> <br /> Arbeitsvermittler
+                <span>Wir sind Ihr</span> <br /> Arbeitsvermittler
               </h1>
               <p>
-                Die BA Bildungsakademie GmbH ist eine Einrichtung, die sich um
-                die fachlichen
+                Suchen Sie einen neuen Job? Wir stellen den Kontakt zwischen
+                Ihnen als Bewerber/in und den Arbeitgeber/innen her!
               </p>
               <BtnOutlined
                 link={"/arbeitsvermittlung"}
@@ -133,12 +133,13 @@ const HeroMobile = () => {
             <Gradient></Gradient>
             <TextBox>
               <h1>
-                <span>Wir sind Ihr</span> <br /> Pflege
+                <span>Wir sind Ihre</span> <br /> Pflege
               </h1>
               <p>
-                Die BA Bildungsakademie GmbH ist eine Einrichtung, die sich um
-                die fachlichen und kommunikativen Belange von Privat- und
-                Geschäftsleuten kümmert.
+                Ob es sich um Hilfe bei der medizinischen und häuslichen
+                Versorgung der Patienten handelt oder darum, für die Patienten
+                da zu sein, unser Dienst wird mit größter Sorgfalt und
+                Aufmerksamkeit für unsere Kunden erbracht.
               </p>
               <BtnOutlined link={"/uber-uns"} text={"Mehr Erfahren"} />
             </TextBox>
