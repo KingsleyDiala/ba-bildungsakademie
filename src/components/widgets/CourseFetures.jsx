@@ -6,6 +6,12 @@ import { Divider } from "@mui/material";
 const CourseFeatures = ({
   content: { module, ue, duration, qualification, language, assessment, startDate, endDate },
 }) => {
+  const currentDate = new Date(startDate);
+  const options = {
+    year: "numeric",
+    month: "short",
+    day: "numeric",
+  };
   return (
     <Container>
       <h6> Kurs-Merkmale </h6>
@@ -29,7 +35,8 @@ const CourseFeatures = ({
       {startDate ? (
         <>
           <Item>
-            <p> Startdatum </p> <p>{startDate}</p>
+            <p> Startdatum </p>{" "}
+            <p>{new Date(startDate).toLocaleDateString("de-DE", options)}</p>
           </Item>
           <Divider />
         </>
@@ -38,7 +45,8 @@ const CourseFeatures = ({
       {startDate ? (
         <>
           <Item>
-            <p> Enddatum </p> <p>{startDate}</p>
+            <p> Enddatum </p>{" "}
+            <p>{new Date(endDate).toLocaleDateString("de-DE", options)}</p>
           </Item>
           <Divider />
         </>
