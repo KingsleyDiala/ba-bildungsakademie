@@ -8,6 +8,7 @@ import { CallToAction, CourseFeatures, RegisterCTA } from "../widgets";
 import Link from "next/link";
 
 const CourseContentSection = ({ content }) => {
+  console.log(content);
   return (
     <Section>
       <Container>

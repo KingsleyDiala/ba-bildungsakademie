@@ -4,7 +4,7 @@ import { device } from "../../../public/breakpoints";
 import { Divider } from "@mui/material";
 
 const CourseFeatures = ({
-  content: { module, ue, duration, qualification, language, assessment },
+  content: { module, ue, duration, qualification, language, assessment, startDate, endDate },
 }) => {
   return (
     <Container>
@@ -21,6 +21,24 @@ const CourseFeatures = ({
         <>
           <Item>
             <p> UE </p> <p>{ue}</p>
+          </Item>
+          <Divider />
+        </>
+      ) : null}
+
+      {startDate ? (
+        <>
+          <Item>
+            <p> Startdatum </p> <p>{startDate}</p>
+          </Item>
+          <Divider />
+        </>
+      ) : null}
+
+      {startDate ? (
+        <>
+          <Item>
+            <p> Enddatum </p> <p>{startDate}</p>
           </Item>
           <Divider />
         </>

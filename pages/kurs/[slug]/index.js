@@ -100,6 +100,8 @@ const getCourseDetails = async (slug) => {
         language
         assessment
         qualification
+        startDate
+        endDate
       }
     }
   `;
@@ -110,10 +112,6 @@ const getCourseDetails = async (slug) => {
 
   return data;
 };
-
-
-
-
 
 export const getServerSideProps = async ({ params }) => {
   const slug = params.slug;
