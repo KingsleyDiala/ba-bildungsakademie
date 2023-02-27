@@ -78,21 +78,21 @@ const MobileDrawer = () => {
             </LinkContainer>
 
             {/* ============== THE BILDUNGSAKADEMIE ============ */}
-            <LinkContainer
+            {/* <LinkContainer
               onClick={() => setBildungsakademie(true)}
               className="linkContainer"
             >
               <SchoolIcon className="icon" />
               <Link href={"#"}>
                 <div>
-                  <p>DIE BILDUNGSAKADEMIE</p>
+                  <p>BILDUNGSANGEBOTE</p>
                   <UilAngleRight className="arrowDown" />
                 </div>
               </Link>
-            </LinkContainer>
+            </LinkContainer> */}
 
             {/* ====== SPRACHE SUBMENU NAVIGATION ======== */}
-            <SubMenuContainer className={bildungsakademie ? "active" : null}>
+            {/* <SubMenuContainer className={bildungsakademie ? "active" : null}>
               <p onClick={() => setBildungsakademie(false)} id="back">
                 <KeyboardBackspaceIcon /> Zurück
               </p>
@@ -102,7 +102,8 @@ const MobileDrawer = () => {
               <Link href={"/umschulung"}>
                 <a>{<DescriptionIcon />} Umschulung</a>
               </Link>
-            </SubMenuContainer>
+            </SubMenuContainer> */}
+
             {/* ================ KURSE ============= */}
 
             <LinkContainer
@@ -110,10 +111,11 @@ const MobileDrawer = () => {
               id="kurse"
               className="linkContainer"
             >
-              <UilBookAlt className="icon" />
+              <SchoolIcon className="icon" />
               <Link href={"#"}>
                 <div>
-                  <p>KURSE</p> <UilAngleRight className="arrowDown" />
+                  <p>BILDUNGSANGEBOTE</p>{" "}
+                  <UilAngleRight className="arrowDown" />
                 </div>
               </Link>
             </LinkContainer>
@@ -123,83 +125,83 @@ const MobileDrawer = () => {
               <p onClick={() => setCourseContainer(false)} id="back">
                 <KeyboardBackspaceIcon /> Zurück
               </p>
-              <Link href={"/kurse"}>
-                <a>{<CategoryIcon />} Alle</a>
-              </Link>
+
               <Link href={`/kategorie/sprache`}>
-                <a>{<CategoryIcon />} Sprache</a>
+                <a>{<CategoryIcon />} Sprachen</a>
               </Link>
-              <Link href={`/kategorie/coaching`}>
-                <a>{<CategoryIcon />} Coaching</a>
-              </Link>
-              <Link href={`/kategorie/geschaftlich`}>
-                <a>{<CategoryIcon />} Geschäftlich</a>
-              </Link>
-              <Link href={`/kategorie/vermittlung`}>
-                <a>{<CategoryIcon />} VERMITTLUNG</a>
-              </Link>
-              <Link href={`/kategorie/fahrschule`}>
-                <a>{<CategoryIcon />} Fahrschule</a>
-              </Link>
-              <Link href={`/kategorie/weiterbilung`}>
+              <Link href={`/kategorie/weiterbildung`}>
                 <a>{<CategoryIcon />} Weiterbildung</a>
               </Link>
+
+              {/* =========================================================================== */}
+              <LinkContainer
+                onClick={() => setVermittlung(true)}
+                className="linkContainer"
+              >
+                <CategoryIcon />
+                <Link href={"#"}>
+                  <div>
+                    <p>VERMITTLUNG</p>
+                    <UilAngleRight className="arrowDown" />
+                  </div>
+                </Link>
+              </LinkContainer>
+
+              {/* ====== VERMITTLUNG SUBMENU NAVIGATION ======== */}
+              <SubMenuContainer className={vermittlung ? "active" : null}>
+                <p onClick={() => setVermittlung(false)} id="back">
+                  <KeyboardBackspaceIcon /> Zurück
+                </p>
+                <Link href={"/job-coaching"}>
+                  <a>{<DescriptionIcon />} Job Coaching</a>
+                </Link>
+                <Link href={"/stabilisierung-in-eine-beschaftigung"}>
+                  <a>
+                    {<DescriptionIcon />} Stabilisierung einer Beschäftigung
+                  </a>
+                </Link>
+              </SubMenuContainer>
+
+              {/* =========================================================================== */}
+
+              <Link href={`/kategorie/aktivierungscenter`}>
+                <a>{<CategoryIcon />} Aktivierungscenter</a>
+              </Link>
+              <Link
+                passHref
+                href={`/https://www.ba-fahrschule.de/index.php/fuehrerscheinklassen`}
+              >
+                <a target={"_blank"} rel="noopener noreferrer">
+                  {<CategoryIcon />} Fahrschule
+                </a>
+              </Link>
+              <Link href={`/kategorie/umschulung`}>
+                <a>{<CategoryIcon />} Umschulung</a>
+              </Link>
+              <Link href={"/beratung"}>
+                <a>{<CategoryIcon />} Existenzgründung</a>
+              </Link>
+              <Link href={"/kurse"}>
+                <a>{<CategoryIcon />} Alle Angebote</a>
+              </Link>
             </SubMenuContainer>
 
-            <LinkContainer
-              onClick={() => setVermittlung(true)}
-              className="linkContainer"
-            >
+            <LinkContainer className="linkContainer">
               <HistoryEduIcon className="icon" />
-              <Link href={"#"}>
-                <div>
-                  <p>VERMITTLUNG</p>
-                  <UilAngleRight className="arrowDown" />
-                </div>
-              </Link>
+              <Link href={"/veranstaltungen"}> Event </Link>
             </LinkContainer>
 
-            {/* ====== VERMITTLUNG SUBMENU NAVIGATION ======== */}
-            <SubMenuContainer className={vermittlung ? "active" : null}>
-              <p onClick={() => setVermittlung(false)} id="back">
-                <KeyboardBackspaceIcon /> Zurück
-              </p>
-              <Link href={"/arbeitsvermittlung"}>
-                <a>{<DescriptionIcon />} Arbeitsvermittlung</a>
-              </Link>
-              <Link href={"/bildungsgutschein"}>
-                <a>{<DescriptionIcon />} Bildungsgutschein</a>
-              </Link>
-              <Link href={"/anmeldung"}>
-                <a>{<DescriptionIcon />} Arbeitsvermittlungsgutschein</a>
-              </Link>
-            </SubMenuContainer>
-
-            <LinkContainer
-              onClick={() => setLanguage(true)}
-              className="linkContainer"
-            >
+            <LinkContainer className="linkContainer">
               <UilComments className="icon" />
-              <Link href={"#"}>
-                <div>
-                  <p>SPRACHE</p>
+              <Link passHref href={"http://www.ba-fahrschule.de/"}>
+                <a target={'_blank'} rel='noopener noreferrer'>
+                  <div>
+                  <p>FAHRSCHULE</p>
                   <UilAngleRight className="arrowDown" />
                 </div>
+                </a>
               </Link>
             </LinkContainer>
-
-            {/* ====== SPRACHE SUBMENU NAVIGATION ======== */}
-            <SubMenuContainer className={language ? "active" : null}>
-              <p onClick={() => setLanguage(false)} id="back">
-                <KeyboardBackspaceIcon /> Zurück
-              </p>
-              <Link href={"/fahrlehrerausbildung"}>
-                <a>{<DescriptionIcon />} Englisch</a>
-              </Link>
-              <Link href={"/arbeitsvermittlung"}>
-                <a>{<DescriptionIcon />} Deutsch</a>
-              </Link>
-            </SubMenuContainer>
 
             <LinkContainer className="linkContainer">
               <UilPhone className="icon" />
@@ -223,16 +225,10 @@ const MobileDrawer = () => {
               <p onClick={() => setMore(false)} id="back">
                 <KeyboardBackspaceIcon /> Zurück
               </p>
-              <Link href={"/beratung"}>
-                <a>{<DescriptionIcon />} Beratung</a>
-              </Link>
               <Link href={"/faq"}>
                 <a style={{ textTransform: "none" }}>
                   {<DescriptionIcon />} FAQs
                 </a>
-              </Link>
-              <Link href={"/anmeldung"}>
-                <a>{<DescriptionIcon />} Anmeldung</a>
               </Link>
               <Link href={"/datenschutz"}>
                 <a>{<DescriptionIcon />} Datenschutz</a>
@@ -363,7 +359,7 @@ const SubMenuContainer = styled.div`
   row-gap: 1rem;
   padding: 20px 0;
   width: 100%;
-  height: 100%;
+  height: 100vh;
   top: 0;
   left: 110%;
   opacity: 0;

@@ -337,19 +337,6 @@ const BottomHeader = () => {
                         FAQs
                       </a>
                     </Link>
-
-                    <Divider />
-                    <Link href={"/anmeldung"}>
-                      <a
-                        className={
-                          currentRoute === "/anmeldung"
-                            ? "active link kurse"
-                            : "inActive link kurse"
-                        }
-                      >
-                        Anmeldung
-                      </a>
-                    </Link>
                     <Divider />
                     <Link href={"/datenschutz"}>
                       <a
