@@ -1,12 +1,11 @@
-
-export default function Form (req, res) {
+export default function Form(req, res) {
   let nodemailer = require("nodemailer");
   const transporter = nodemailer.createTransport({
     port: 465,
-    host: "send.one.com",
+    host: "smtp.strato.de",
     auth: {
-      user: "service@ba-bildungsakademie.de",
-      pass: process.env.PASSWORD,
+      user: "anmeldung@ba-bildungsakademie.com",
+      pass: "@nMeLdung260122",
     },
     secure: true,
   });
@@ -26,9 +25,9 @@ export default function Form (req, res) {
     </div>
   `;
   const mailData = {
-    from: `service@ba-bildungsakademie.de`,
-    to: "service@ba-bildungsakademie.de",
-    subject: `${req.body.kursbezeichnung} Anmeldung`,
+    from: `anmeldung@ba-bildungsakademie.com`,
+    to: `anmeldung@ba-bildungsakademie.com`,
+    subject: `Anmeldung für ${req.body.kursbezeichnung}`,
     html: formData,
   };
   transporter.sendMail(mailData, function (err, info) {
@@ -39,4 +38,4 @@ export default function Form (req, res) {
     }
   });
   res.status(200).send();
-};
+}
