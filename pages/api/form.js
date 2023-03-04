@@ -3,7 +3,7 @@ export default function Form (req, res) {
   let nodemailer = require("nodemailer");
   const transporter = nodemailer.createTransport({
     port: 465,
-    host: "send.one.de",
+    host: "send.one.com",
     auth: {
       user: "service@ba-bildungsakademie.de",
       pass: process.env.PASSWORD,
