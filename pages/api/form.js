@@ -1,6 +1,6 @@
-export default function Form(req, res) {
+export default async function Form(req, res) {
   let nodemailer = require("nodemailer");
-  const transporter = nodemailer.createTransport({
+  const transporter = await nodemailer.createTransport({
     port: 465,
     host: "smtp.strato.de",
     auth: {
@@ -30,7 +30,7 @@ export default function Form(req, res) {
     subject: `Anmeldung für ${req.body.kursbezeichnung}`,
     html: formData,
   };
-  transporter.sendMail(mailData, function (err, info) {
+  await transporter.sendMail(mailData, function (err, info) {
     if (err) {
       console.log(err);
     } else {
