@@ -66,7 +66,7 @@ const ContactFormDrawer = () => {
           event.target.anmerkung.value = "";
           event.target.termsOfService.value = "";
           setSuccess(true);
-          console.log("Response Suceeded");
+          console.log("Response Succeeded");
         }
       })
       .catch((err) => {

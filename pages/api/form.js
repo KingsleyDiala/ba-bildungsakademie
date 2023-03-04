@@ -3,9 +3,9 @@ export default function Form (req, res) {
   let nodemailer = require("nodemailer");
   const transporter = nodemailer.createTransport({
     port: 465,
-    host: "smtp.strato.de",
+    host: "send.one.de",
     auth: {
-      user: "test@hairbase.shop",
+      user: "service@ba-bildungsakademie.de",
       pass: process.env.PASSWORD,
     },
     secure: true,
@@ -26,8 +26,8 @@ export default function Form (req, res) {
     </div>
   `;
   const mailData = {
-    from: `test@hairbase.shop`,
-    to: "test@hairbase.shop",
+    from: `service@ba-bildungsakademie.de`,
+    to: "service@ba-bildungsakademie.de",
     subject: `${req.body.kursbezeichnung} Anmeldung`,
     html: formData,
   };
