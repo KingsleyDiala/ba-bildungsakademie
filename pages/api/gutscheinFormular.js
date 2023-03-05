@@ -1,11 +1,11 @@
-export default function GutscheinFormular (req, res) {
+export default async function GutscheinFormular (req, res) {
   let nodemailer = require("nodemailer");
   const transporter = nodemailer.createTransport({
     port: 465,
-    host: "smtp.strato.de",
+    host: "send.one.com",
     auth: {
-      user: "test@hairbase.shop",
-      pass: process.env.PASSWORD,
+      user: "service@ba-bildungsakademie.de",
+      pass: "BA@B1ldungsAkadem!",
     },
     secure: true,
   });
@@ -41,17 +41,20 @@ export default function GutscheinFormular (req, res) {
     </div>
   `;
   const mailData = {
-    from: `test@hairbase.shop`,
-    to: "test@hairbase.shop",
+    from: `service@ba-bildungsakademie.de`,
+    to: "service@ba-bildungsakademie.de",
     subject: `Neuer Gutschein Antrag von ${req.body.vorname} ${req.body.nachname}`,
     html: formData,
   };
-  transporter.sendMail(mailData, function (err, info) {
-    if (err) {
-      console.log(err);
-    } else {
-      console.log(info);
-    }
-  });
-  res.status(200).send();
+  await new Promise((resolve, reject) => {
+    transporter.sendMail(mailData, function (err, info) {
+      if (err) {
+        console.log(err);
+        reject(err);
+      } else {
+        resolve(info);
+      }
+    });
+    res.status(200).send();
+  })
 }

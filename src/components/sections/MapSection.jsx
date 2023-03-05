@@ -47,7 +47,8 @@ const MapSection = () => {
           event.target.message.value = ''
           setSuccess(true)
         }
-      }
+      },
+      (err) => console.log(err)
     );
   }
 

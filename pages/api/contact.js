@@ -1,13 +1,13 @@
 import { Thankyou } from '../../src/components/component';
 
-export default function Contact (req, res) {
-  let nodemailer = require('nodemailer');
+export default async function Contact (req, res) {
+  let nodemailer = require("nodemailer");
   const transporter = nodemailer.createTransport({
     port: 465,
-    host: "smtp.strato.de",
+    host: "send.one.com",
     auth: {
-      user: "test@hairbase.shop",
-      pass: process.env.PASSWORD,
+      user: "service@ba-bildungsakademie.de",
+      pass: "BA@B1ldungsAkadem!",
     },
     secure: true,
   });
@@ -24,17 +24,20 @@ export default function Contact (req, res) {
     </div>
   `;
   const mailData = {
-    from: `test@hairbase.shop`,
-    to: "test@hairbase.shop",
+    from: `service@ba-bildungsakademie.de`,
+    to: "service@ba-bildungsakademie.de",
     subject: `${req.body.subject}`,
     html: formData,
   };
-  transporter.sendMail(mailData, function (err, info) {
-    if (err) {
-      console.log(err);
-    } else {
-      console.log(info);
-    }
-  })
+  await new Promise((resolve, reject) => {
+    transporter.sendMail(mailData, function (err, info) {
+      if (err) {
+        console.log(err);
+        reject(err);
+      } else {
+        resolve(info);
+      }
+    });
+  });
   res.status(200).send(<Thankyou />);
 }
